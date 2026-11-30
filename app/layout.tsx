@@ -77,7 +77,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     <JsonLd data={siteJsonLd()} />
     <header className="club-header">
       <Link className="club-brand" href="/">
-        <Image src="/center-cut/emblem.png" alt="" width={50} height={50} sizes="(max-width: 420px) 42px, 50px" quality={90} loading="eager" />
+        <Image src="/center-cut/emblem.png" alt="" width={50} height={50} sizes="(max-width: 420px) 42px, 50px" quality={90} />
         <span>Center Cut Golf Co</span>
       </Link>
       <nav aria-label="Main navigation">
