@@ -55,7 +55,7 @@ export default async function EventPage({ params }: EventPageProps) {
             <p className="event-tagline">{details.tagline}</p>
             <Link href={quote} className="button">Get a Custom Quote</Link>
           </div>
-          <Image src={eventPhoto(details.slug)} alt={details.alt} width={size.width} height={size.height} priority sizes="(max-width: 620px) 90vw, 520px" style={{ width: "100%", height: "auto", objectFit: "cover" }} />
+          <Image src={eventPhoto(details.slug)} alt={details.alt} width={size.width} height={size.height} priority fetchPriority="high" sizes="(max-width: 620px) 90vw, 520px" style={{ width: "100%", height: "auto", objectFit: "cover" }} />
         </div>
       </section>
       <section className="container section event-content">

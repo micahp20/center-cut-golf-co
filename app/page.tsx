@@ -56,7 +56,7 @@ export default function Home() {
         </div>
         <p className="home-quote-note">No payment required to request a quote.</p>
       </div>
-      <figure className="venue"><Image src="/center-cut/simulator.jpg" alt="Center Cut’s enclosed simulator with a putting surface and projected golf course in an event space" fill priority sizes="(max-width: 850px) 100vw, 55vw" style={{ objectFit: "cover", objectPosition: "50% 50%" }} /></figure>
+      <figure className="venue"><Image src="/center-cut/simulator.jpg" alt="Center Cut’s enclosed simulator with a putting surface and projected golf course in an event space" fill priority fetchPriority="high" sizes="(max-width: 850px) 100vw, 55vw" style={{ objectFit: "cover", objectPosition: "50% 50%" }} /></figure>
     </section>
     <div className="motto">Community <span>•</span> Quality <span>•</span> Good times</div>
     <section className="home-rentals" id="rental-options" aria-labelledby="home-rentals-title">

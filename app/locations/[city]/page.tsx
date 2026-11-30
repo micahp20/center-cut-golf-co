@@ -56,7 +56,7 @@ export default async function CityPage({ params }: Props) {
           <p>Bring an interactive golf experience to the event you're already planning.</p>
           <Link className="button" href={quote}>Get a {loc.city} Quote</Link>
         </div>
-        <Image src={`/center-cut/events/optimized/${loc.image}.webp`} alt={`Example mobile golf simulator setup for ${loc.city} event planning`} width={size.width} height={size.height} priority sizes="(max-width: 620px) 90vw, 520px" style={{ width: "100%", height: "auto", objectFit: "cover" }} />
+        <Image src={`/center-cut/events/optimized/${loc.image}.webp`} alt={`Example mobile golf simulator setup for ${loc.city} event planning`} width={size.width} height={size.height} priority fetchPriority="high" sizes="(max-width: 620px) 90vw, 520px" style={{ width: "100%", height: "auto", objectFit: "cover" }} />
       </div>
     </section>
     <section className="container section city-details">
