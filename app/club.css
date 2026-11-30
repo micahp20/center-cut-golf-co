@@ -270,7 +270,7 @@ a:focus-visible,button:focus-visible { outline:3px solid #218fd1; outline-offset
   background-color:#062e21;
   background-image:
     linear-gradient(90deg,rgba(3,29,21,.94) 0%,rgba(3,29,21,.77) 32%,rgba(3,29,21,.30) 63%,rgba(3,29,21,.05) 100%),
-    url("/center-cut/events/corporate-events.png");
+    url("/center-cut/events/optimized/corporate-events.webp");
   background-position:center, center 43%;
   background-size:cover;
   color:#fff;
@@ -285,7 +285,7 @@ a:focus-visible,button:focus-visible { outline:3px solid #218fd1; outline-offset
     padding-block:3.2rem;
     background-image:
       linear-gradient(90deg,rgba(3,29,21,.84) 0%,rgba(3,29,21,.62) 46%,rgba(3,29,21,.20) 100%),
-      url("/center-cut/events/corporate-events.png");
+      url("/center-cut/events/optimized/corporate-events.webp");
     background-position:center,58% center;
   }
   .contact-photo-hero .container { width:90%; }
@@ -294,7 +294,7 @@ a:focus-visible,button:focus-visible { outline:3px solid #218fd1; outline-offset
 }
 
 /* Regional landing pages */
-.locations-hero { background:linear-gradient(110deg,rgba(4,35,25,.93),rgba(4,35,25,.65)),url("/center-cut/events/tournaments-fundraisers.png") center 52%/cover; }
+.locations-hero { background:linear-gradient(110deg,rgba(4,35,25,.93),rgba(4,35,25,.65)),url("/center-cut/events/optimized/tournaments-fundraisers.webp") center 52%/cover; }
 .locations-hero .button { margin-top:1.25rem; }
 .location-intro { max-width:48rem; }
 .location-intro h2 { margin:0 0 .65rem; font:normal clamp(2rem,4vw,3.1rem)/1.1 Georgia,serif; }

@@ -1,10 +1,17 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
-import { eventPhoto, events, siteUrl } from "./catalog";
+import { eventPhoto, eventPhotoSize, events, siteUrl } from "./catalog";
+import { pageMeta } from "../seo";
+
+const { title, description } = pageMeta(
+  "Denver Mobile Golf Simulator Event Rentals | Center Cut",
+  "Explore mobile golf simulator rentals for corporate events, parties, weddings, trade shows, and tournaments in the Denver area and Northern Colorado.",
+);
 
 export const metadata: Metadata = {
-  title: "Mobile Golf Simulator Rentals for Denver Events | Center Cut Golf Co.",
-  description: "Explore mobile golf simulator rentals for corporate events, parties, weddings, trade shows, and tournaments in the Denver area and Northern Colorado.",
+  title,
+  description,
   alternates: { canonical: `${siteUrl}/events` },
 };
 
@@ -22,7 +29,7 @@ export default function EventsPage() {
         <div className="event-cards">
           {events.map(event => (
             <article key={event.slug} className="event-card">
-              <img src={eventPhoto(event.slug)} alt={event.alt} width={960} height={640} loading="lazy" decoding="async" />
+              <Image src={eventPhoto(event.slug)} alt={event.alt} width={eventPhotoSize(event.slug).width} height={eventPhotoSize(event.slug).height} sizes="(max-width: 620px) 90vw, (max-width: 850px) 45vw, 340px" style={{ width: "100%", height: "auto", objectFit: "cover" }} />
               <div>
                 <h2><Link href={`/events/${event.slug}`}>{event.name}</Link></h2>
                 <p>{event.tagline}</p>

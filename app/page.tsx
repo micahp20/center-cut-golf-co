@@ -1,9 +1,16 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import { pageMeta } from "./seo";
+
+const { title, description } = pageMeta(
+  "Denver Mobile Golf Simulator Rentals | Center Cut",
+  "Rent a mobile golf simulator for corporate events, weddings, parties, and tournaments in South Denver, Denver Metro, and Northern Colorado.",
+);
 
 export const metadata: Metadata = {
-  title: "Mobile Golf Simulator Rentals in Denver, CO | Center Cut Golf Co.",
-  description: "Rent a mobile golf simulator for corporate events, weddings, parties, and tournaments in South Denver, Denver Metro, and Northern Colorado.",
+  title,
+  description,
   alternates: { canonical: "https://centercutgolfco.com/" },
 };
 
@@ -49,7 +56,7 @@ export default function Home() {
         </div>
         <p className="home-quote-note">No payment required to request a quote.</p>
       </div>
-      <figure className="venue"><img src="/center-cut/simulator.jpg" alt="Center Cut’s enclosed simulator with a putting surface and projected golf course in an event space" /></figure>
+      <figure className="venue"><Image src="/center-cut/simulator.jpg" alt="Center Cut’s enclosed simulator with a putting surface and projected golf course in an event space" fill priority sizes="(max-width: 850px) 100vw, 55vw" style={{ objectFit: "cover", objectPosition: "50% 50%" }} /></figure>
     </section>
     <div className="motto">Community <span>•</span> Quality <span>•</span> Good times</div>
     <section className="home-rentals" id="rental-options" aria-labelledby="home-rentals-title">

@@ -1,14 +1,24 @@
 import Link from "next/link";
+import Image from "next/image";
 import type { Metadata } from "next";
 import Script from "next/script";
 import "./globals.css";
 import "./club.css";
 import EventMenu from "./event-menu";
+import JsonLd from "./json-ld";
 import { locations } from "./locations/catalog";
+import { siteJsonLd } from "./schema";
+import { pageMeta } from "./seo";
+
+const { title, description } = pageMeta(
+  "Center Cut Golf Co | Colorado Mobile Golf Simulator",
+  "Bring mobile simulator golf to weddings, company events and family parties in South Denver, Denver Metro, and Northern Colorado.",
+);
 
 export const metadata: Metadata = {
-  title: "Center Cut Golf Co | Colorado Mobile Golf Simulator",
-  description: "Bring mobile simulator golf to weddings, company events and family parties in South Denver, Denver Metro, and Northern Colorado."
+  metadataBase: new URL("https://centercutgolfco.com"),
+  title,
+  description,
 };
 
 const pages = ["FAQ", "Contact"];
@@ -64,9 +74,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   const analyticsEnabled = measurementId && /^G-[A-Z0-9]+$/.test(measurementId);
 
   return <html lang="en"><body>
+    <JsonLd data={siteJsonLd()} />
     <header className="club-header">
       <Link className="club-brand" href="/">
-        <img src="/center-cut/emblem.png" alt="" width="50" height="50" />
+        <Image src="/center-cut/emblem.png" alt="" width={50} height={50} sizes="(max-width: 420px) 42px, 50px" quality={90} loading="eager" />
         <span>Center Cut Golf Co</span>
       </Link>
       <nav aria-label="Main navigation">

@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { eventPhoto, events, siteUrl } from "../catalog";
+import JsonLd from "../../json-ld";
+import { pageMeta } from "../../seo";
+import { serviceJsonLd } from "../../schema";
+import { eventPhoto, eventPhotoSize, events, siteUrl } from "../catalog";
 
 type EventPageProps = { params: Promise<{ event: string }> };
 
@@ -16,18 +20,19 @@ export async function generateMetadata({ params }: EventPageProps): Promise<Meta
   const details = events.find(item => item.slug === event);
   if (!details) notFound();
 
-  const title = `${details.title} | Center Cut Golf Co.`;
+  const { title, description } = pageMeta(details.title, details.description);
   const url = `${siteUrl}/events/${details.slug}`;
+  const size = eventPhotoSize(details.slug);
   return {
     title,
-    description: details.description,
+    description,
     alternates: { canonical: url },
     openGraph: {
       title,
-      description: details.description,
+      description,
       url,
       type: "website",
-      images: [{ url: siteUrl + eventPhoto(details.slug), width: 960, height: 640, alt: details.alt }],
+      images: [{ url: siteUrl + eventPhoto(details.slug), width: size.width, height: size.height, alt: details.alt }],
     },
   };
 }
@@ -38,8 +43,10 @@ export default async function EventPage({ params }: EventPageProps) {
   if (!details) notFound();
 
   const quote = { pathname: "/book", query: { event: details.quoteType } };
+  const size = eventPhotoSize(details.slug);
   return (
     <>
+      <JsonLd data={serviceJsonLd(details)} />
       <section className="event-feature">
         <div className="container event-feature-inner">
           <div>
@@ -48,7 +55,7 @@ export default async function EventPage({ params }: EventPageProps) {
             <p className="event-tagline">{details.tagline}</p>
             <Link href={quote} className="button">Get a Custom Quote</Link>
           </div>
-          <img src={eventPhoto(details.slug)} alt={details.alt} width={960} height={640} fetchPriority="high" />
+          <Image src={eventPhoto(details.slug)} alt={details.alt} width={size.width} height={size.height} priority sizes="(max-width: 620px) 90vw, 520px" style={{ width: "100%", height: "auto", objectFit: "cover" }} />
         </div>
       </section>
       <section className="container section event-content">

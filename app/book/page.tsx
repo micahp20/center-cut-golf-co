@@ -1,9 +1,15 @@
 import type { Metadata } from "next";
 import QuoteForm from "./quote-form";
+import { pageMeta } from "../seo";
+
+const { title, description } = pageMeta(
+  "Mobile Golf Simulator Rental Quote | Center Cut",
+  "Request a custom quote for a mobile golf simulator rental in South Denver, Denver Metro, or Northern Colorado. No payment required.",
+);
 
 export const metadata: Metadata = {
-  title: "Get a Mobile Golf Simulator Rental Quote | Center Cut Golf Co.",
-  description: "Request a custom quote for a mobile golf simulator rental in South Denver, Denver Metro, or Northern Colorado. No payment required.",
+  title,
+  description,
   alternates: { canonical: "https://centercutgolfco.com/book" },
 };
 
