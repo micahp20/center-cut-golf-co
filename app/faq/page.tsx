@@ -1,9 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import JsonLd from "../json-ld";
+import { faqJsonLd } from "../schema";
+import { pageMeta } from "../seo";
+
+const { title, description } = pageMeta(
+  "Mobile Golf Simulator Rental FAQ | Center Cut",
+  "Answers about mobile golf simulator rental space, setup, power, event staffing, clubs, trade shows, insurance, weather, and custom quotes in Colorado.",
+);
 
 export const metadata: Metadata = {
-  title: "Golf Simulator Rental FAQ | Center Cut Golf Co.",
-  description: "Answers about mobile golf simulator rental space, setup, power, event staffing, clubs, trade shows, insurance, weather, and custom quotes in Colorado.",
+  title,
+  description,
   alternates: { canonical: "https://centercutgolfco.com/faq" },
 };
 
@@ -52,6 +60,7 @@ const groups = [
 export default function FAQPage() {
   return (
     <>
+      <JsonLd data={faqJsonLd(groups)} />
       <section className="pagehero faq-hero">
         <div className="container">
           <div className="eyebrow">Good to know before you book</div>

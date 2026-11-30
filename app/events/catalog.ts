@@ -5,7 +5,7 @@ export const events = [
     slug: "corporate-events",
     name: "Corporate Events",
     menu: "Team outings, company parties, and client entertainment",
-    title: "Corporate Golf Simulator Rental in Denver",
+    title: "Denver Corporate Mobile Golf Simulator | Center Cut",
     heading: "Mobile Golf Simulator for Corporate Events",
     description: "Bring a mobile golf simulator to your Denver-area team outing, company party, brand activation, or client event. Request availability and a custom quote.",
     tagline: "Give coworkers and clients something fun to do together.",
@@ -20,7 +20,7 @@ export const events = [
     slug: "weddings",
     name: "Weddings",
     menu: "Cocktail hours, receptions, and wedding weekends",
-    title: "Wedding Golf Simulator Rental in Colorado",
+    title: "Wedding Mobile Golf Simulator Rental | Center Cut",
     heading: "Mobile Golf Simulator for Weddings",
     description: "Add a mobile golf simulator to your Colorado wedding reception or welcome party in the Denver area or Northern Colorado. Get a custom quote.",
     tagline: "Give guests a first swing before the first dance.",
@@ -35,7 +35,7 @@ export const events = [
     slug: "private-parties",
     name: "Birthdays & Private Parties",
     menu: "Birthdays, backyard parties, and family get-togethers",
-    title: "Golf Simulator Rental for Parties in Denver",
+    title: "Denver Party Mobile Golf Simulator Rental | Center Cut",
     heading: "Mobile Golf Simulator for Parties",
     description: "Rent a mobile golf simulator for a Denver-area birthday, backyard party, or family get-together. Share your date and venue for a custom quote.",
     tagline: "Make the backyard the place everyone wants to play.",
@@ -50,7 +50,7 @@ export const events = [
     slug: "conferences-trade-shows",
     name: "Conferences & Trade Shows",
     menu: "Exhibitor booths, conference breaks, and receptions",
-    title: "Trade Show Golf Simulator Rental in Denver",
+    title: "Denver Trade Show Mobile Golf Simulator | Center Cut",
     heading: "Golf Simulator for Conferences & Trade Shows",
     description: "Plan a mobile golf simulator for a Denver trade show booth, conference break, or exhibitor reception. Request a quote and discuss venue requirements.",
     tagline: "Give attendees a reason to stop at your booth.",
@@ -65,7 +65,7 @@ export const events = [
     slug: "tournaments-fundraisers",
     name: "Tournaments & Fundraisers",
     menu: "Charity golf events, sponsor activities, and skills contests",
-    title: "Golf Simulator Rentals for Tournaments & Fundraisers",
+    title: "Tournament Mobile Golf Simulator | Center Cut",
     heading: "Golf Simulator for Tournaments & Fundraisers",
     description: "Add a skills contest or sponsor activity to a golf tournament or fundraiser in Denver or Northern Colorado. Request a mobile simulator quote.",
     tagline: "Add a contest that keeps guests playing between tee times.",
@@ -79,5 +79,10 @@ export const events = [
 ];
 
 export function eventPhoto(slug: string) {
-  return `/center-cut/events/${slug}.png`;
+  return `/center-cut/events/optimized/${slug}.webp`;
+}
+
+export function eventPhotoSize(slug: string) {
+  if (slug === "tournaments-fundraisers") return { width: 1448, height: 1086 };
+  return { width: 1672, height: 941 };
 }
