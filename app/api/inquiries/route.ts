@@ -1,23 +1,15 @@
 import {NextRequest,NextResponse} from "next/server";
 import {createClient} from "@supabase/supabase-js";
+import {customerMessage,teamMessage,type InquiryDetails} from "@/lib/inquiry-emails";
 export const runtime="nodejs";
 const types=["Corporate","Wedding","Birthday","Private Party","Golf Tournament","Fundraiser","Other"];
 function str(x:unknown,max:number){return typeof x==="string"?x.trim().slice(0,max):""}
-type InquiryEmail = {
-  name: string;
-  email: string;
-  phone: string;
-  event_type: string;
-  event_date: string;
-  city: string;
-  guest_count: number;
-  notes: string;
-};
 
 type EmailMessage = {
   to: string[];
   reply_to: string;
   subject: string;
+  html: string;
   text: string;
 };
 
@@ -38,25 +30,28 @@ async function sendEmail(apiKey: string, from: string, message: EmailMessage, ki
   }
 }
 
-async function sendInquiryEmails(inquiry: InquiryEmail) {
+async function sendInquiryEmails(inquiry: InquiryDetails) {
   const apiKey = process.env.RESEND_API_KEY;
   const from = process.env.BOOKING_FROM_EMAIL;
   const inbox = process.env.BOOKING_ALERT_EMAIL;
   if (!apiKey || !from || !inbox) return;
 
-  const details = Object.entries(inquiry).map(([label, value]) => `${label}: ${value}`).join("\n");
+  const customer = customerMessage(inquiry);
+  const team = teamMessage(inquiry);
   await Promise.all([
     sendEmail(apiKey, from, {
       to: [inbox],
       reply_to: inquiry.email,
-      subject: "New Center Cut Golf Co. inquiry",
-      text: `A new inquiry was received:\n\n${details}\n\nSign in to Team login to update its status.`,
+      subject: team.subject,
+      html: team.html,
+      text: team.text,
     }, "team alert"),
     sendEmail(apiKey, from, {
       to: [inquiry.email],
       reply_to: inbox,
-      subject: "Center Cut Golf Co. received your request",
-      text: "Thanks for reaching out to Center Cut Golf Co. We received your request. Our team will follow up about availability and pricing. Your event is confirmed separately.\n\nCenter Cut Golf Co.",
+      subject: customer.subject,
+      html: customer.html,
+      text: customer.text,
     }, "customer confirmation"),
   ]);
 }
@@ -77,7 +72,7 @@ export async function POST(req:NextRequest){
   const db=createClient(url,key,{auth:{persistSession:false,autoRefreshToken:false}});
   const {error}=await db.from("inquiries").insert({name,email,phone,event_type,city,event_date,guest_count,duration_hours,notes});
   if(error){console.error("Inquiry insert failed",error.code);return NextResponse.json({error:"Unable to save request. Please try again."},{status:503})}
-  await sendInquiryEmails({name,email,phone,event_type,event_date,city,guest_count,notes});
+  await sendInquiryEmails({name,email,phone,event_type,event_date,city,guest_count,duration_hours,notes});
   return NextResponse.json({ok:true},{status:201});
  }catch{return NextResponse.json({error:"Invalid request"},{status:400})}
 }
