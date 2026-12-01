@@ -48,6 +48,7 @@ const groups = [
   {
     title: "Booking & policies",
     items: [
+      ["Do you install or sell home golf simulators?", "No. Center Cut Golf Co provides mobile golf simulator rentals for events such as weddings, private parties, corporate gatherings, trade shows, and fundraisers. We bring the simulator to your venue for the event. We do not install or sell home simulators."],
       ["How much does it cost?", "Pricing is quoted for each event based on date, location, rental duration, setup needs, staffing, and requested experience. Request a custom quote with your event details."],
       ["How far in advance should we book?", "Earlier requests give us more flexibility, especially for weekends and large events. Share your date and we'll check availability. A submitted quote request does not reserve the date."],
       ["Do you travel outside Denver?", "Our primary service areas are South Denver, Denver Metro, and Northern Colorado. Send the venue address so we can confirm travel availability and any associated charges."],
@@ -65,7 +66,7 @@ export default function FAQPage() {
         <div className="container">
           <div className="eyebrow">Good to know before you book</div>
           <h1>Frequently Asked Questions</h1>
-          <p>From space requirements to event-day details, here’s what to know about bringing Center Cut Golf Co. to your event.</p>
+          <p>From space requirements to event-day details, here’s what to know about bringing Center Cut Golf Co to your event.</p>
           <Link className="button" href="/book">Get a Custom Quote</Link>
         </div>
       </section>

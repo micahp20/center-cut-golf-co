@@ -88,7 +88,7 @@ export default function QuoteForm({ eventType, city }: { eventType?: string; cit
       <div role="status" aria-atomic="true" className={status ? "notice" + (status.error ? " error" : "") : undefined}>
         {status?.message}
       </div>
-      <small>By submitting, you agree that Center Cut Golf Co. may contact you about your inquiry. <a href="/privacy">Privacy Policy</a>.</small>
+      <small>By submitting, you agree that Center Cut Golf Co may contact you about your inquiry. <a href="/privacy">Privacy Policy</a>.</small>
     </form>
   );
 }

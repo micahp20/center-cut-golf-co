@@ -8,6 +8,7 @@ import EventMenu from "./event-menu";
 import JsonLd from "./json-ld";
 import { locations } from "./locations/catalog";
 import { siteJsonLd } from "./schema";
+import PhoneClickTracker from "./phone-click";
 import { pageMeta } from "./seo";
 
 const { title, description } = pageMeta(
@@ -19,6 +20,20 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://centercutgolfco.com"),
   title,
   description,
+  openGraph: {
+    siteName: "Center Cut Golf Co",
+    type: "website",
+    locale: "en_US",
+    images: [{
+      url: "/center-cut/simulator.jpg",
+      width: 1536,
+      height: 1024,
+      alt: "Mobile golf simulator set up indoors for an event",
+    }],
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
 };
 
 const pages = ["FAQ", "Contact"];
@@ -115,6 +130,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     </div></footer>
     {analyticsEnabled && (
       <>
+        <PhoneClickTracker />
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`} strategy="afterInteractive" />
         <Script id="center-cut-analytics" strategy="afterInteractive">{`
           window.dataLayer = window.dataLayer || [];
