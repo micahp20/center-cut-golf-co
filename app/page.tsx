@@ -49,7 +49,7 @@ export default function Home() {
     <section className="opening">
       <div className="opening-copy">
         <h1 className="rental-title">Mobile Golf<br />Simulator Rentals<br /><em>for Denver Events</em></h1>
-        <p className="lead">We bring the simulator to your venue for corporate events, weddings, parties, and tournaments across South Denver, Denver Metro, and Northern Colorado.</p>
+        <p className="lead">We bring the simulator to your venue for corporate events, weddings, parties, and tournaments across South Denver, Denver Metro, and Northern Colorado. Center Cut Golf Co rents a mobile simulator for events. We do not install or sell home golf simulators.</p>
         <div className="opening-actions">
           <Link className="button home-quote-button" href="/book">Get My Event Quote</Link>
           <a href="#rental-options" className="text-link">Compare Rental Options</a>
