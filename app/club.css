@@ -320,6 +320,14 @@ a:focus-visible,button:focus-visible { outline:3px solid #218fd1; outline-offset
 .city-details p { color:#40564b; line-height:1.75; }
 .city-details a { text-decoration:underline; text-underline-offset:.18em; color:var(--green); }
 .city-faq { grid-column:1/-1; background:#e8eddf; border-radius:.4rem; padding:clamp(1.3rem,3vw,2rem); }
+.city-faq h3 { margin:1.15rem 0 .35rem; line-height:1.35; }
+.city-faq h3:first-of-type { margin-top:.15rem; }
+.city-nearby { grid-column:1/-1; }
+.city-nearby ul { list-style:none; display:flex; flex-wrap:wrap; gap:.4rem 1.15rem; margin:.35rem 0 1.15rem; padding:0; }
+.city-nearby h3 { margin:.2rem 0 .35rem; }
+@media(max-width:420px) {
+  .location-feature .button,.plan .button { white-space:normal; text-align:center; }
+}
 @media(max-width:850px) { .location-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media(max-width:620px) { .location-grid,.location-feature-grid,.city-details { grid-template-columns:1fr; } .location-feature img { max-height:280px; } }
 @media(max-width:420px) { .club-header nav { flex-wrap:wrap; justify-content:flex-start; gap:.2rem .9rem; } .club-header nav a,.club-header nav summary { padding:.45rem 0; } }

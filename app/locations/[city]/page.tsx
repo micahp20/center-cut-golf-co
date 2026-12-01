@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { eventPhotoSize } from "../../events/catalog";
+import { eventPhotoSize, events } from "../../events/catalog";
+import JsonLd from "../../json-ld";
+import { cityBreadcrumbJsonLd, cityServiceJsonLd, faqJsonLd } from "../../schema";
 import { cityDescription, cityTitle, pageMeta } from "../../seo";
 import { locations, locationBySlug } from "../catalog";
 
@@ -45,7 +47,21 @@ export default async function CityPage({ params }: Props) {
   if (!loc) notFound();
   const quote = { pathname: "/book", query: { city: loc.city } };
   const size = eventPhotoSize(loc.image);
+  const nearby = loc.nearby.map(slug => {
+    const match = locationBySlug(slug);
+    if (!match) throw new Error(`Nearby city page is not live: ${slug}`);
+    return match;
+  });
+  const relatedEvents = loc.events.map(slug => {
+    const match = events.find(event => event.slug === slug);
+    if (!match) throw new Error(`Event page is not live: ${slug}`);
+    return match;
+  });
+
   return <>
+    <JsonLd data={cityBreadcrumbJsonLd(loc)} />
+    <JsonLd data={cityServiceJsonLd(loc)} />
+    <JsonLd data={faqJsonLd([{ items: loc.faqs }])} />
     <section className="location-feature">
       <div className="container location-feature-grid">
         <div>
@@ -62,19 +78,29 @@ export default async function CityPage({ params }: Props) {
     <section className="container section city-details">
       <article>
         <h2>Golf entertainment for {loc.city} events</h2>
+        {loc.local.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
         <p>{loc.venue}</p>
         <p>{loc.format}</p>
-        <p>Explore our <Link href="/events/weddings">wedding experiences</Link>, <Link href="/events/corporate-events">corporate events</Link>, <Link href="/events/private-parties">birthdays and private parties</Link>, <Link href="/events/conferences-trade-shows">trade shows</Link>, and <Link href="/events/tournaments-fundraisers">tournaments and fundraisers</Link>.</p>
       </article>
       <article>
         <h2>Planning a setup in {loc.city}</h2>
         <p>{loc.planning}</p>
-        <p>Space requirements, power, access, and event staffing depend on the final setup. Read our <Link href="/faq">FAQ</Link> for questions to ask your venue.</p>
+        <p>Space, power, access, and staffing are confirmed with your quote. The <Link href="/faq">FAQ</Link> covers questions to ask your venue.</p>
       </article>
       <article className="city-faq">
         <h2>{loc.city} event FAQ</h2>
-        <h3>{loc.faq}</h3>
-        <p>{loc.answer}</p>
+        {loc.faqs.map(([question, answer]) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
+      </article>
+      <article className="city-nearby">
+        <h2>Nearby service areas</h2>
+        <p>From {loc.city}, these are the closest communities that already have their own service guide. Center Cut Golf Co travels to the venue, and each quote confirms the trip, the space, and availability.</p>
+        <ul>
+          {nearby.map(item => <li key={item.slug}><Link href={`/locations/${item.slug}`}>{item.city}</Link></li>)}
+        </ul>
+        <h3>Event guides</h3>
+        <ul>
+          {relatedEvents.map(event => <li key={event.slug}><Link href={`/events/${event.slug}`}>{event.name}</Link></li>)}
+        </ul>
       </article>
     </section>
     <section className="plan">

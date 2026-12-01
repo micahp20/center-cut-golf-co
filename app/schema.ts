@@ -58,6 +58,35 @@ export function serviceJsonLd(event: { slug: string; name: string; heading: stri
   };
 }
 
+export function cityBreadcrumbJsonLd(loc: { slug: string; city: string }) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
+      { "@type": "ListItem", position: 2, name: "Service Areas", item: `${siteUrl}/locations` },
+      { "@type": "ListItem", position: 3, name: loc.city, item: `${siteUrl}/locations/${loc.slug}` },
+    ],
+  };
+}
+
+export function cityServiceJsonLd(loc: { slug: string; city: string; angle: string }) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: `Mobile golf simulator rental in ${loc.city}, Colorado`,
+    serviceType: "Mobile golf simulator rental",
+    description: `Mobile golf simulator rental for events in ${loc.city}, Colorado. ${loc.angle}. Each event is quoted individually.`,
+    url: `${siteUrl}/locations/${loc.slug}`,
+    provider: { "@id": organizationId },
+    areaServed: {
+      "@type": "City",
+      name: loc.city,
+      containedInPlace: { "@type": "State", name: "Colorado" },
+    },
+  };
+}
+
 export function faqJsonLd(groups: { items: readonly (readonly string[])[] }[]) {
   return {
     "@context": "https://schema.org",
