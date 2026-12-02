@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import JsonLd from "../../json-ld";
 import { pageMeta } from "../../seo";
 import { serviceJsonLd } from "../../schema";
+import { locationBySlug } from "../../locations/catalog";
 import { eventPhoto, eventPhotoSize, events, siteUrl } from "../catalog";
 
 type EventPageProps = { params: Promise<{ event: string }> };
@@ -44,6 +45,11 @@ export default async function EventPage({ params }: EventPageProps) {
 
   const quote = { pathname: "/book", query: { event: details.quoteType } };
   const size = eventPhotoSize(details.slug);
+  const areaCities = details.cities.map(slug => {
+    const match = locationBySlug(slug);
+    if (!match) throw new Error(`Event page links a city that is not live: ${slug}`);
+    return match;
+  });
   return (
     <>
       <JsonLd data={serviceJsonLd(details)} />
@@ -62,6 +68,14 @@ export default async function EventPage({ params }: EventPageProps) {
         {details.sections.map(([heading, body]) => (
           <div key={heading}><h2>{heading}</h2><p>{body}</p></div>
         ))}
+      </section>
+      <section className="container event-areas">
+        <h2>Service areas</h2>
+        <p>These city guides are the closest match for this kind of event. Each one covers local planning notes, and the quote confirms travel to that address.</p>
+        <ul>
+          {areaCities.map(city => <li key={city.slug}><Link href={`/locations/${city.slug}`}>{city.city}</Link></li>)}
+        </ul>
+        <Link href="/locations">All service areas</Link>
       </section>
       <section className="plan">
         <div className="container plan-inner">
