@@ -4,6 +4,7 @@
 .club-brand img { border-radius:50%; }
 .club-header nav { margin-left:auto; gap:1.5rem; font-size:.94rem; }
 .club-header nav a { padding:.65rem 0; }
+.header-phone { display:none; }
 .book-link,.button { background:var(--gold); color:#092d21; padding:.85rem 1.2rem; font-weight:700; border-radius:4px; white-space:nowrap; }
 a:focus-visible,button:focus-visible { outline:3px solid #218fd1; outline-offset:3px; }
 .opening { display:grid; grid-template-columns:45% 55%; background:var(--deep); color:var(--cream); }
@@ -34,6 +35,7 @@ a:focus-visible,button:focus-visible { outline:3px solid #218fd1; outline-offset
 .section .eyebrow { color:#785900; }
 @media(max-width:850px) {
   .club-header { flex-wrap:wrap; gap:.2rem 1rem; }
+  .header-phone { display:flex; align-items:center; order:2; flex:0 0 100%; min-height:44px; color:var(--gold); font-weight:700; text-decoration:underline; text-underline-offset:.2em; white-space:nowrap; }
   .club-header nav { order:3; width:100%; justify-content:space-between; font-size:.9rem; gap:.5rem; }
   .book-link { margin-left:auto; }
   .opening { grid-template-columns:1fr; }
@@ -164,6 +166,18 @@ a:focus-visible,button:focus-visible { outline:3px solid #218fd1; outline-offset
 .event-content { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(1rem,5vw,4rem); }
 .event-content h2 { font:normal clamp(1.55rem,3vw,2.3rem)/1.15 Georgia,serif; margin:0; }
 .event-content p { color:#40564b; line-height:1.75; margin:.7rem 0 0; }
+.event-areas { padding-block:clamp(1.5rem,4vw,3rem); }
+.event-areas h2 { font:normal clamp(1.6rem,3vw,2.3rem)/1.15 Georgia,serif; margin:0 0 .6rem; }
+.event-areas p { color:#40564b; line-height:1.7; max-width:40rem; margin:0; }
+.event-areas ul { list-style:none; display:flex; flex-wrap:wrap; gap:.45rem 1.15rem; margin:.9rem 0 0; padding:0; }
+.event-areas a { text-decoration:underline; text-underline-offset:.18em; color:var(--green); }
+.event-areas > a { display:inline-block; margin-top:1.1rem; }
+
+.home-areas { padding-bottom:clamp(2.6rem,5vw,4.5rem); }
+.home-areas h2 { font:normal clamp(2rem,4vw,3.2rem)/1.08 Georgia,serif; letter-spacing:-.04em; margin:0 0 .7rem; }
+.home-areas p { margin:0; max-width:40rem; color:#40564b; line-height:1.65; }
+.home-areas ul { list-style:none; display:flex; flex-wrap:wrap; gap:.55rem 1.2rem; margin:1rem 0 0; padding:0; }
+.home-areas li a { text-decoration:underline; text-underline-offset:.2em; }
 
 @media(max-width:850px) {
   .club-header nav { position:relative; }

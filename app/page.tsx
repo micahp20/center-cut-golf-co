@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { locations } from "./locations/catalog";
 import { pageMeta } from "./seo";
 
 const { title, description } = pageMeta(
@@ -19,6 +20,13 @@ const occasions = [
   ["Corporate Events", "/events/corporate-events", "Pair up colleagues for a friendly challenge at your next team or client event."],
   ["Birthdays & Private Parties", "/events/private-parties", "Put first-time golfers and family regulars on the same tee for a birthday or reunion."]
 ];
+
+const mainAreaSlugs = ["castle-rock", "centennial", "lone-tree", "denver", "aurora", "boulder", "loveland", "fort-collins"];
+const mainAreas = mainAreaSlugs.map(slug => {
+  const match = locations.find(location => location.slug === slug);
+  if (!match) throw new Error(`Home service area is not a live city page: ${slug}`);
+  return match;
+});
 
 const rentalOptions = [
   {
@@ -81,6 +89,14 @@ export default function Home() {
       <div className="occasion-list">{occasions.map(([title, href, copy]) =>
         <article key={title}><h3><Link href={href}>{title}</Link></h3><p>{copy}</p></article>
       )}</div><Link className="text-link" href="/events">Explore all event types</Link>
+    </section>
+    <section className="home-areas container" aria-labelledby="home-areas-title">
+      <h2 id="home-areas-title">Service areas</h2>
+      <p>We bring the simulator to the venue, from Castle Rock to Wellington. Open a city guide, or see every community we cover.</p>
+      <ul>
+        {mainAreas.map(city => <li key={city.slug}><Link href={`/locations/${city.slug}`}>{city.city}</Link></li>)}
+      </ul>
+      <Link className="text-link" href="/locations">All service areas</Link>
     </section>
     <section className="plan"><div className="container plan-inner"><div>
       <h2>Have a date in mind?</h2><p>Send your date, venue and guest count. We’ll check availability and put together a quote for your event.</p>

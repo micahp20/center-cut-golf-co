@@ -95,6 +95,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
         <Image src="/center-cut/emblem.png" alt="" width={50} height={50} sizes="(max-width: 420px) 42px, 50px" quality={90} />
         <span>Center Cut Golf Co</span>
       </Link>
+      <a className="header-phone" href="tel:+17209281208">(720) 928-1208</a>
       <nav aria-label="Main navigation">
         <EventMenu />
         <Link href="/locations">Service Areas</Link>
