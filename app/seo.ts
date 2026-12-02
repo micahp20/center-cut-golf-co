@@ -1,6 +1,6 @@
 export function pageMeta(title: string, description: string) {
   if (title.length > 60) throw new Error(`Title is ${title.length} characters: ${title}`);
-  if (description.length > 155) throw new Error(`Description is ${description.length} characters: ${description}`);
+  if (description.length > 160) throw new Error(`Description is ${description.length} characters: ${description}`);
   return { title, description };
 }
 

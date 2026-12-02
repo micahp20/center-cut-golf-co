@@ -1,10 +1,13 @@
 import { events } from "../events/catalog";
+import { cityDescription, cityTitle } from "../seo";
 
 export type Location = {
   slug: string;
   city: string;
   region: string;
   angle: string;
+  title?: string;
+  description?: string;
   local: readonly string[];
   venue: string;
   planning: string;
@@ -33,7 +36,7 @@ export const locations: Location[] = [
       ["What kinds of Denver settings are worth asking about?", "Hotel ballrooms, office receptions, conference socials, and private celebrations are the settings we can review. The right format depends on the room and the schedule. A networking hour usually fits short turns. A private party can be more casual. The venue has to allow the equipment, and there has to be room for a swing plus a few people watching. Tell us which kind of space you have when you request a quote so we can say whether it looks workable."],
       ["What should I ask my Denver venue about?", "Ask about load-in, parking, power, floor protection, and the permitted activity footprint. Send these details with your inquiry so setup feasibility can be assessed."],
     ],
-    nearby: ["aurora", "lakewood", "westminster", "arvada", "golden"],
+    nearby: ["aurora", "lakewood", "westminster", "arvada", "thornton", "brighton"],
     events: ["corporate-events", "conferences-trade-shows", "private-parties", "weddings"],
     image: "corporate-events",
   },
@@ -55,7 +58,7 @@ export const locations: Location[] = [
       ["Can a Castle Rock wedding or backyard party use the rental?", "That is the usual request: a reception, a birthday, or another private celebration. Indoors is often simpler. A patio or yard can work when the surface, overhead clearance, power, and a weather plan are suitable. We need those details before we can say yes. Tell us the date, about how many guests will play or watch, and whether you want a short cocktail-hour challenge or casual turns. The quote covers the rental for the event, not a permanent setup."],
       ["Can a Castle Rock backyard work?", "Possibly. Send a photo of the space and its dimensions, including overhead clearance. We will review suitability and access before confirming a booking."],
     ],
-    nearby: ["parker", "highlands-ranch", "lone-tree", "centennial", "littleton"],
+    nearby: ["castle-pines", "parker", "highlands-ranch", "lone-tree", "centennial", "littleton"],
     events: ["weddings", "private-parties", "corporate-events"],
     image: "weddings",
   },
@@ -121,7 +124,7 @@ export const locations: Location[] = [
       ["Will coworkers who do not golf be able to join in Broomfield?", "The event can be planned around a short, beginner-friendly target challenge instead of a full round. That tends to fit a work social where people are also eating and talking. A home reunion can stay even more casual. Tell us the audience when you request a quote. Exact games, clubs, and whether someone is there to run the station are confirmed in the quote, along with travel to the Broomfield address."],
       ["Will the simulator work for coworkers who don't golf?", "The event can be planned around beginner-friendly target challenges rather than full-course play. Final game and staff options are confirmed during quoting."],
     ],
-    nearby: ["westminster", "boulder", "arvada", "denver"],
+    nearby: ["westminster", "boulder", "arvada", "denver", "erie", "lafayette"],
     events: ["corporate-events", "private-parties"],
     image: "corporate-events",
   },
@@ -143,7 +146,7 @@ export const locations: Location[] = [
       ["Can the Boulder setup be outside?", "Sometimes. Outdoor use depends on level ground, overhead clearance, power, and weather. A hillside or open patio may need a different plan than a ballroom. Send photos and a backup location if you have one. A casual target challenge fits a mixed social reception. A longest-drive contest is only worth discussing for a more competitive group, and only if the space allows it. We settle the format in the quote."],
       ["Can the setup be outdoors at a Boulder venue?", "Outdoor feasibility depends on site conditions, weather, power, and the selected equipment. We'll review your location and discuss a backup plan."],
     ],
-    nearby: ["broomfield", "longmont", "arvada", "westminster", "golden"],
+    nearby: ["broomfield", "longmont", "arvada", "westminster", "erie", "lafayette"],
     events: ["corporate-events", "weddings", "private-parties"],
     image: "private-parties",
   },
@@ -165,7 +168,7 @@ export const locations: Location[] = [
       ["What should I send for a Longmont home or venue?", "Send the date, the address or the general area of the venue, photos or measurements, about how many guests, and the hours you want play available. Note stairs, slopes, and overhead trees or ceiling height. If the party is outside, name a weather backup. A casual rotation fits a small group. A structured challenge fits a busier reception. We use what you send to judge setup and travel, then reply with a quote for that plan."],
       ["What should I send for a Longmont backyard party?", "Send a date, address or general venue area, photos or measurements of the proposed setup site, approximate guest count, and preferred operating hours."],
     ],
-    nearby: ["boulder", "loveland", "broomfield", "windsor", "fort-collins"],
+    nearby: ["boulder", "loveland", "broomfield", "windsor", "fort-collins", "erie"],
     events: ["private-parties", "weddings", "corporate-events"],
     image: "private-parties",
   },
@@ -273,7 +276,7 @@ export const locations: Location[] = [
       ["What is different about a shared Highlands Ranch facility?", "A private driveway and a clubhouse are not the same request. Send the size of the area you have, plus any insurance or vendor notes the manager already gave you. A home still needs a level path and overhead clearance. A drop-in graduation party fits casual turns. We will tell you if the space looks too small or the access looks unrealistic."],
       ["Can I arrange a simulator for a Highlands Ranch HOA event?", "Send the activity area the association has approved, the event hours, and the expected turnout so we can review the setup. Include any insurance or vendor notes you already have."],
     ],
-    nearby: ["littleton", "lone-tree", "centennial", "castle-rock", "parker"],
+    nearby: ["castle-pines", "littleton", "lone-tree", "centennial", "castle-rock", "parker"],
     events: ["private-parties", "corporate-events", "weddings"],
     image: "private-parties",
   },
@@ -294,7 +297,7 @@ export const locations: Location[] = [
       ["Can a simulator fit a Lone Tree meeting agenda?", "Often only if it has its own space and a defined social window. A ballroom that is also the presentation room may not work while sessions are in that room. Send the agenda, a floor plan, door widths, and the play window. A team target game can run between sessions. Guests should be able to skip it. We will say whether a reception-only plan looks more realistic than leaving the equipment up all day, then quote the option that fits."],
       ["Can the simulator fit into a Lone Tree corporate agenda?", "Share the agenda, room layout and desired play window. We can help assess whether a reception-only or staggered challenge is the better fit before quoting."],
     ],
-    nearby: ["highlands-ranch", "centennial", "parker", "littleton", "castle-rock"],
+    nearby: ["castle-pines", "highlands-ranch", "centennial", "parker", "littleton", "castle-rock"],
     events: ["corporate-events", "conferences-trade-shows", "weddings"],
     image: "corporate-events",
   },
@@ -399,7 +402,7 @@ export const locations: Location[] = [
       ["How can a Westminster event keep golf optional?", "Choose a short, beginner-friendly format and leave physical room for people who only want to watch. A team target game with brief turns lets late arrivals join without a long commitment. Tell us the agenda and the group size so the activity matches the time you actually have, whether that is a ballroom, a meeting room, or a courtyard. Send the floor plan with the quote request. We will say if the layout leaves a safe swing."],
       ["How can a Westminster event keep golf optional for non-golfers?", "Choose a short, beginner-oriented format and leave room for people who only want to watch. Share the event schedule and group size so the proposed activity can be matched to the available time."],
     ],
-    nearby: ["broomfield", "arvada", "denver", "boulder", "golden"],
+    nearby: ["broomfield", "arvada", "denver", "boulder", "golden", "thornton"],
     events: ["corporate-events", "private-parties", "conferences-trade-shows"],
     image: "corporate-events",
   },
@@ -445,6 +448,122 @@ export const locations: Location[] = [
     events: ["tournaments-fundraisers", "private-parties", "corporate-events"],
     image: "tournaments-fundraisers",
   },
+  {
+    slug: "castle-pines",
+    city: "Castle Pines",
+    region: "South Metro",
+    angle: "Neighborhood parties, weddings, and company receptions",
+    description: "Mobile golf simulator rental in Castle Pines, Colorado for neighborhood parties, weddings, and company receptions south of Lone Tree. Request a quote.",
+    local: [
+      "Castle Pines is a Douglas County city on I-25, south of Lone Tree and north of Castle Rock, about 20 miles south of downtown Denver. Residents voted to form the city in 2007. It incorporated in 2008 as Castle Pines North and was renamed the City of Castle Pines in 2010. The established neighborhoods sit mostly west of the highway, including Hidden Pointe, Buffalo Ridge, and The Retreat. Newer development continues on the east side. Castle Pines Village borders the city to the south and is a separate community, not a city park or a venue we represent.",
+      "Elk Ridge Park, off Lagae Road near Castle Pines Parkway, is the larger community park, with a playground, a splash pad, picnic pavilions, trails, and a multipurpose field. Coyote Ridge Park, northeast of Monarch Boulevard and Hidden Pointe Boulevard, has athletic fields, a skate park, and covered picnic areas. Retreat Park is in The Retreat neighborhood, and Daniel's Gate Park is a smaller pocket park with a playground and a field. Daniels Park, a Denver Mountain Parks property, lies just west of the city limits as open ranch land.",
+      "A Castle Pines request is usually a wedding, a birthday, or a company reception at a house or a rented room. West-side lots often mean a driveway, a patio, and mature trees rather than a loading dock. Guests commonly drive in from Castle Rock, Lone Tree, and Highlands Ranch, so the party is already at home instead of at a separate golf stop. Tell us whether you are thinking of an indoor room, a covered patio, or a yard. We bring the simulator for that event and take it down afterward. We do not install or sell home simulators.",
+    ],
+    venue: "Castle Pines gatherings are usually at a private home or a rented room, not in a downtown ballroom. The golf can sit inside the party the host is already planning.",
+    planning: "A city park, a trail, or a shared neighborhood green is not a setup site unless the owner has approved the equipment. Send the street address, whether the plan is indoors or outside, photos of the path from the driveway, and a weather backup for anything outdoors.",
+    format: "A two-shot target challenge fits a wedding cocktail hour. A neighborhood birthday can stay casual so guests move between the yard and the house.",
+    faqs: [
+      ["Do you travel to Castle Pines for private events?", "Yes. Castle Pines is in Douglas County, inside the south end of the area we cover, between Lone Tree and Castle Rock. We come to the address for the rental and leave when the event is over. Start with the quote form and include the date, guest count, and whether you are looking at a room, a patio, or a yard. A request does not hold the date. Pricing is written for that event. We do not install or sell home golf simulators."],
+      ["What should I send for a Castle Pines house or patio?", "Send the address, photos from the street to the setup, and a note on ceiling height or tree cover. West-of-I-25 neighborhoods can have sloped drives and tight side yards. Say how many people will play and how many will watch, and whether you want a short reception challenge or casual turns. We use that to judge access before we quote the date."],
+      ["Can a Castle Pines company reception use a short game?", "Yes, when the room or patio has space for a swing and a few people waiting. A two-shot target game lets guests take a turn and go back to the reception. Tell us the agenda and about how long you want the station open. Clubs, the exact game, and whether someone is there to run it are confirmed in the quote, along with travel to that address."],
+    ],
+    nearby: ["castle-rock", "lone-tree", "highlands-ranch", "parker", "centennial"],
+    events: ["weddings", "private-parties", "corporate-events"],
+    image: "weddings",
+  },
+  {
+    slug: "thornton",
+    city: "Thornton",
+    region: "Denver Metro",
+    angle: "Office gatherings, family parties, and neighborhood celebrations",
+    description: "Mobile golf simulator rental in Thornton, Colorado for office gatherings, family parties, and neighborhood celebrations north of Denver. Request a quote.",
+    local: [
+      "Thornton is a home-rule city incorporated on June 12, 1956, and named for Dan Thornton, then governor of Colorado. Most of the city is in Adams County, with a portion reaching into Weld County, about 10 miles north of downtown Denver. Interstate 25 passes through Thornton, and Interstate 76 clips the southeast edge. Original Thornton was laid out in the mid-1950s as a planned residential community on what had been farmland. The city has kept growing north toward Brighton and outward from that first set of blocks.",
+      "Eastlake is the historic neighborhood in the north-central part of the city. It was platted in 1911 as a small agricultural town along the railroad, with a grain elevator and a street grid that still does not match the surrounding subdivisions, and Thornton annexed it in 1990. Northglenn sits to the west. The RTD N Line ends at Eastlake, so some guests may arrive by train as well as from Denver or Westminster by car. Newer residential streets surround that older core on the north, south, and east.",
+      "Margaret W. Carpenter Park, at 112th Avenue and Colorado Boulevard, is the large central park, with a recreation center, walking loops, and athletic fields the city uses for community gatherings such as Thorntonfest. A private rental is more often a house, a neighborhood room, or a meeting space near the highway than a festival on that lawn. Office areas along I-25 and family blocks farther north are different stops, so the street address matters. We bring the simulator for the event and remove it afterward. We do not install or sell home simulators.",
+    ],
+    venue: "Thornton events are often a house, a neighborhood room, or a meeting space rather than one downtown hall. A simulator can give mixed-age guests a short activity without adding another stop north of Denver.",
+    planning: "A public park, including Margaret W. Carpenter Park, needs the city's own approval before any equipment can be planned there, and we do not assume a shelter booking includes that. For a home or a private room, send the address, the carry-in path, power, and whether the setup is indoors or outside.",
+    format: "Short target turns fit a staff gathering so late arrivals can still join. A family party can use casual swings between food and conversation.",
+    faqs: [
+      ["Do you come to Thornton for company events and family parties?", "Yes. Thornton is in Adams County, north of Denver, and inside our metro service area. We travel to the address for the rental period and pack up when it ends. Use the quote form with the date, guest count, and whether the space is a meeting room, a house, or somewhere outside. Availability is confirmed with the quote, not by sending the form. The price is for that event. We do not install or sell home golf simulators."],
+      ["Does it matter where in Thornton the event is?", "Yes. Original Thornton, a room near I-25, and a house up by Eastlake are different drives and different carry-in paths. Eastlake's older grid and the RTD station are not themselves a setup. Tell us the cross streets or the full address, plus stairs, elevators, or a yard gate. We review that specific stop before we say the date works."],
+      ["Can beginners join a Thornton office gathering?", "The plan can stay with a short target game so people who do not golf can take one turn and step out. Tell us the headcount and how long the social actually runs. A family party can be looser. Clubs and whether an attendant is included are spelled out in the quote, after we see the room and the Thornton address."],
+    ],
+    nearby: ["denver", "westminster", "brighton", "broomfield"],
+    events: ["corporate-events", "private-parties", "weddings"],
+    image: "corporate-events",
+  },
+  {
+    slug: "erie",
+    city: "Erie",
+    region: "Northern Front Range",
+    angle: "Old Town gatherings, backyard parties, and company events",
+    title: "Erie, CO Mobile Golf Simulator Rental | Center Cut",
+    description: "Mobile golf simulator rental in Erie, Colorado for Old Town gatherings, backyard parties, and company events between Boulder and I-25. Request a quote.",
+    local: [
+      "Erie is a town in both Boulder and Weld counties, west of I-25. The town's planning area runs from the north side of State Highway 52 south to State Highway 7, and from U.S. 287 on the west toward the interstate on the east. County Line Road follows the Boulder-Weld line and is a main north-south route through town. Old Town still centers on Briggs Street, where older houses sit among the shops, a remnant of the coal-mining community that predates the subdivisions farther south.",
+      "Coal Creek Park, at 575 Kattell Street just east of Briggs Street, is about 6.5 acres, with walking trails, a picnic shelter, a playground, and a seasonal splash pad. Erie Community Park, at 450 Powers Street, has sports fields next to the community center. Off-street trails, including the Coal Creek and Rock Creek corridors, connect toward Lafayette, Louisville, and Broomfield. Newer neighborhoods fill in south toward Highway 7 and east toward I-25, so a Briggs Street party and a house near the highway are not the same site.",
+      "People ask about backyard birthdays, weddings, and smaller company gatherings, with guests driving from Boulder, Lafayette, Longmont, and Broomfield. An Old Town lot can be narrow, with mature trees and street parking. A newer yard south of downtown is often wider and still needs a photo of anything overhead. Say which one you have, and whether the activity would be in a garage, a patio, or a rented room. We rent the simulator for the event and take it with us. We do not install or sell home simulators.",
+    ],
+    venue: "Erie celebrations are usually at a house or a local room, with Old Town and the newer neighborhoods south of it as the two common settings. Golf can be one station during the party rather than a separate outing.",
+    planning: "Coal Creek Park and Erie Community Park are public parks, and a shelter reservation is not approval for a simulator. Send a private address, or the written approval and the exact area, plus photos, power, and how guests would line up off the walking path.",
+    format: "Casual turns fit a backyard birthday so people can come and go. A wedding can use a short target challenge during the cocktail hour and then close the station for dinner.",
+    faqs: [
+      ["Do you travel to Erie for backyard parties and weddings?", "Yes. Erie is inside our northern service area, between Boulder and I-25, in both Boulder and Weld counties. We come to the venue for the date and leave afterward. Put the address, indoor or outdoor plan, guest count, and hours on the quote form. We look at the drive and the carry-in before confirming. The price is for that booking. We do not install home simulators or sell them."],
+      ["What is different about an Old Town Erie yard?", "Briggs Street and the blocks around it are older and tighter than the subdivisions toward Highway 7. Send photos of the gate, the surface, and any trees or roof lines over the swing. A garage or a covered patio may be the simpler plan if the yard is small. A newer lot may have more open ground and a longer walk from the driveway. We need that picture before we quote."],
+      ["Can a small Erie company gathering use the rental?", "Yes, if the room or yard fits a swing and a few people watching. Tell us how many coworkers will be there and whether you want a quick target game or open practice. Guests may be coming from Boulder, Lafayette, or Broomfield, but the setup is still at your address. The quote covers travel, the hours, and the format after we see the space."],
+    ],
+    nearby: ["lafayette", "boulder", "longmont", "broomfield"],
+    events: ["private-parties", "weddings", "corporate-events"],
+    image: "private-parties",
+  },
+  {
+    slug: "brighton",
+    city: "Brighton",
+    region: "Denver Metro",
+    angle: "Community celebrations, company gatherings, and family parties",
+    description: "Mobile golf simulator rental in Brighton, Colorado for community celebrations, company gatherings, and family parties north of Denver. Request a quote.",
+    local: [
+      "Brighton is the county seat of Adams County, and the city also extends into Weld County. It incorporated in 1887 and sits about 20 miles north of downtown Denver along the South Platte River. Interstate 76 is the usual highway approach from Denver and Thornton. The street grid downtown is still a small-city center, with farm country and newer subdivisions around it rather than a high-rise core. Guests for a north-metro party often come up I-76 from Thornton or across from the Weld County side.",
+      "Historic downtown includes the Armory, a local landmark used as a performing arts center, along with shops on the main street. The city lists 22 neighborhood parks and five community parks. Benedict Park includes a disc golf course. Barr Lake State Park, east of town on Piccadilly Road, is a large reservoir park with trails, picnic sites, and a nature center, and it is known for birding along the Platte corridor.",
+      "Requests from Brighton are often a family party, a company gathering, or a community fundraiser. A downtown block, a house in a subdivision near I-76, and a site closer to the river are different reviews. Send the actual address so the drive from Denver and the carry-in path match the place you have. A short activity at the party is the fit, not a trip to a separate simulator business. We bring the equipment for the rental and take it away. We do not install or sell home simulators.",
+    ],
+    venue: "Brighton gatherings mix downtown rooms, neighborhood houses, and private sites near the South Platte. A simulator can be one part of a celebration that is already on the calendar.",
+    planning: "Barr Lake State Park and the city's parks need that agency's own approval, which we do not assume from a picnic reservation. A home, a rented room, or another private address is what we can review from the quote form. Include power, indoor or outdoor plans, and the guest count.",
+    format: "A family party can keep casual turns so children and adults share a short station. A fundraiser can use a timed target contest if the schedule has a clear window for it.",
+    faqs: [
+      ["Do you travel to Brighton for community and company events?", "Yes. Brighton is the Adams County seat, about 20 miles north of downtown Denver, and it is inside the area we cover up to Wellington. We travel to the address you send and leave when the rental ends. Start with the quote form: date, venue, indoor or outdoor plan, and guest count. We confirm the drive and the space together. Pricing is per event. We do not install or sell home golf simulators."],
+      ["Can the rental be part of a Brighton family party?", "That is a common request. Tell us whether the party is at home, in a rented room, or at another private site, and send photos if it is outside. A subdivision near I-76 and a house closer to downtown will not have the same access. Casual turns usually fit a mixed-age group better than a long round. We quote the hours you actually need."],
+      ["How should I describe an outdoor Brighton party?", "Send the surface, the path from the street, power, and a backup if the weather turns. A house near I-76 and a site closer to downtown do not load in the same way. If you also have an indoor room, describe both and say which one you prefer. We compare those options, the guest count, and the date when we write the quote."],
+    ],
+    nearby: ["thornton", "denver", "westminster"],
+    events: ["private-parties", "corporate-events", "tournaments-fundraisers"],
+    image: "private-parties",
+  },
+  {
+    slug: "lafayette",
+    city: "Lafayette",
+    region: "Boulder County",
+    angle: "Old Town parties, weddings, and neighborhood celebrations",
+    description: "Mobile golf simulator rental in Lafayette, Colorado for Old Town parties, weddings, and neighborhood celebrations in Boulder County. Request a custom quote.",
+    local: [
+      "Lafayette is a Boulder County city south of the Boulder-to-Erie stretch and north of Broomfield, with Louisville to the west. Old Town runs along Public Road, the main street, where small blocks, local shops, and houses sit close to the sidewalk. City hall is on South Public Road. Many gatherings people ask about draw guests from Boulder, Erie, and Broomfield in the same afternoon, so the party stays in town instead of adding a drive to a golf course.",
+      "Waneka Lake Park, at 1600 Caria Drive west of Public Road, covers 147 acres. The city describes a 1.2-mile fitness trail around the lake, picnic shelters, and room for walking and wildlife viewing. It is the large public park in Lafayette. The streets east and west of Public Road, and the neighborhoods toward the Erie and Broomfield lines, are where home parties actually happen.",
+      "A Lafayette booking is usually a wedding, a birthday, or a company social at a house or a rented room. Old Town lots can be tight, with alleys and street parking instead of a wide driveway, and trees close to the house. A street farther from Public Road may have a broader yard and a simpler path from the garage. Photograph the difference and send it with the quote. The simulator is rented for the event and leaves with us. We do not install or sell home simulators.",
+    ],
+    venue: "Lafayette events are often an Old Town house, a neighborhood yard, or a rented room within a short drive of Boulder and Broomfield. The activity can stay on site for the part of the day you choose.",
+    planning: "Waneka Lake Park and other public grounds need the city's approval before equipment can be considered, and we do not treat a park visit or a shelter hold as that approval. Send a private address or the approved area, plus photos, power, and whether you want the station indoors or outside.",
+    format: "A wedding can open a short target station before dinner. A neighborhood party can leave the format casual so guests drift between the yard and the table.",
+    faqs: [
+      ["Do you come to Lafayette for weddings and neighborhood parties?", "Yes. Lafayette is in Boulder County, inside our service area, between Louisville, Broomfield, and Erie. We bring the simulator to the venue and remove it when the event ends. Use the quote form with the date, address, guest count, and indoor or outdoor plan. We review access before we confirm. The quote includes the price for that date. We do not install or sell home golf simulators."],
+      ["Will an Old Town Lafayette house work?", "Sometimes. Public Road blocks are close together, and a safe swing needs more than a sidewalk. Send the yard or room dimensions, the path from the street or the alley, and anything overhead. If the lot is too tight, a rented room may be the clearer plan. We will say so after we see the photos rather than guessing from the city name."],
+      ["Can coworkers from Boulder and Broomfield share a Lafayette setup?", "Yes. The point of bringing the simulator to Lafayette is that guests from those cities can stay at one party. Tell us the headcount and whether you want a brief target game during a company social or looser turns at a private celebration. The quote confirms travel to your address, the hours, and the format that fits the space."],
+    ],
+    nearby: ["erie", "boulder", "broomfield", "longmont"],
+    events: ["weddings", "private-parties", "corporate-events"],
+    image: "weddings",
+  },
 ];
 
 const liveEventSlugs = new Set(events.map(event => event.slug));
@@ -455,7 +574,13 @@ function assertLocations(items: readonly Location[]) {
   for (const item of items) {
     if (item.local.length < 2) throw new Error(`${item.slug} needs local context`);
     if (item.faqs.length !== 3) throw new Error(`${item.slug} needs 3 FAQs`);
-    if (item.nearby.length < 3 || item.nearby.length > 5) throw new Error(`${item.slug} needs 3 to 5 nearby cities`);
+    if (item.nearby.length < 3 || item.nearby.length > 6) throw new Error(`${item.slug} needs 3 to 6 nearby cities`);
+    const title = item.title ?? cityTitle(item.city);
+    const description = item.description ?? cityDescription(item.city, item.angle);
+    if (item.title || item.description) {
+      if (title.length < 50 || title.length > 60) throw new Error(`${item.slug} title is ${title.length} characters: ${title}`);
+      if (description.length < 150 || description.length > 160) throw new Error(`${item.slug} description is ${description.length} characters: ${description}`);
+    }
     if (new Set(item.nearby).size !== item.nearby.length) throw new Error(`${item.slug} repeats a nearby city`);
     for (const slug of item.nearby) {
       if (slug === item.slug || !slugs.has(slug)) throw new Error(`${item.slug} nearby is not a live city page: ${slug}`);

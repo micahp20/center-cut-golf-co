@@ -5,6 +5,16 @@ import { locations } from "./locations/catalog";
 const published = new Date("2026-12-01T00:00:00.000Z");
 const refreshed = new Date("2026-12-02T00:00:00.000Z");
 const refreshedCities = new Set([
+  "castle-pines",
+  "thornton",
+  "erie",
+  "brighton",
+  "lafayette",
+  "castle-rock",
+  "denver",
+  "westminster",
+  "longmont",
+  "broomfield",
   "boulder",
   "golden",
   "fort-collins",
@@ -29,7 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     entry("", "weekly", 1, refreshed),
     entry("/events", "weekly", 0.8),
-    entry("/locations", "weekly", 0.8),
+    entry("/locations", "weekly", 0.8, refreshed),
     entry("/book", "monthly", 0.7),
     entry("/faq", "monthly", 0.6),
     entry("/contact", "monthly", 0.5),

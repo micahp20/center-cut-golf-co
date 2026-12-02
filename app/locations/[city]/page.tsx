@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { city } = await params;
   const loc = locationBySlug(city);
   if (!loc) notFound();
-  const { title, description } = pageMeta(cityTitle(loc.city), cityDescription(loc.city, loc.angle));
+  const { title, description } = pageMeta(loc.title ?? cityTitle(loc.city), loc.description ?? cityDescription(loc.city, loc.angle));
   const url = `https://centercutgolfco.com/locations/${loc.slug}`;
   const size = eventPhotoSize(loc.image);
   return {
