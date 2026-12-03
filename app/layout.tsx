@@ -79,6 +79,7 @@ const serviceRegions = [
       "Louisville",
       "Berthoud",
       "Johnstown",
+      "Frederick",
       "Wellington"
     ]
   }
