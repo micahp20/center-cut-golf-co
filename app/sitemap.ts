@@ -5,6 +5,23 @@ import { locations } from "./locations/catalog";
 const published = new Date("2026-12-01T00:00:00.000Z");
 const refreshed = new Date("2026-12-02T00:00:00.000Z");
 const expanded = new Date("2026-12-03T00:00:00.000Z");
+const batch = new Date("2026-12-04T00:00:00.000Z");
+const batchCities = new Set([
+  "englewood",
+  "cherry-hills-village",
+  "northglenn",
+  "superior",
+  "commerce-city",
+  "littleton",
+  "lakewood",
+  "greenwood-village",
+  "thornton",
+  "westminster",
+  "broomfield",
+  "denver",
+  "brighton",
+  "louisville",
+]);
 const expandedCities = new Set([
   "greenwood-village",
   "louisville",
@@ -58,7 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     entry("", "weekly", 1, refreshed),
     entry("/events", "weekly", 0.8),
-    entry("/locations", "weekly", 0.8, expanded),
+    entry("/locations", "weekly", 0.8, batch),
     entry("/book", "monthly", 0.7),
     entry("/faq", "monthly", 0.6),
     entry("/contact", "monthly", 0.5),
@@ -68,7 +85,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       `/locations/${location.slug}`,
       "monthly",
       0.7,
-      expandedCities.has(location.slug) ? expanded : refreshedCities.has(location.slug) ? refreshed : published,
+      batchCities.has(location.slug) ? batch : expandedCities.has(location.slug) ? expanded : refreshedCities.has(location.slug) ? refreshed : published,
     )),
   ];
 }
