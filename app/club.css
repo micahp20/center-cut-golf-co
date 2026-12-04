@@ -179,6 +179,14 @@ a:focus-visible,button:focus-visible { outline:3px solid #218fd1; outline-offset
 .home-areas ul { list-style:none; display:flex; flex-wrap:wrap; gap:.55rem 1.2rem; margin:1rem 0 0; padding:0; }
 .home-areas li a { text-decoration:underline; text-underline-offset:.2em; }
 
+.home-facts { padding-bottom:clamp(2.6rem,5vw,4.5rem); }
+.home-facts h2 { margin:0 0 1rem; font:normal clamp(1.7rem,3vw,2.4rem)/1.15 Georgia,serif; letter-spacing:-.03em; }
+.home-facts dl { display:grid; gap:.75rem; margin:0; }
+.home-facts dl > div { padding:.95rem 1.1rem 1.05rem; background:white; border:1px solid #e6e4d9; border-top:4px solid #35634d; border-radius:.45rem; }
+.home-facts dt { margin:0 0 .3rem; font-weight:700; }
+.home-facts dd { margin:0; max-width:46rem; color:#40564b; line-height:1.65; }
+.home-facts a { text-decoration:underline; text-underline-offset:.2em; }
+
 @media(max-width:850px) {
   .club-header nav { position:relative; }
   .event-menu { position:static; }
