@@ -73,11 +73,12 @@ function entry(path: string, changeFrequency: Frequency, priority: number, lastM
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    entry("", "weekly", 1, refreshed),
+    entry("", "weekly", 1, batch),
     entry("/events", "weekly", 0.8),
     entry("/locations", "weekly", 0.8, batch),
     entry("/book", "monthly", 0.7),
     entry("/faq", "monthly", 0.6),
+    entry("/llms.txt", "monthly", 0.4, batch),
     entry("/contact", "monthly", 0.5),
     entry("/privacy", "yearly", 0.3),
     ...events.map(event => entry(`/events/${event.slug}`, "monthly", 0.7, refreshed)),

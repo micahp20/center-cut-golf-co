@@ -98,6 +98,23 @@ export default function Home() {
       </ul>
       <Link className="text-link" href="/locations">All service areas</Link>
     </section>
+    <section className="home-facts container" aria-labelledby="home-facts-title">
+      <h2 id="home-facts-title">Center Cut Golf Co</h2>
+      <dl>
+        <div>
+          <dt>Business</dt>
+          <dd>Center Cut Golf Co provides mobile golf simulator rentals for events in Colorado. We bring the simulator to the venue for the event. We do not install or sell home golf simulators.</dd>
+        </div>
+        <div>
+          <dt>Service area</dt>
+          <dd>The Front Range and Denver region, including South Denver and Denver Metro, and Northern Colorado, from Castle Rock to Wellington.</dd>
+        </div>
+        <div>
+          <dt>Contact</dt>
+          <dd><a href="tel:+17209281208">(720) 928-1208</a> · <a href="mailto:info@centercutgolfco.com">info@centercutgolfco.com</a></dd>
+        </div>
+      </dl>
+    </section>
     <section className="plan"><div className="container plan-inner"><div>
       <h2>Have a date in mind?</h2><p>Send your date, venue and guest count. We’ll check availability and put together a quote for your event.</p>
     </div><Link href="/book" className="button home-quote-button">Get My Event Quote</Link></div></section>
