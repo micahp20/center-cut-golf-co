@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { Fragment } from "react";
 import { notFound } from "next/navigation";
 import JsonLd from "../../json-ld";
 import { pageMeta } from "../../seo";
-import { serviceJsonLd } from "../../schema";
+import { faqJsonLd, serviceJsonLd } from "../../schema";
 import { locationBySlug } from "../../locations/catalog";
-import { eventPhoto, eventPhotoSize, events, siteUrl } from "../catalog";
+import { eventPhoto, eventPhotoSize, events, siteUrl, type RichText } from "../catalog";
 
 type EventPageProps = { params: Promise<{ event: string }> };
 
@@ -53,6 +54,7 @@ export default async function EventPage({ params }: EventPageProps) {
   return (
     <>
       <JsonLd data={serviceJsonLd(details)} />
+      {details.faqs ? <JsonLd data={faqJsonLd([{ items: details.faqs }])} /> : null}
       <section className="event-feature">
         <div className="container event-feature-inner">
           <div>
@@ -68,6 +70,23 @@ export default async function EventPage({ params }: EventPageProps) {
         {details.sections.map(([heading, body]) => (
           <div key={heading}><h2>{heading}</h2><p>{body}</p></div>
         ))}
+        {details.holiday ? (
+          <div className="event-note">
+            <h2>{details.holiday.heading}</h2>
+            {details.holiday.paragraphs.map((parts, index) => <RichParagraph key={index} parts={parts} />)}
+          </div>
+        ) : null}
+        {details.faqs ? (
+          <div className="event-faqs">
+            <h2>Company holiday party questions</h2>
+            {details.faqs.map(([question, answer]) => (
+              <details className="faq-item" key={question}>
+                <summary>{question}<span className="faq-plus" aria-hidden="true">+</span></summary>
+                <p>{answer}</p>
+              </details>
+            ))}
+          </div>
+        ) : null}
       </section>
       <section className="container event-areas">
         <h2>Service areas</h2>
@@ -84,5 +103,15 @@ export default async function EventPage({ params }: EventPageProps) {
         </div>
       </section>
     </>
+  );
+}
+
+function RichParagraph({ parts }: { parts: RichText }) {
+  return (
+    <p>
+      {parts.map((part, index) => typeof part === "string"
+        ? <Fragment key={index}>{part}</Fragment>
+        : <Link key={index} href={part.href}>{part.label}</Link>)}
+    </p>
   );
 }
