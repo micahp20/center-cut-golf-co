@@ -87,6 +87,22 @@ export function cityServiceJsonLd(loc: { slug: string; city: string; angle: stri
   };
 }
 
+export function locationsItemListJsonLd(items: readonly { slug: string; city: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "Mobile golf simulator rental service areas by county",
+    itemListOrder: "https://schema.org/ItemListOrderAscending",
+    numberOfItems: items.length,
+    itemListElement: items.map((item, index) => ({
+      "@type": "ListItem",
+      position: index + 1,
+      name: `${item.city}, Colorado`,
+      url: `${siteUrl}/locations/${item.slug}`,
+    })),
+  };
+}
+
 export function faqJsonLd(groups: { items: readonly (readonly string[])[] }[]) {
   return {
     "@context": "https://schema.org",

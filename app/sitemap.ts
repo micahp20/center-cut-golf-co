@@ -6,6 +6,7 @@ const published = new Date("2026-12-01T00:00:00.000Z");
 const refreshed = new Date("2026-12-02T00:00:00.000Z");
 const expanded = new Date("2026-12-03T00:00:00.000Z");
 const batch = new Date("2026-12-04T00:00:00.000Z");
+const seasonal = new Date("2026-12-05T00:00:00.000Z");
 const batchCities = new Set([
   "englewood",
   "cherry-hills-village",
@@ -75,13 +76,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     entry("", "weekly", 1, batch),
     entry("/events", "weekly", 0.8),
-    entry("/locations", "weekly", 0.8, batch),
+    entry("/locations", "weekly", 0.8, seasonal),
     entry("/book", "monthly", 0.7),
     entry("/faq", "monthly", 0.6),
     entry("/llms.txt", "monthly", 0.4, batch),
     entry("/contact", "monthly", 0.5),
     entry("/privacy", "yearly", 0.3),
-    ...events.map(event => entry(`/events/${event.slug}`, "monthly", 0.7, refreshed)),
+    ...events.map(event => entry(
+      `/events/${event.slug}`,
+      "monthly",
+      0.7,
+      event.slug === "corporate-events" || event.slug === "private-parties" ? seasonal : refreshed,
+    )),
     ...locations.map(location => entry(
       `/locations/${location.slug}`,
       "monthly",
