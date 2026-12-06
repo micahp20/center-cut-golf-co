@@ -95,6 +95,14 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   const analyticsEnabled = measurementId && /^G-[A-Z0-9]+$/.test(measurementId);
 
   return <html lang="en"><body>
+    {analyticsEnabled && (
+      <script
+        id="center-cut-analytics"
+        dangerouslySetInnerHTML={{
+          __html: `window.dataLayer=window.dataLayer||[];window.gtag=window.gtag||function(){window.dataLayer.push(arguments);};window.gtag('js',new Date());window.gtag('config',${JSON.stringify(measurementId)},{allow_google_signals:false,allow_ad_personalization_signals:false});`,
+        }}
+      />
+    )}
     <JsonLd data={siteJsonLd()} />
     <header className="club-header">
       <Link className="club-brand" href="/">
@@ -139,15 +147,6 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <>
         <PhoneClickTracker />
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`} strategy="afterInteractive" />
-        <Script id="center-cut-analytics" strategy="afterInteractive">{`
-          window.dataLayer = window.dataLayer || [];
-          window.gtag = function () { window.dataLayer.push(arguments); };
-          window.gtag('js', new Date());
-          window.gtag('config', ${JSON.stringify(measurementId)}, {
-            allow_google_signals: false,
-            allow_ad_personalization_signals: false
-          });
-        `}</Script>
       </>
     )}
   </body></html>;

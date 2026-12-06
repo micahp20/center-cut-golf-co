@@ -3,8 +3,8 @@ import QuoteForm from "./quote-form";
 import { pageMeta } from "../seo";
 
 const { title, description } = pageMeta(
-  "Mobile Golf Simulator Rental Quote | Center Cut",
-  "Request a custom quote for a mobile golf simulator rental in South Denver, Denver Metro, or Northern Colorado. No payment required.",
+  "Request a Golf Simulator Quote | Center Cut Golf Co",
+  "Request a quote or check availability for Center Cut Golf Co mobile golf simulator event rentals on the Colorado Front Range, from Castle Rock to Wellington.",
 );
 
 export const metadata: Metadata = {
@@ -13,13 +13,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://centercutgolfco.com/book" },
 };
 
-export default async function Book({
-  searchParams,
-}: {
-  searchParams: Promise<{ event?: string | string[]; city?: string | string[] }> ;
-}) {
-  const { event, city } = await searchParams;
-
+export default function Book() {
   return (
     <>
       <section className="pagehero quote-hero">
@@ -29,7 +23,7 @@ export default async function Book({
         </div>
       </section>
       <div className="container quote-layout">
-        <QuoteForm eventType={typeof event === "string" ? event : undefined} city={typeof city === "string" ? city : undefined} />
+        <QuoteForm />
         <aside className="quote-help" aria-labelledby="quote-next">
           <h2 id="quote-next">What happens next?</h2>
           <p>We’ll review your date, venue, and guest count, then follow up by email about availability, setup, and pricing.</p>

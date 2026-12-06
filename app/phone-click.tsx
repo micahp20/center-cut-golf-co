@@ -1,8 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-
-type Gtag = (command: "event", eventName: "phone_click", params: { link_url: string; page_path: string }) => void;
+import { trackEvent } from "../lib/analytics";
 
 export default function PhoneClickTracker() {
   useEffect(() => {
@@ -12,9 +11,7 @@ export default function PhoneClickTracker() {
       const link = target.closest("a");
       const href = link?.getAttribute("href");
       if (!href || !href.toLowerCase().startsWith("tel:")) return;
-      const gtag = (window as Window & { gtag?: Gtag }).gtag;
-      if (!gtag) return;
-      gtag("event", "phone_click", {
+      trackEvent("phone_click", {
         link_url: href,
         page_path: window.location.pathname,
       });
