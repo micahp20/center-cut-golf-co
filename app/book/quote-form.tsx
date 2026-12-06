@@ -1,16 +1,34 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { FormEvent } from "react";
+import { trackEvent } from "../../lib/analytics";
 
 const eventTypes = ["Corporate", "Wedding", "Birthday", "Private Party", "Golf Tournament", "Fundraiser", "Other"];
 
 export default function QuoteForm({ eventType, city }: { eventType?: string; city?: string }) {
   const startedAt = useRef(Date.now());
   const sending = useRef(false);
+  const formRef = useRef<HTMLFormElement>(null);
   const [busy, setBusy] = useState(false);
   const [status, setStatus] = useState<{ message: string; error: boolean }>();
   const selectedType = eventType && eventTypes.includes(eventType) ? eventType : "";
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const event = params.get("event");
+    const nextCity = params.get("city");
+    const form = formRef.current;
+    if (!form) return;
+    if (event && eventTypes.includes(event)) {
+      const select = form.elements.namedItem("event_type");
+      if (select instanceof HTMLSelectElement && select.value === "") select.value = event;
+    }
+    if (nextCity) {
+      const input = form.elements.namedItem("city");
+      if (input instanceof HTMLInputElement && input.value === "") input.value = nextCity;
+    }
+  }, []);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -34,10 +52,7 @@ export default function QuoteForm({ eventType, city }: { eventType?: string; cit
         setStatus({ message: result?.error || "We couldn’t send your request. Please try again or call us.", error: true });
         return;
       }
-      if (response.status === 201) {
-        const analytics = window as Window & { gtag?: (command: "event", eventName: string) => void };
-        analytics.gtag?.("event", "generate_lead");
-      }
+      if (response.status === 201) trackEvent("generate_lead");
       form.reset();
       startedAt.current = Date.now();
       setStatus({ message: "Request received! We’ll email you to follow up about availability and pricing.", error: false });
@@ -50,7 +65,7 @@ export default function QuoteForm({ eventType, city }: { eventType?: string; cit
   }
 
   return (
-    <form className="form quote-form" onSubmit={submit} aria-labelledby="quote-details" aria-busy={busy}>
+    <form ref={formRef} className="form quote-form" onSubmit={submit} aria-labelledby="quote-details" aria-busy={busy}>
       <h2 id="quote-details">Tell us about your event</h2>
       <p className="quote-required">Fields marked * are required.</p>
       <div className="twocol">
