@@ -7,6 +7,14 @@ const refreshed = new Date("2026-12-02T00:00:00.000Z");
 const expanded = new Date("2026-12-03T00:00:00.000Z");
 const batch = new Date("2026-12-04T00:00:00.000Z");
 const seasonal = new Date("2026-12-05T00:00:00.000Z");
+const northernTowns = new Date("2026-12-07T00:00:00.000Z");
+const northernTownCities = new Set([
+  "firestone",
+  "timnath",
+  "severance",
+  "frederick",
+  "englewood",
+]);
 const batchCities = new Set([
   "englewood",
   "cherry-hills-village",
@@ -92,7 +100,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       `/locations/${location.slug}`,
       "monthly",
       0.7,
-      batchCities.has(location.slug) ? batch : expandedCities.has(location.slug) ? expanded : refreshedCities.has(location.slug) ? refreshed : published,
+      northernTownCities.has(location.slug) ? northernTowns : batchCities.has(location.slug) ? batch : expandedCities.has(location.slug) ? expanded : refreshedCities.has(location.slug) ? refreshed : published,
     )),
   ];
 }

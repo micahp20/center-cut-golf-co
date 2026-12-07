@@ -67,15 +67,15 @@ export const countySections: readonly CountySection[] = [
     id: "county-larimer",
     name: "Larimer County",
     jump: "Larimer",
-    intro: "Fort Collins is the Larimer County seat and the largest city in this part of Northern Colorado. Loveland sits to the south, Berthoud between Loveland and Longmont, and Wellington, just north of Fort Collins, is the northern boundary of the drive from Castle Rock. Weddings, company parties, community celebrations, and backyard gatherings can be quoted here, and availability and the price are confirmed before anyone is booked.",
-    slugs: ["berthoud", "loveland", "fort-collins", "wellington"],
+    intro: "Fort Collins is the Larimer County seat and the largest city in this part of Northern Colorado. Loveland and Berthoud sit to the south, Timnath is east of Fort Collins along I-25, and Wellington, just north of Fort Collins, is the northern boundary of the drive from Castle Rock. Weddings, company parties, community celebrations, and backyard gatherings can be quoted here, and availability and the price are confirmed before anyone is booked.",
+    slugs: ["berthoud", "loveland", "fort-collins", "timnath", "wellington"],
   },
   {
     id: "county-weld",
     name: "Weld County",
     jump: "Weld",
-    intro: "Greeley is the Weld County seat, east of Fort Collins and Loveland, and Windsor, Johnstown, Frederick, and Erie are the other communities we cover in this county. Exhibitions, charity events, neighborhood gatherings, and smaller company events are the requests that fit, from the Carbon Valley to the I-25 corridor. Travel to the specific address, the space, and availability are confirmed together on the quote, and a request does not reserve the date.",
-    slugs: ["erie", "frederick", "johnstown", "windsor", "greeley"],
+    intro: "Greeley is the Weld County seat, east of Fort Collins and Loveland, and Windsor, Severance, Johnstown, Frederick, Firestone, and Erie are the other communities we cover in this county. Exhibitions, charity events, neighborhood gatherings, and smaller company events are the requests that fit, from the Carbon Valley to the I-25 corridor. Travel to the specific address, the space, and availability are confirmed together on the quote, and a request does not reserve the date.",
+    slugs: ["erie", "frederick", "firestone", "johnstown", "windsor", "severance", "greeley"],
   },
 ];
 

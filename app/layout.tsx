@@ -73,11 +73,13 @@ const serviceRegions = [
     "title": "Northern Colorado",
     "cities": [
       "Fort Collins",
+      "Timnath",
       "Loveland",
       "Longmont",
       "Boulder",
       "Greeley",
       "Windsor",
+      "Severance",
       "Erie",
       "Lafayette",
       "Louisville",
@@ -85,6 +87,7 @@ const serviceRegions = [
       "Berthoud",
       "Johnstown",
       "Frederick",
+      "Firestone",
       "Wellington"
     ]
   }
