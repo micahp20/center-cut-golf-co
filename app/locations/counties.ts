@@ -39,8 +39,8 @@ export const countySections: readonly CountySection[] = [
     id: "county-jefferson",
     name: "Jefferson County",
     jump: "Jefferson",
-    intro: "Golden is the Jefferson County seat, west of Denver where the plains meet the foothills, and Lakewood and Arvada sit on this side of the metro. Golf outings, weddings, team events, community fundraisers, and family parties are the gatherings we review. Share the venue and whether the setup would be indoors or outside so the space can be checked before the date is quoted.",
-    slugs: ["golden", "lakewood", "arvada"],
+    intro: "Golden is the Jefferson County seat, west of Denver where the plains meet the foothills. Morrison sits at the mouth of Bear Creek Canyon, and Wheat Ridge, Lakewood, and Arvada cover the neighborhoods between Denver and those foothills, with Edgewater included on the Wheat Ridge page. Golf outings, weddings, team events, and family parties are the gatherings we review, and the quote checks the space before the date is booked.",
+    slugs: ["golden", "morrison", "wheat-ridge", "lakewood", "arvada"],
   },
   {
     id: "county-adams",
@@ -74,8 +74,8 @@ export const countySections: readonly CountySection[] = [
     id: "county-weld",
     name: "Weld County",
     jump: "Weld",
-    intro: "Greeley is the Weld County seat, east of Fort Collins and Loveland, and Windsor, Severance, Johnstown, Frederick, Firestone, and Erie are the other communities we cover in this county. Exhibitions, charity events, neighborhood gatherings, and smaller company events are the requests that fit, from the Carbon Valley to the I-25 corridor. Travel to the specific address, the space, and availability are confirmed together on the quote, and a request does not reserve the date.",
-    slugs: ["erie", "frederick", "firestone", "johnstown", "windsor", "severance", "greeley"],
+    intro: "Greeley is the Weld County seat, east of Fort Collins and Loveland. Windsor, Severance, Johnstown, Milliken, Mead, Frederick, Firestone, and Erie are the other communities with pages in this county, and Evans is covered on the Greeley page. Neighborhood gatherings, company events, exhibitions, and charity events are the requests that fit, from the Carbon Valley to the plains east of I-25, and a request does not reserve the date.",
+    slugs: ["erie", "frederick", "firestone", "mead", "johnstown", "milliken", "windsor", "severance", "greeley"],
   },
 ];
 
