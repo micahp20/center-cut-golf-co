@@ -2,6 +2,11 @@ export const siteUrl = "https://centercutgolfco.com";
 
 export type RichText = readonly (string | { readonly href: string; readonly label: string })[];
 
+export type EventNote = {
+  heading: string;
+  paragraphs: readonly RichText[];
+};
+
 export type EventPage = {
   slug: string;
   name: string;
@@ -14,10 +19,9 @@ export type EventPage = {
   quoteType: string;
   cities: readonly string[];
   sections: readonly (readonly [string, string])[];
-  holiday?: {
-    heading: string;
-    paragraphs: readonly RichText[];
-  };
+  holiday?: EventNote;
+  seasonal?: EventNote;
+  faqHeading?: string;
   faqs?: readonly (readonly [string, string])[];
 };
 
@@ -62,9 +66,33 @@ export const events: readonly EventPage[] = [
         ],
       ],
     },
+    seasonal: {
+      heading: "Summer company picnics & team outings",
+      paragraphs: [
+        [
+          "A summer company picnic or team outing can give the simulator one station on a lawn, a patio, or an indoor room held as a weather backup. Center Cut Golf Co brings the simulator to the gathering along the Colorado Front Range, from Castle Rock to Wellington, and removes it when the rental ends. A closest-to-the-pin challenge or a few practice swings gives coworkers who do not play a reason to stop by, then return to lunch and the rest of the outing. Short turns keep a long line from building when the whole company is on site at once.",
+        ],
+        [
+          "Picnics in ",
+          { href: "/locations/centennial", label: "Centennial" },
+          " and staff gatherings in ",
+          { href: "/locations/westminster", label: "Westminster" },
+          " are often at an office campus, a reserved park shelter, or a hotel lawn. Team outings in ",
+          { href: "/locations/broomfield", label: "Broomfield" },
+          " and ",
+          { href: "/locations/golden", label: "Golden" },
+          " may be the afternoon piece of a longer day. If the plan is outside, say so, and name an indoor room you can move to if the weather turns. Tell us the date, the address, the headcount, and the hours you want the station open, plus any notes about power and the path from parking. We review that site and confirm availability and the price before anyone is booked. The ",
+          { href: "/book?event=Corporate", label: "quote form" },
+          " does not reserve the date. We do not install or sell home simulators.",
+        ],
+      ],
+    },
+    faqHeading: "Company event questions",
     faqs: [
       ["Can you bring a golf simulator to an office holiday party in the Denver area?", "Yes. Center Cut Golf Co can review an indoor office, hotel, or other event space for a company holiday party in the Denver area and Northern Colorado, from Castle Rock to Wellington. Use the quote form with the date, address, guest count, and the hours you want it running. We confirm availability, the room, and the price before booking. Sending the form does not reserve the date. The simulator is rented for the party and removed afterward."],
       ["What should we plan for a Northern Colorado company holiday party?", "An indoor office or event space is the usual fit, with room for a swing and a few people waiting off to the side. Tell us about power, the door or freight path, and whether you want a short target game during the reception. We look at that specific address, including stops in Fort Collins and the other Northern Colorado cities we serve, and we say whether it looks workable before anyone is booked. We do not install or sell home simulators."],
+      ["Can you bring a golf simulator to a summer company picnic?", "Yes. Center Cut Golf Co can review a lawn, patio, or indoor backup room for a company picnic or team outing on the Colorado Front Range, from Castle Rock to Wellington. Use the quote form with the date, address, guest count, and the hours you want the station open. If the plan is outside, describe the surface, power, and an indoor room you can use if the weather changes. We confirm availability, the site, and the price before booking. Sending the form does not reserve the date. The simulator is rented for the outing and removed afterward."],
+      ["How should a team outing include people who do not play golf?", "Short turns usually fit a picnic better than a full round. A closest-to-the-pin station lets coworkers take one shot and return to lunch or the rest of the outing. Tell us how many people you expect at the station at once, where they will wait, and whether the setup is on a lawn, a patio, or indoors. We look at that address and say whether it looks workable before anyone is booked. We do not install or sell home simulators."],
     ],
   },
   {
@@ -116,6 +144,32 @@ export const events: readonly EventPage[] = [
         ],
       ],
     },
+    seasonal: {
+      heading: "Graduation parties",
+      paragraphs: [
+        [
+          "A spring graduation party on the Colorado Front Range is often an open house. Classmates, cousins, and neighbors stop through a backyard, a clubhouse, or a rented room between photos and cake. Center Cut Golf Co brings a mobile golf simulator to that gathering, from Castle Rock to Wellington, and takes it down when the rental ends. Short turns let a new graduate who has never swung a club take one shot, and they let a relative who already plays try a closest-to-the-pin challenge without turning the afternoon into a full round. People can rotate through while the rest of the party keeps moving.",
+        ],
+        [
+          "High school celebrations in ",
+          { href: "/locations/highlands-ranch", label: "Highlands Ranch" },
+          " and ",
+          { href: "/locations/arvada", label: "Arvada" },
+          " are often at a house or an HOA room. College gatherings in ",
+          { href: "/locations/boulder", label: "Boulder" },
+          " and ",
+          { href: "/locations/fort-collins", label: "Fort Collins" },
+          " may be at a family home or another indoor venue the graduate's family has reserved. Tell us which kind of space you have, whether the simulator would sit in a yard or inside, and name an indoor backup if the plan depends on the weather. Include the date, the address, about how many guests will come and go, and the hours you want the station open. We review that site and confirm availability and the price before anyone is booked. The ",
+          { href: "/book?event=Private%20Party", label: "quote form" },
+          " does not reserve the date. We do not install or sell home simulators.",
+        ],
+      ],
+    },
+    faqHeading: "Graduation party questions",
+    faqs: [
+      ["Can you bring a golf simulator to a high school or college graduation party?", "Yes. Center Cut Golf Co can review a backyard, clubhouse, or rented room for a graduation open house on the Colorado Front Range, from Castle Rock to Wellington. Use the quote form with the date, address, whether the setup would be outside or indoors, and the hours you want it running. If the party is in a yard, name an indoor backup. We confirm the space, availability, and the price before booking. Sending the form does not reserve the date. The simulator is rented for the party and removed afterward. We do not install or sell home simulators."],
+      ["What should we plan when graduates and relatives will take turns?", "An open house usually fits short turns better than a long round. A closest-to-the-pin challenge lets people who rarely play take one shot and go back to cake and conversation. Tell us about the room or yard, overhead clearance, power, and where guests will wait so they are not standing in the swing path. We look at that address and say whether it looks workable before anyone is booked."],
+    ],
   },
   {
     slug: "conferences-trade-shows",
@@ -148,6 +202,32 @@ export const events: readonly EventPage[] = [
       ["Add a side event to your schedule", "Use the simulator as a warm-up during check-in, a sponsor station near the clubhouse, or an activity during the post-round reception. A closest-to-the-pin challenge gives guests a quick contest they can join between other parts of the event."],
       ["Plan the format and location", "Share the tournament schedule, expected traffic, and whether the station will be indoors or outside. If it’s for a fundraiser, tell us your goals and how you’d like the contest or sponsor activity to fit into the event."],
     ],
+    seasonal: {
+      heading: "Fall tournaments & charity fundraisers",
+      paragraphs: [
+        [
+          "Fall is a common time for a charity scramble, a school or booster fundraiser, and a league's last event of the year. A mobile golf simulator can sit beside that schedule as a closest-to-the-pin or long-drive station during check-in, between groups, or at the reception. Center Cut Golf Co brings the simulator to the course, clubhouse, or other venue on the Colorado Front Range, from Castle Rock to Wellington, and takes it down when the rental ends. Guests who are not playing the round can still take a turn, which helps when a fundraiser includes sponsors, families, and people who do not want a full 18 holes.",
+        ],
+        [
+          "Golf fundraisers in ",
+          { href: "/locations/windsor", label: "Windsor" },
+          " and ",
+          { href: "/locations/golden", label: "Golden" },
+          ", charity events in ",
+          { href: "/locations/loveland", label: "Loveland" },
+          ", and community fundraisers in ",
+          { href: "/locations/lakewood", label: "Lakewood" },
+          " each need a defined place for the station: an indoor room, a tent the organizer has already arranged, or a level outdoor area with power. Tell us the date, the address, when guests will actually be at the station, and whether this is a school or booster event, another charity, or a season-ending league gathering. Share the contest format you have in mind. We review the site and confirm availability and the price before anyone is booked. The ",
+          { href: "/book?event=Golf%20Tournament", label: "quote form" },
+          " does not reserve the date. We do not install or sell home simulators.",
+        ],
+      ],
+    },
+    faqHeading: "Tournament and fundraiser questions",
+    faqs: [
+      ["Can a fall tournament add a closest-to-the-pin or long-drive contest?", "Yes. Center Cut Golf Co can review a clubhouse, a tent the organizer has arranged, or another event space for a skills station during a tournament on the Colorado Front Range, from Castle Rock to Wellington. Tell us the date, the address, when guests will visit the station, and whether you want short closest-to-the-pin turns or a long-drive format. We confirm the site, availability, and the price before booking. Sending the quote form does not reserve the date. The simulator is rented for the event and removed afterward."],
+      ["Do you bring a simulator to school, booster, or charity fundraisers?", "We can review a school, booster, or other charity fundraiser, and a season-ending league gathering, when the venue is on the Colorado Front Range from Castle Rock to Wellington. Share the address, who will be there, and whether the setup is indoors or outside. If it is outside, include power and a weather backup. We look at that site and say whether it looks workable before anyone is booked. A quote request is not a reservation. We do not install or sell home simulators."],
+    ],
   },
 ];
 
@@ -156,10 +236,25 @@ function richWordCount(paragraphs: readonly RichText[]) {
   return text.trim().split(/\s+/).filter(Boolean).length;
 }
 
+function assertSeasonal(event: EventPage | undefined, heading: string, faqCount: number) {
+  if (!event?.seasonal || event.seasonal.heading !== heading || event.faqHeading == null) {
+    throw new Error(`Missing section: ${heading}`);
+  }
+  const words = richWordCount(event.seasonal.paragraphs);
+  if (words < 150 || words > 250) throw new Error(`${heading} is ${words} words`);
+  const links = event.seasonal.paragraphs.flatMap(parts => parts.filter(part => typeof part !== "string"));
+  const cities = links.filter(part => part.href.startsWith("/locations/"));
+  const books = links.filter(part => part.href === `/book?event=${encodeURIComponent(event.quoteType)}`);
+  if (cities.length < 2 || cities.length > 4) throw new Error(`${heading} has ${cities.length} city links`);
+  if (books.length !== 1) throw new Error(`${heading} needs one quote link for ${event.quoteType}`);
+  if (!event.faqs || event.faqs.length !== faqCount) throw new Error(`${heading} FAQs are incomplete`);
+}
+
 const corporateHoliday = events.find(event => event.slug === "corporate-events");
 const privateHoliday = events.find(event => event.slug === "private-parties");
-if (!corporateHoliday?.holiday || !corporateHoliday.faqs || corporateHoliday.faqs.length < 1 || corporateHoliday.faqs.length > 2) {
-  throw new Error("Corporate holiday content is incomplete");
+const tournamentEvent = events.find(event => event.slug === "tournaments-fundraisers");
+if (!corporateHoliday?.holiday || !corporateHoliday.faqs || corporateHoliday.faqs.length !== 4) {
+  throw new Error("Corporate event content is incomplete");
 }
 const corporateWords = richWordCount(corporateHoliday.holiday.paragraphs);
 if (corporateWords < 150 || corporateWords > 250) {
@@ -168,6 +263,9 @@ if (corporateWords < 150 || corporateWords > 250) {
 if (!privateHoliday?.holiday || privateHoliday.holiday.paragraphs.length !== 1) {
   throw new Error("Private holiday mention should be one paragraph");
 }
+assertSeasonal(corporateHoliday, "Summer company picnics & team outings", 4);
+assertSeasonal(privateHoliday, "Graduation parties", 2);
+assertSeasonal(tournamentEvent, "Fall tournaments & charity fundraisers", 2);
 
 export function eventPhoto(slug: string) {
   return `/center-cut/events/optimized/${slug}.webp`;

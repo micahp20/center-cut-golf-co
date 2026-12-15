@@ -7,7 +7,7 @@ import JsonLd from "../../json-ld";
 import { pageMeta } from "../../seo";
 import { faqJsonLd, serviceJsonLd } from "../../schema";
 import { locationBySlug } from "../../locations/catalog";
-import { eventPhoto, eventPhotoSize, events, siteUrl, type RichText } from "../catalog";
+import { eventPhoto, eventPhotoSize, events, siteUrl, type EventNote, type RichText } from "../catalog";
 
 type EventPageProps = { params: Promise<{ event: string }> };
 
@@ -51,6 +51,15 @@ export default async function EventPage({ params }: EventPageProps) {
     if (!match) throw new Error(`Event page links a city that is not live: ${slug}`);
     return match;
   });
+  for (const note of [details.holiday, details.seasonal]) {
+    if (!note) continue;
+    for (const part of note.paragraphs.flat()) {
+      if (typeof part === "string") continue;
+      const city = part.href.match(/^\/locations\/([a-z0-9-]+)$/);
+      if (city && !locationBySlug(city[1])) throw new Error(`Event page links a city that is not live: ${city[1]}`);
+    }
+  }
+  if (details.faqs && !details.faqHeading) throw new Error(`Event page is missing an FAQ heading: ${details.slug}`);
   return (
     <>
       <JsonLd data={serviceJsonLd(details)} />
@@ -70,15 +79,10 @@ export default async function EventPage({ params }: EventPageProps) {
         {details.sections.map(([heading, body]) => (
           <div key={heading}><h2>{heading}</h2><p>{body}</p></div>
         ))}
-        {details.holiday ? (
-          <div className="event-note">
-            <h2>{details.holiday.heading}</h2>
-            {details.holiday.paragraphs.map((parts, index) => <RichParagraph key={index} parts={parts} />)}
-          </div>
-        ) : null}
+        {[details.holiday, details.seasonal].map(note => note ? <EventNoteBlock key={note.heading} note={note} /> : null)}
         {details.faqs ? (
           <div className="event-faqs">
-            <h2>Company holiday party questions</h2>
+            <h2>{details.faqHeading}</h2>
             {details.faqs.map(([question, answer]) => (
               <details className="faq-item" key={question}>
                 <summary>{question}<span className="faq-plus" aria-hidden="true">+</span></summary>
@@ -103,6 +107,15 @@ export default async function EventPage({ params }: EventPageProps) {
         </div>
       </section>
     </>
+  );
+}
+
+function EventNoteBlock({ note }: { note: EventNote }) {
+  return (
+    <div className="event-note">
+      <h2>{note.heading}</h2>
+      {note.paragraphs.map((parts, index) => <RichParagraph key={index} parts={parts} />)}
+    </div>
   );
 }
 
