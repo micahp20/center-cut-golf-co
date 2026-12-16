@@ -22,7 +22,7 @@ export type EventPage = {
   holiday?: EventNote;
   seasonal?: EventNote;
   faqHeading?: string;
-  faqs?: readonly (readonly [string, string])[];
+  faqs?: readonly (readonly [string, string | RichText])[];
 };
 
 export const events: readonly EventPage[] = [
@@ -115,19 +115,19 @@ export const events: readonly EventPage[] = [
     slug: "private-parties",
     name: "Birthdays & Private Parties",
     menu: "Birthdays, backyard parties, and family get-togethers",
-    title: "Denver Party Mobile Golf Simulator Rental | Center Cut",
-    heading: "Mobile Golf Simulator for Parties",
-    description: "Rent a mobile golf simulator for a Denver-area birthday, backyard party, or family get-together. Share your date and venue for a custom quote.",
+    title: "Golf Simulator Party Rental, Denver & Colorado | Center Cut",
+    heading: "Golf Simulator Party Rental",
+    description: "Book a golf simulator party in Denver or Northern Colorado for a birthday, reunion, or backyard gathering. Share your date and venue for a custom quote.",
     tagline: "Make the backyard the place everyone wants to play.",
     alt: "Guests celebrating a backyard birthday with balloons, cake, and a mobile golf simulator",
     quoteType: "Private Party",
     cities: ["castle-rock", "highlands-ranch", "longmont", "arvada", "boulder", "denver"],
     sections: [
-      ["Give your guests something to play", "A simulator gives a birthday party, reunion, or weekend get-together an activity guests can drop into throughout the event. Keep it casual with practice swings, or give the competitive guests a quick target challenge."],
+      ["Give your guests something to play", "A golf simulator party gives a birthday, reunion, or weekend get-together an activity guests can drop into throughout the event. Keep it casual with practice swings, or give the competitive guests a quick target challenge."],
       ["Check the space before the party", "Tell us if the party is at home, a clubhouse, or a rented venue. A photo of the proposed setup area or a rough idea of the available floor space and overhead clearance helps us discuss how it can fit."],
     ],
     holiday: {
-      heading: "Family and neighborhood holiday gatherings",
+      heading: "Golf simulator holiday parties for family and neighbors",
       paragraphs: [
         [
           "A family or neighborhood holiday gathering can use the same mobile rental at a house, a clubhouse, or another indoor room. Center Cut Golf Co brings the simulator to the party in ",
@@ -138,7 +138,7 @@ export const events: readonly EventPage[] = [
           { href: "/locations/longmont", label: "Longmont" },
           ", or ",
           { href: "/locations/arvada", label: "Arvada" },
-          ", then takes it down afterward. If the plan is a yard, name an indoor backup, because the weather is part of the review. Send the date and the address for a ",
+          ", then takes it down afterward. A golf simulator holiday party can stay casual, with short turns so relatives go back to dinner and conversation. Share the floor space and overhead clearance so we can review whether the house, clubhouse, or yard looks workable. If the plan is a yard, name an indoor backup, because the weather is part of the review. Send the date and the address for a ",
           { href: "/book", label: "custom quote" },
           ". Availability and the price are confirmed before booking, and the form does not reserve the date.",
         ],
@@ -165,10 +165,17 @@ export const events: readonly EventPage[] = [
         ],
       ],
     },
-    faqHeading: "Graduation party questions",
+    faqHeading: "Graduation and holiday party questions",
     faqs: [
       ["Can you bring a golf simulator to a high school or college graduation party?", "Yes. Center Cut Golf Co can review a backyard, clubhouse, or rented room for a graduation open house on the Colorado Front Range, from Castle Rock to Wellington. Use the quote form with the date, address, whether the setup would be outside or indoors, and the hours you want it running. If the party is in a yard, name an indoor backup. We confirm the space, availability, and the price before booking. Sending the form does not reserve the date. The simulator is rented for the party and removed afterward. We do not install or sell home simulators."],
       ["What should we plan when graduates and relatives will take turns?", "An open house usually fits short turns better than a long round. A closest-to-the-pin challenge lets people who rarely play take one shot and go back to cake and conversation. Tell us about the room or yard, overhead clearance, power, and where guests will wait so they are not standing in the swing path. We look at that address and say whether it looks workable before anyone is booked."],
+      ["Can we book a golf simulator for a holiday party?", [
+        "Yes. Center Cut Golf Co can review a house, clubhouse, or rented room for a family or neighborhood holiday party on the Colorado Front Range, from Castle Rock to Wellington. The setup can be indoors or outside. Indoors, a ceiling around 10 feet is a helpful starting point, and some event setups use roughly a 15 ft × 15 ft footprint plus clear space for a safe swing. Exact space still depends on the enclosure and your venue. If the party is in a yard, name an indoor backup and tell us about overhead clearance, level ground, power, and weather. ",
+        { href: "/book", label: "Request a quote" },
+        " with the date, address, and the hours you want it running. We confirm the space, availability, and the price before booking. Sending the form does not reserve the date. The simulator is rented for the party and removed afterward. We do not install or sell home simulators. For a company holiday party, see ",
+        { href: "/events/corporate-events", label: "corporate events" },
+        ".",
+      ]],
     ],
   },
   {
@@ -264,7 +271,7 @@ if (!privateHoliday?.holiday || privateHoliday.holiday.paragraphs.length !== 1) 
   throw new Error("Private holiday mention should be one paragraph");
 }
 assertSeasonal(corporateHoliday, "Summer company picnics & team outings", 4);
-assertSeasonal(privateHoliday, "Graduation parties", 2);
+assertSeasonal(privateHoliday, "Graduation parties", 3);
 assertSeasonal(tournamentEvent, "Fall tournaments & charity fundraisers", 2);
 
 export function eventPhoto(slug: string) {

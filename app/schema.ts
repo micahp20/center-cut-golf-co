@@ -1,4 +1,4 @@
-import { siteUrl } from "./events/catalog";
+import { siteUrl, type RichText } from "./events/catalog";
 import { locations } from "./locations/catalog";
 
 export const organizationId = `${siteUrl}/#organization`;
@@ -103,14 +103,25 @@ export function locationsItemListJsonLd(items: readonly { slug: string; city: st
   };
 }
 
-export function faqJsonLd(groups: { items: readonly (readonly string[])[] }[]) {
+function faqAnswerText(answer: string | RichText) {
+  return typeof answer === "string" ? answer : answer.map(part => typeof part === "string" ? part : part.label).join("");
+}
+
+export function faqJsonLd(groups: { items: readonly (readonly (string | RichText)[])[] }[]) {
   return {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: groups.flatMap(group => group.items.map(([question, answer]) => ({
-      "@type": "Question",
-      name: question,
-      acceptedAnswer: { "@type": "Answer", text: answer },
-    }))),
+    mainEntity: groups.flatMap(group => group.items.map(item => {
+      const question = item[0];
+      const answer = item[1];
+      if (typeof question !== "string" || (typeof answer !== "string" && !Array.isArray(answer))) {
+        throw new Error("FAQ entries need a question and an answer");
+      }
+      return {
+        "@type": "Question",
+        name: question,
+        acceptedAnswer: { "@type": "Answer", text: faqAnswerText(answer) },
+      };
+    })),
   };
 }
