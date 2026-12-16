@@ -86,7 +86,7 @@ export default async function EventPage({ params }: EventPageProps) {
             {details.faqs.map(([question, answer]) => (
               <details className="faq-item" key={question}>
                 <summary>{question}<span className="faq-plus" aria-hidden="true">+</span></summary>
-                <p>{answer}</p>
+                {typeof answer === "string" ? <p>{answer}</p> : <RichParagraph parts={answer} />}
               </details>
             ))}
           </div>

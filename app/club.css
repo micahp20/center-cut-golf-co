@@ -167,7 +167,7 @@ a:focus-visible,button:focus-visible { outline:3px solid #218fd1; outline-offset
 .event-content h2 { font:normal clamp(1.55rem,3vw,2.3rem)/1.15 Georgia,serif; margin:0; }
 .event-content p { color:#40564b; line-height:1.75; margin:.7rem 0 0; }
 .event-note,.event-faqs { grid-column:1 / -1; max-width:46rem; min-width:0; }
-.event-note a { color:var(--green); text-decoration:underline; text-underline-offset:.18em; }
+.event-note a, .event-faqs a { color:var(--green); text-decoration:underline; text-underline-offset:.18em; }
 .event-faqs { max-width:40rem; }
 .event-faqs h2 { margin-bottom:.35rem; }
 .event-areas { padding-block:clamp(1.5rem,4vw,3rem); }
