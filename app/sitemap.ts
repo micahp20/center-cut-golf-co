@@ -8,6 +8,8 @@ const expanded = new Date("2026-12-03T00:00:00.000Z");
 const batch = new Date("2026-12-04T00:00:00.000Z");
 const seasonal = new Date("2026-12-15T00:00:00.000Z");
 const partySeo = new Date("2026-12-16T00:00:00.000Z");
+const citySeo = new Date("2026-12-17T00:00:00.000Z");
+const citySeoCities = new Set(["denver", "boulder"]);
 const northernTowns = new Date("2026-12-07T00:00:00.000Z");
 const addedTowns = new Date("2026-12-09T00:00:00.000Z");
 const addedTownCities = new Set([
@@ -109,7 +111,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       `/locations/${location.slug}`,
       "monthly",
       0.7,
-      addedTownCities.has(location.slug) ? addedTowns : northernTownCities.has(location.slug) ? northernTowns : batchCities.has(location.slug) ? batch : expandedCities.has(location.slug) ? expanded : refreshedCities.has(location.slug) ? refreshed : published,
+      citySeoCities.has(location.slug) ? citySeo : addedTownCities.has(location.slug) ? addedTowns : northernTownCities.has(location.slug) ? northernTowns : batchCities.has(location.slug) ? batch : expandedCities.has(location.slug) ? expanded : refreshedCities.has(location.slug) ? refreshed : published,
     )),
   ];
 }

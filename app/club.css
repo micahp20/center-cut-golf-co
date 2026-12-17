@@ -355,7 +355,7 @@ a:focus-visible,button:focus-visible { outline:3px solid #218fd1; outline-offset
 .city-faq { grid-column:1/-1; background:#e8eddf; border-radius:.4rem; padding:clamp(1.3rem,3vw,2rem); }
 .city-faq h3 { margin:1.15rem 0 .35rem; line-height:1.35; }
 .city-faq h3:first-of-type { margin-top:.15rem; }
-.city-nearby { grid-column:1/-1; }
+.city-note,.city-nearby { grid-column:1/-1; }
 .city-nearby ul { list-style:none; display:flex; flex-wrap:wrap; gap:.4rem 1.15rem; margin:.35rem 0 1.15rem; padding:0; }
 .city-nearby h3 { margin:.2rem 0 .35rem; }
 @media(max-width:420px) {
