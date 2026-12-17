@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { Fragment } from "react";
 import { notFound } from "next/navigation";
-import { eventPhotoSize, events } from "../../events/catalog";
+import { eventPhotoSize, events, type RichText } from "../../events/catalog";
 import JsonLd from "../../json-ld";
 import { cityBreadcrumbJsonLd, cityServiceJsonLd, faqJsonLd } from "../../schema";
 import { cityDescription, cityTitle, pageMeta } from "../../seo";
@@ -87,6 +88,12 @@ export default async function CityPage({ params }: Props) {
         <p>{loc.planning}</p>
         <p>Space, power, access, and staffing are confirmed with your quote. The <Link href="/faq">FAQ</Link> covers questions to ask your venue.</p>
       </article>
+      {loc.notes?.map(note => (
+        <article className="city-note" key={note.heading}>
+          <h2>{note.heading}</h2>
+          {note.paragraphs.map((parts, index) => <RichParagraph key={index} parts={parts} />)}
+        </article>
+      ))}
       <article className="city-faq">
         <h2>{loc.city} event FAQ</h2>
         {loc.faqs.map(([question, answer]) => <div key={question}><h3>{question}</h3><p>{answer}</p></div>)}
@@ -113,4 +120,14 @@ export default async function CityPage({ params }: Props) {
       </div>
     </section>
   </>;
+}
+
+function RichParagraph({ parts }: { parts: RichText }) {
+  return (
+    <p>
+      {parts.map((part, index) => typeof part === "string"
+        ? <Fragment key={index}>{part}</Fragment>
+        : <Link key={index} href={part.href}>{part.label}</Link>)}
+    </p>
+  );
 }

@@ -1,5 +1,10 @@
-import { events } from "../events/catalog";
+import { events, type RichText } from "../events/catalog";
 import { cityDescription, cityTitle } from "../seo";
+
+export type LocationNote = {
+  heading: string;
+  paragraphs: readonly RichText[];
+};
 
 export type Location = {
   slug: string;
@@ -12,6 +17,7 @@ export type Location = {
   venue: string;
   planning: string;
   format: string;
+  notes?: readonly LocationNote[];
   faqs: readonly (readonly [string, string])[];
   nearby: readonly string[];
   events: readonly string[];
@@ -24,6 +30,8 @@ export const locations: Location[] = [
     city: "Denver",
     region: "Denver Metro",
     angle: "Conference receptions, corporate celebrations, and private events",
+    title: "Golf Simulator Rental Denver | Mobile Events | Center Cut",
+    description: "Golf simulator rental in Denver for corporate events, private parties, weddings, and fundraisers. We bring the simulator to your venue. Request a quote.",
     local: [
       "Denver is the City and County of Denver and the capital of Colorado, in the middle of the metro area we cover. Events here are often in downtown hotels, office buildings, ballrooms, and private homes in the city's neighborhoods. Center Cut Golf Co brings a mobile simulator to the venue for the event and takes it down afterward. We do not install home simulators, and we do not sell them.",
       "A conference reception, a company celebration, or a private party can all use a short golf activity between the rest of the program. Guests who rarely play can take a turn without committing to a full round. Downtown plans usually depend on a loading dock or freight elevator, a vendor arrival window, and a place for people to wait that does not block a hallway. Send the address and those details with the quote form. We review the space and the date before anyone is booked, and the price is prepared for that event.",
@@ -31,13 +39,90 @@ export const locations: Location[] = [
     venue: "Denver event plans can range from office receptions and hotel ballrooms to private celebrations. A mobile simulator can give guests an activity between presentations, dining, and conversation.",
     planning: "If the event is downtown, share loading-dock access, freight elevator details, vendor arrival windows, and where guests can line up safely.",
     format: "For a networking reception, consider short closest-to-the-pin turns rather than a long round. For a private gathering, a casual driving-range challenge lets guests play at their own pace.",
+    notes: [
+      {
+        heading: "Golf simulator rental for Denver events",
+        paragraphs: [
+          [
+            "A golf simulator rental in Denver is one station inside an event that already has a room, a guest list, and a schedule. The right next page depends on how that day is organized.",
+          ],
+          [
+            "A team outing, a client reception, or a year-end company party is a ",
+            { href: "/events/corporate-events", label: "corporate event" },
+            ". The station usually sits indoors, and the hours have to fit around remarks or a meal. A December company party is part of that same guide. A conference break, an exhibitor booth, or a networking reception is a separate review, because show rules and the activity footprint decide whether a swing fits. Those limits are on the ",
+            { href: "/events/conferences-trade-shows", label: "conferences and trade shows" },
+            " guide.",
+          ],
+          [
+            "A birthday, reunion, or family holiday party at a house, a clubhouse, or a rented room belongs with ",
+            { href: "/events/private-parties", label: "private parties" },
+            ". A cocktail hour or reception belongs with ",
+            { href: "/events/weddings", label: "weddings" },
+            ". A skills station during check-in or after a round belongs with ",
+            { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
+            ". Say when guests will be at the station, because that window is what the quote is built around.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/lakewood", label: "Lakewood" },
+            ", ",
+            { href: "/locations/aurora", label: "Aurora" },
+            ", ",
+            { href: "/locations/englewood", label: "Englewood" },
+            ", or ",
+            { href: "/locations/westminster", label: "Westminster" },
+            ", use that city guide. For a Denver street, name the event type on the ",
+            { href: "/book", label: "quote form" },
+            ", or start from the ",
+            { href: "/events", label: "event guides" },
+            " if the format is still open.",
+          ],
+        ],
+      },
+      {
+        heading: "Indoor or outdoor setups in Denver",
+        paragraphs: [
+          [
+            "An indoor golf simulator rental is the setup to describe first. Offices, hotel and event-venue rooms, a private room in a house, and a private event room at a restaurant or brewery can all be reviewed. These are types of space, not partner venues. The building has to allow the equipment, with room for a swing and a few people waiting out of the way.",
+          ],
+          [
+            "Some event setups use roughly a 15 ft × 15 ft footprint, plus clear space for a safe swing. A ceiling around 10 feet or higher is a helpful starting point. The real fit depends on the enclosure and the guests. Share the dimensions, the nearest outlet, and anything overhead. Electrical needs are confirmed before the event.",
+          ],
+          [
+            "Outdoors means a backyard, a patio, or a lawn the property has approved. It needs level ground, overhead clearance, and power nearby, plus an indoor backup if the weather turns. A sidewalk, a park, or a plaza without vendor approval is not a setup. A downtown building and a neighborhood house do not share a carry-in, so the planning notes above are the place for docks, elevators, and arrival windows. Send a photo of the spot you have in mind.",
+          ],
+        ],
+      },
+      {
+        heading: "How booking works",
+        paragraphs: [
+          [
+            "A Denver booking has three steps: the quote, a confirmation of the details, and setup and teardown on the event day. Asking for a quote does not hold the date.",
+          ],
+          [
+            "Start with the ",
+            { href: "/book", label: "quote form" },
+            ". Include the date, the venue address, the event type, about how many guests, the hours you want the simulator running, and whether it would be indoors or outside. Add space limits or venue rules you already know. No payment is required to ask.",
+          ],
+          [
+            "We review that request and follow up by email about availability, setup, and pricing. The price is prepared for that event from the date, the location, the rental duration, the setup, any staffing, and the experience you want. This page does not list a flat rate. If the venue wants insurance documents, send the requirements they gave you. Coverage is confirmed before any insurance commitment is made. The event is confirmed separately, and rescheduling, cancellation, deposit, and refund terms are in the written booking agreement.",
+          ],
+          [
+            "On the day, we coordinate arrival, load-in, setup, and breakdown with you or the venue. Tell us about docks, stairs, elevators, parking limits, and any setup window. The simulator leaves when the rental ends. Center Cut Golf Co does not install a home simulator, and it does not sell one.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you travel to Denver for events?", "Yes. Denver is inside the area we travel for events, from Castle Rock north to Wellington. The simulator goes to your venue for the date you request. It is a rental for that gathering, not a system left behind in a house. Use the quote form and include the address, whether the setup would be indoors or outside, the guest count, and the hours you want it running. We look at access, power, and space before confirming. Pricing is quoted for the event rather than published as a flat rate."],
       ["What kinds of Denver settings are worth asking about?", "Hotel ballrooms, office receptions, conference socials, and private celebrations are the settings we can review. The right format depends on the room and the schedule. A networking hour usually fits short turns. A private party can be more casual. The venue has to allow the equipment, and there has to be room for a swing plus a few people watching. Tell us which kind of space you have when you request a quote so we can say whether it looks workable."],
       ["What should I ask my Denver venue about?", "Ask about load-in, parking, power, floor protection, and the permitted activity footprint. Send these details with your inquiry so setup feasibility can be assessed."],
+      ["What is an event golf simulator rental in Denver?", "It is a mobile simulator at a gathering you are already hosting, not a bay guests drive to and not a system left in a house. Company events, private parties, weddings, conferences, and fundraisers can be reviewed when the room works. Put the Denver address, the date, and the hours on the quote form. Access, power, and space are checked before the date is confirmed, and the price is only for that booking."],
+      ["Can the setup be in a Denver house rather than a hotel or office?", "Yes. A house needs a room or a level yard, a path from the street, overhead clearance, and a nearby outlet. A hotel ballroom or an office is reviewed with that building's load-in rules and a waiting spot out of the swing. A restaurant or brewery event room has to be a defined area the business has approved. Send photos or rough dimensions, and name an indoor backup if any of the plan is outside."],
+      ["What happens if a Denver outdoor plan loses the weather?", "Name the backup when you request the quote, and describe both the outdoor spot and the indoor room if you have both. Rescheduling, cancellation, deposit, and refund terms are in the written booking agreement. Read them before you confirm."],
     ],
     nearby: ["aurora", "lakewood", "westminster", "arvada", "thornton", "cherry-hills-village"],
-    events: ["corporate-events", "conferences-trade-shows", "private-parties", "weddings"],
+    events: ["corporate-events", "conferences-trade-shows", "private-parties", "weddings", "tournaments-fundraisers"],
     image: "corporate-events",
   },
   {
@@ -141,10 +226,31 @@ export const locations: Location[] = [
     venue: "Boulder events often bring together guests with different experience levels. A golf simulator offers a friendly shared activity at an appropriate indoor or outdoor venue.",
     planning: "If the setup is at a hillside, patio, or outdoor venue, send access details and photos. Uneven terrain, overhead clearance, and weather exposure all matter.",
     format: "A casual target challenge suits a social reception; a longest-drive contest may be an option for a more competitive group.",
+    notes: [
+      {
+        heading: "An indoor golf simulator near Boulder",
+        paragraphs: [
+          [
+            "People looking for an indoor golf simulator near Boulder are often trying to find a bay they can drive to. Center Cut Golf Co is not a walk-in venue. The simulator is a mobile rental. It is brought to an indoor space the host already has, then taken down when the event ends. An office, a room at home, and an event venue the host has reserved are the indoor spaces that fit. Guests stay at the gathering instead of leaving for a public course or a separate simulator business.",
+          ],
+          [
+            "Boulder sits inside the Front Range area we travel, from Castle Rock north to Wellington. Company socials, wedding celebrations, and private gatherings are the usual requests, and the room often mixes people who golf with people who do not. A short target challenge lets both groups take one turn. The ",
+            { href: "/events", label: "event guides" },
+            " explain those gatherings. A Boulder date starts on the ",
+            { href: "/book", label: "quote form" },
+            ". Include the address, the guest count, the hours, and a note that the setup would be indoors.",
+          ],
+          [
+            "An indoor room avoids the slope and weather that come with a foothills patio. A patio can still be reviewed when the ground is level, overhead clearance and power are workable, and a weather backup is named. Pearl Street and other public downtown blocks are not a setup site. The property has to have agreed to the equipment. Sending the form does not reserve the date, and we do not install or sell home simulators.",
+          ],
+        ],
+      },
+    ],
     faqs: [
-      ["Do you travel to Boulder for weddings and company events?", "Yes. Boulder is inside our service area. We bring the simulator to the venue for a company social, a wedding celebration, or a private gathering, then pack it up. Share the venue address, date, and whether you are looking at an indoor room or an outdoor site. The quote form is how booking starts. We review access and the space before confirming, and we price the rental for that event. This is not a home simulator installation or a product for sale."],
+      ["Do you travel to Boulder for weddings and company events?", "Yes. Boulder is inside our service area. We bring the simulator to the venue for a company social, a wedding celebration, or a private gathering, then pack it up. Share the venue address, date, and whether you are looking at an indoor room or an outdoor site. The quote form is how booking starts. We review access and the space before confirming, and we price the rental for that event. We do not install or sell home simulators."],
       ["Can the Boulder setup be outside?", "Sometimes. Outdoor use depends on level ground, overhead clearance, power, and weather. A hillside or open patio may need a different plan than a ballroom. Send photos and a backup location if you have one. A casual target challenge fits a mixed social reception. A longest-drive contest is only worth discussing for a more competitive group, and only if the space allows it. We settle the format in the quote."],
       ["Can the setup be outdoors at a Boulder venue?", "Outdoor feasibility depends on site conditions, weather, power, and the selected equipment. We'll review your location and discuss a backup plan."],
+      ["Is there a walk-in indoor golf simulator near Boulder?", "No. Center Cut Golf Co does not operate a walk-in bay in Boulder. We bring the simulator to an indoor office, home, or event venue for the event and take it down afterward. Put the address on the quote form. We review the room before confirming, and we do not install or sell home simulators."],
     ],
     nearby: ["broomfield", "longmont", "louisville", "westminster", "erie", "lafayette"],
     events: ["corporate-events", "weddings", "private-parties"],
@@ -996,6 +1102,58 @@ function uniqueCopy(item: Location) {
   return [...item.local, item.venue, item.planning, item.format, ...item.faqs.flat()].join(" ");
 }
 
+function richWords(parts: RichText) {
+  return parts.map(part => typeof part === "string" ? part : part.label).join("");
+}
+
+function wordCount(text: string) {
+  return text.trim().split(/\s+/).filter(Boolean).length;
+}
+
+function pageCopyWords(item: Location, items: readonly Location[]) {
+  const nearbyNames = item.nearby.map(slug => {
+    const match = items.find(entry => entry.slug === slug);
+    if (!match) throw new Error(`${item.slug} nearby is missing: ${slug}`);
+    return match.city;
+  });
+  const eventNames = item.events.map(slug => {
+    const match = events.find(event => event.slug === slug);
+    if (!match) throw new Error(`${item.slug} event is missing: ${slug}`);
+    return match.name;
+  });
+  const parts = [
+    `Mobile Golf Simulator Rental in ${item.city}, CO`,
+    item.angle,
+    "Bring an interactive golf experience to the event you're already planning.",
+    ...item.local,
+    item.venue,
+    item.format,
+    `Golf entertainment for ${item.city} events`,
+    `Planning a setup in ${item.city}`,
+    item.planning,
+    "Space, power, access, and staffing are confirmed with your quote. The FAQ covers questions to ask your venue.",
+    ...(item.notes ?? []).flatMap(note => [note.heading, ...note.paragraphs.map(richWords)]),
+    `${item.city} event FAQ`,
+    ...item.faqs.flat(),
+    "Nearby service areas",
+    `From ${item.city}, these are the closest communities that already have their own service guide. Center Cut Golf Co travels to the venue, and each quote confirms the trip, the space, and availability.`,
+    ...nearbyNames,
+    "Event guides",
+    ...eventNames,
+    `Get a quote in ${item.city}`,
+    "Share your date, venue, and guest count. We'll review availability, setup requirements, and any travel terms before confirming your event.",
+  ];
+  return wordCount(parts.join(" "));
+}
+
+function noteWords(note: LocationNote) {
+  return wordCount(note.paragraphs.map(richWords).join(" "));
+}
+
+function noteLinks(item: Location) {
+  return (item.notes ?? []).flatMap(note => note.paragraphs.flatMap(parts => parts.filter(part => typeof part !== "string")));
+}
+
 function assertLocations(items: readonly Location[]) {
   const slugs = new Set(items.map(item => item.slug));
   if (slugs.size !== items.length) throw new Error("Duplicate location slug");
@@ -1005,7 +1163,48 @@ function assertLocations(items: readonly Location[]) {
       const words = uniqueCopy(item).split(/\s+/).filter(Boolean).length;
       if (words < 1000) throw new Error(`${item.slug} unique copy is ${words} words`);
     }
-    if (item.faqs.length !== 3) throw new Error(`${item.slug} needs 3 FAQs`);
+    const expectedFaqs = item.slug === "denver" ? 6 : item.slug === "boulder" ? 4 : 3;
+    if (item.faqs.length !== expectedFaqs) throw new Error(`${item.slug} needs ${expectedFaqs} FAQs`);
+    for (const note of item.notes ?? []) {
+      for (const part of note.paragraphs.flat()) {
+        if (typeof part === "string") continue;
+        const city = part.href.match(/^\/locations\/([a-z0-9-]+)$/);
+        const event = part.href.match(/^\/events\/([a-z0-9-]+)$/);
+        if (part.href === "/book" || part.href === "/events" || part.href === "/faq") continue;
+        if (city && slugs.has(city[1])) continue;
+        if (event && liveEventSlugs.has(event[1])) continue;
+        throw new Error(`${item.slug} note links a page that is not live: ${part.href}`);
+      }
+    }
+    if (item.slug === "denver") {
+      const words = pageCopyWords(item, items);
+      if (words < 1300 || words > 1500) throw new Error(`denver page is ${words} words`);
+      const headings = (item.notes ?? []).map(note => note.heading);
+      if (headings.join("|") !== "Golf simulator rental for Denver events|Indoor or outdoor setups in Denver|How booking works") {
+        throw new Error(`denver notes changed: ${headings.join("|")}`);
+      }
+      const copy = [uniqueCopy(item), ...(item.notes ?? []).flatMap(note => [note.heading, ...note.paragraphs.map(richWords)])].join(" ");
+      for (const phrase of ["golf simulator rental in Denver", "event golf simulator rental", "indoor golf simulator rental"]) {
+        if (!copy.includes(phrase)) throw new Error(`denver is missing “${phrase}”`);
+      }
+      const hrefs = new Set(noteLinks(item).map(part => part.href));
+      for (const href of ["/book", "/events", "/events/corporate-events", "/events/conferences-trade-shows", "/events/private-parties", "/events/weddings", "/events/tournaments-fundraisers", "/locations/lakewood", "/locations/aurora", "/locations/englewood", "/locations/westminster"]) {
+        if (!hrefs.has(href)) throw new Error(`denver note is missing ${href}`);
+      }
+    }
+    if (item.slug === "boulder") {
+      const note = item.notes?.[0];
+      if (!note || item.notes?.length !== 1 || note.heading !== "An indoor golf simulator near Boulder") {
+        throw new Error("boulder note is missing");
+      }
+      const words = noteWords(note);
+      if (words < 150 || words > 250) throw new Error(`boulder note is ${words} words`);
+      const hrefs = new Set(noteLinks(item).map(part => part.href));
+      if (!hrefs.has("/book") || !hrefs.has("/events")) throw new Error("boulder note needs /book and /events");
+    }
+    if (item.slug !== "denver" && item.slug !== "boulder" && item.notes) {
+      throw new Error(`${item.slug} should keep the shared city template`);
+    }
     if (item.nearby.length < 3 || item.nearby.length > 6) throw new Error(`${item.slug} needs 3 to 6 nearby cities`);
     const title = item.title ?? cityTitle(item.city);
     const description = item.description ?? cityDescription(item.city, item.angle);
