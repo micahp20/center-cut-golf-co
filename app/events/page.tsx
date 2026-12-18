@@ -21,7 +21,7 @@ export default function EventsPage() {
       <section className="pagehero event-hero">
         <div className="container">
           <h1>Mobile Golf Simulator Rentals for Events</h1>
-          <p>Bring golf to your venue in South Denver, Denver Metro, or Northern Colorado. Explore ideas for your event, then tell us your date and location for a custom quote.</p>
+          <p>Bring golf to your venue in South Denver, Denver Metro, or Northern Colorado. Explore a corporate golf simulator rental or a golf simulator rental for parties, then tell us your date and location for a custom quote.</p>
           <Link href="/book" className="button">Get a Custom Quote</Link>
         </div>
       </section>
@@ -29,8 +29,10 @@ export default function EventsPage() {
         <div className="event-cards">
           {events.map(event => {
             const card = event.slug === "private-parties"
-              ? { name: "Golf Simulator Parties: Birthdays & Private Events", blurb: "A golf simulator party puts first-time golfers and family regulars on the same tee for a birthday or reunion." }
-              : { name: event.name, blurb: event.tagline };
+              ? { name: "Golf Simulator Parties: Birthdays & Private Events", blurb: "A golf simulator rental for parties, from a birthday or reunion to a backyard gathering." }
+              : event.slug === "corporate-events"
+                ? { name: event.name, blurb: "A corporate golf simulator rental for team outings, client events, and company parties." }
+                : { name: event.name, blurb: event.tagline };
             return (
               <article key={event.slug} className="event-card">
                 <Image src={eventPhoto(event.slug)} alt={event.alt} width={eventPhotoSize(event.slug).width} height={eventPhotoSize(event.slug).height} sizes="(max-width: 620px) 90vw, (max-width: 850px) 45vw, 340px" style={{ width: "100%", height: "auto", objectFit: "cover" }} />

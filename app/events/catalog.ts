@@ -19,6 +19,7 @@ export type EventPage = {
   quoteType: string;
   cities: readonly string[];
   sections: readonly (readonly [string, string])[];
+  feature?: EventNote;
   holiday?: EventNote;
   seasonal?: EventNote;
   faqHeading?: string;
@@ -30,10 +31,10 @@ export const events: readonly EventPage[] = [
     slug: "corporate-events",
     name: "Corporate Events",
     menu: "Team outings, company parties, and client entertainment",
-    title: "Denver Corporate Mobile Golf Simulator | Center Cut",
-    heading: "Mobile Golf Simulator for Corporate Events",
-    description: "Bring a mobile golf simulator to your Denver-area team outing, company party, brand activation, or client event. Request availability and a custom quote.",
-    tagline: "Give coworkers and clients something fun to do together.",
+    title: "Corporate Golf Simulator Rental Denver & CO | Center Cut",
+    heading: "Corporate Golf Simulator Rental",
+    description: "Book a corporate golf simulator rental for client events, holiday parties, and team outings across Denver and Colorado's Front Range. Request a custom quote.",
+    tagline: "Center Cut Golf Co brings a corporate golf simulator rental to client events, holiday parties, and team outings in Denver and along Colorado's Front Range.",
     alt: "Corporate guests enjoying a golf simulator at an elegant company reception",
     quoteType: "Corporate",
     cities: ["denver", "centennial", "lone-tree", "boulder", "fort-collins", "westminster"],
@@ -93,6 +94,7 @@ export const events: readonly EventPage[] = [
       ["What should we plan for a Northern Colorado company holiday party?", "An indoor office or event space is the usual fit, with room for a swing and a few people waiting off to the side. Tell us about power, the door or freight path, and whether you want a short target game during the reception. We look at that specific address, including stops in Fort Collins and the other Northern Colorado cities we serve, and we say whether it looks workable before anyone is booked. We do not install or sell home simulators."],
       ["Can you bring a golf simulator to a summer company picnic?", "Yes. Center Cut Golf Co can review a lawn, patio, or indoor backup room for a company picnic or team outing on the Colorado Front Range, from Castle Rock to Wellington. Use the quote form with the date, address, guest count, and the hours you want the station open. If the plan is outside, describe the surface, power, and an indoor room you can use if the weather changes. We confirm availability, the site, and the price before booking. Sending the form does not reserve the date. The simulator is rented for the outing and removed afterward."],
       ["How should a team outing include people who do not play golf?", "Short turns usually fit a picnic better than a full round. A closest-to-the-pin station lets coworkers take one shot and return to lunch or the rest of the outing. Tell us how many people you expect at the station at once, where they will wait, and whether the setup is on a lawn, a patio, or indoors. We look at that address and say whether it looks workable before anyone is booked. We do not install or sell home simulators."],
+      ["How does a corporate golf simulator rental work for a company event or office outing?", "Center Cut Golf Co brings a mobile golf simulator to your office or other event venue for the hours you book, then removes it when the rental ends. Share the date, address, and headcount for a client event, holiday party, or office outing, and say how guests will take turns. We review the space and confirm availability and the price before anyone is booked. Sending the quote form does not reserve the date. The service area is Denver and the Colorado Front Range from Castle Rock to Wellington. We do not install or sell home simulators."],
     ],
   },
   {
@@ -126,6 +128,25 @@ export const events: readonly EventPage[] = [
       ["Give your guests something to play", "A golf simulator party gives a birthday, reunion, or weekend get-together an activity guests can drop into throughout the event. Keep it casual with practice swings, or give the competitive guests a quick target challenge."],
       ["Check the space before the party", "Tell us if the party is at home, a clubhouse, or a rented venue. A photo of the proposed setup area or a rough idea of the available floor space and overhead clearance helps us discuss how it can fit."],
     ],
+    feature: {
+      heading: "Backyard golf simulator rentals",
+      paragraphs: [
+        [
+          "A backyard golf simulator rental can sit on a driveway, a patio, or a flat yard when the ground is level and guests can swing and wait off to the side. Center Cut Golf Co brings the simulator to birthday parties and neighborhood gatherings on the Colorado Front Range, from Castle Rock to Wellington, and removes it when the rental ends.",
+        ],
+        [
+          "Wind and rain are part of planning an outdoor setup in Colorado. A sudden gust or storm can make an open driveway or patio a poor fit, so gatherings in ",
+          { href: "/locations/denver", label: "Denver" },
+          ", ",
+          { href: "/locations/highlands-ranch", label: "Highlands Ranch" },
+          ", and ",
+          { href: "/locations/longmont", label: "Longmont" },
+          " should plan for a level surface, overhead clearance, nearby power, and an indoor room if the forecast changes. Tell us the date, the address, and the hours you want the station open. We review that site and confirm availability and the price before anyone is booked. ",
+          { href: "/book?event=Private%20Party", label: "Request a quote" },
+          ". Sending the form does not reserve the date. We do not install or sell home simulators.",
+        ],
+      ],
+    },
     holiday: {
       heading: "Golf simulator holiday parties for family and neighbors",
       paragraphs: [
@@ -165,7 +186,7 @@ export const events: readonly EventPage[] = [
         ],
       ],
     },
-    faqHeading: "Graduation and holiday party questions",
+    faqHeading: "Party rental questions",
     faqs: [
       ["Can you bring a golf simulator to a high school or college graduation party?", "Yes. Center Cut Golf Co can review a backyard, clubhouse, or rented room for a graduation open house on the Colorado Front Range, from Castle Rock to Wellington. Use the quote form with the date, address, whether the setup would be outside or indoors, and the hours you want it running. If the party is in a yard, name an indoor backup. We confirm the space, availability, and the price before booking. Sending the form does not reserve the date. The simulator is rented for the party and removed afterward. We do not install or sell home simulators."],
       ["What should we plan when graduates and relatives will take turns?", "An open house usually fits short turns better than a long round. A closest-to-the-pin challenge lets people who rarely play take one shot and go back to cake and conversation. Tell us about the room or yard, overhead clearance, power, and where guests will wait so they are not standing in the swing path. We look at that address and say whether it looks workable before anyone is booked."],
@@ -176,6 +197,8 @@ export const events: readonly EventPage[] = [
         { href: "/events/corporate-events", label: "corporate events" },
         ".",
       ]],
+      ["How does a backyard golf simulator rental work outdoors?", "Center Cut Golf Co can review a driveway, patio, or flat yard for a backyard golf simulator rental on the Colorado Front Range, from Castle Rock to Wellington. Tell us about the surface, overhead clearance, power, and wind, and name an indoor room if the weather may change. We confirm the site, availability, and the price before booking. Sending the quote form does not reserve the date. The simulator is rented for the gathering and removed afterward. We do not install or sell home simulators."],
+      ["Can you bring a birthday golf simulator rental to a house or venue?", "Yes. A birthday golf simulator rental can be part of a party at a house, clubhouse, or rented room in Denver and along Colorado's Front Range, from Castle Rock to Wellington. Short turns let guests take a few swings and return to the rest of the party. Use the quote form with the date, address, about how many guests will come and go, and whether the setup is indoors or outside. We confirm availability and the price before anyone is booked. The form does not reserve the date."],
     ],
   },
   {
@@ -260,7 +283,7 @@ function assertSeasonal(event: EventPage | undefined, heading: string, faqCount:
 const corporateHoliday = events.find(event => event.slug === "corporate-events");
 const privateHoliday = events.find(event => event.slug === "private-parties");
 const tournamentEvent = events.find(event => event.slug === "tournaments-fundraisers");
-if (!corporateHoliday?.holiday || !corporateHoliday.faqs || corporateHoliday.faqs.length !== 4) {
+if (!corporateHoliday?.holiday || !corporateHoliday.faqs || corporateHoliday.faqs.length !== 5) {
   throw new Error("Corporate event content is incomplete");
 }
 const corporateWords = richWordCount(corporateHoliday.holiday.paragraphs);
@@ -270,9 +293,14 @@ if (corporateWords < 150 || corporateWords > 250) {
 if (!privateHoliday?.holiday || privateHoliday.holiday.paragraphs.length !== 1) {
   throw new Error("Private holiday mention should be one paragraph");
 }
-assertSeasonal(corporateHoliday, "Summer company picnics & team outings", 4);
-assertSeasonal(privateHoliday, "Graduation parties", 3);
+assertSeasonal(corporateHoliday, "Summer company picnics & team outings", 5);
+assertSeasonal(privateHoliday, "Graduation parties", 5);
 assertSeasonal(tournamentEvent, "Fall tournaments & charity fundraisers", 2);
+if (!privateHoliday?.feature || privateHoliday.feature.heading !== "Backyard golf simulator rentals") {
+  throw new Error("Private party backyard section is missing");
+}
+const backyardBook = privateHoliday.feature.paragraphs.flatMap(parts => parts.filter(part => typeof part !== "string")).find(part => part.href.startsWith("/book"));
+if (!backyardBook) throw new Error("Backyard section needs a quote link");
 
 export function eventPhoto(slug: string) {
   return `/center-cut/events/optimized/${slug}.webp`;
