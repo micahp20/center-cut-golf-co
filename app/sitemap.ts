@@ -7,8 +7,8 @@ const refreshed = new Date("2026-12-02T00:00:00.000Z");
 const expanded = new Date("2026-12-03T00:00:00.000Z");
 const batch = new Date("2026-12-04T00:00:00.000Z");
 const seasonal = new Date("2026-12-15T00:00:00.000Z");
-const partySeo = new Date("2026-12-16T00:00:00.000Z");
 const citySeo = new Date("2026-12-17T00:00:00.000Z");
+const querySeo = new Date("2026-12-18T00:00:00.000Z");
 const citySeoCities = new Set(["denver", "boulder"]);
 const northernTowns = new Date("2026-12-07T00:00:00.000Z");
 const addedTowns = new Date("2026-12-09T00:00:00.000Z");
@@ -94,7 +94,7 @@ function entry(path: string, changeFrequency: Frequency, priority: number, lastM
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     entry("", "weekly", 1, batch),
-    entry("/events", "weekly", 0.8, partySeo),
+    entry("/events", "weekly", 0.8, querySeo),
     entry("/locations", "weekly", 0.8, addedTowns),
     entry("/book", "monthly", 0.7),
     entry("/faq", "monthly", 0.6),
@@ -105,7 +105,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       `/events/${event.slug}`,
       "monthly",
       0.7,
-      event.slug === "private-parties" ? partySeo : event.slug === "corporate-events" || event.slug === "tournaments-fundraisers" ? seasonal : refreshed,
+      event.slug === "private-parties" || event.slug === "corporate-events" ? querySeo : event.slug === "tournaments-fundraisers" ? seasonal : refreshed,
     )),
     ...locations.map(location => entry(
       `/locations/${location.slug}`,

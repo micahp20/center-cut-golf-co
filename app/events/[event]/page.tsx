@@ -51,7 +51,7 @@ export default async function EventPage({ params }: EventPageProps) {
     if (!match) throw new Error(`Event page links a city that is not live: ${slug}`);
     return match;
   });
-  for (const note of [details.holiday, details.seasonal]) {
+  for (const note of [details.feature, details.holiday, details.seasonal]) {
     if (!note) continue;
     for (const part of note.paragraphs.flat()) {
       if (typeof part === "string") continue;
@@ -79,7 +79,7 @@ export default async function EventPage({ params }: EventPageProps) {
         {details.sections.map(([heading, body]) => (
           <div key={heading}><h2>{heading}</h2><p>{body}</p></div>
         ))}
-        {[details.holiday, details.seasonal].map(note => note ? <EventNoteBlock key={note.heading} note={note} /> : null)}
+        {[details.feature, details.holiday, details.seasonal].map(note => note ? <EventNoteBlock key={note.heading} note={note} /> : null)}
         {details.faqs ? (
           <div className="event-faqs">
             <h2>{details.faqHeading}</h2>
