@@ -56,7 +56,7 @@ export default function Home() {
   return <>
     <section className="opening">
       <div className="opening-copy">
-        <h1 className="rental-title">Mobile Golf<br />Simulator Rentals<br /><em>for Denver Events</em></h1>
+        <h1 className="rental-title">Mobile Golf{" "}<br />Simulator Rentals{" "}<br /><em>for Denver Events</em></h1>
         <p className="lead">We bring the simulator to your venue for corporate events, weddings, parties, and tournaments across South Denver, Denver Metro, and Northern Colorado. Center Cut Golf Co rents a mobile simulator for events. We do not install or sell home golf simulators.</p>
         <div className="opening-actions">
           <Link className="button home-quote-button" href="/book">Get My Event Quote</Link>
@@ -84,6 +84,25 @@ export default function Home() {
           ))}
         </div>
       </div>
+    </section>
+    <section className="home-duration container" aria-labelledby="home-duration-title">
+      <h2 id="home-duration-title">Flexible Event & Hourly Golf Simulator Rentals</h2>
+      <p>Center Cut Golf Co builds each mobile golf simulator rental around the hours guests will actually play. A golf simulator hourly rental can cover a short window at a party. A longer booking can stay up for a half-day company gathering or a full-day tournament. We bring the simulator to the venue, set it up, and take it down when the rental ends. We do not install or sell home golf simulators.</p>
+      <dl>
+        <div>
+          <dt>Multi-hour parties</dt>
+          <dd>A birthday, reunion, or backyard gathering can keep the station open for a few hours while guests eat, talk, and take a turn. Short swings keep the line moving. See <Link href="/events/private-parties">private parties</Link> for how a family event usually runs.</dd>
+        </div>
+        <div>
+          <dt>Half-day corporate events</dt>
+          <dd>A team outing, client reception, or office celebration often needs the simulator for part of the day, around remarks or a meal. The <Link href="/events/corporate-events">corporate events</Link> guide covers that format. Tell us the play window so the quote matches the agenda.</dd>
+        </div>
+        <div>
+          <dt>Full-day tournaments</dt>
+          <dd>A longer rental can cover a skills station at check-in, between groups, or after a round. Setup and teardown sit inside the hours you request. The quote is based on event duration, the venue, and travel.</dd>
+        </div>
+      </dl>
+      <p>We travel across Colorado’s Front Range, from Castle Rock to Wellington. City notes for <Link href="/locations/denver">Denver</Link> and <Link href="/locations/fort-collins">Fort Collins</Link> cover local planning. Send the date, address, guest count, and hours on the <Link href="/book">quote form</Link>. No payment is required to ask, and a request does not hold the date until we confirm availability.</p>
     </section>
     <section className="occasions container"><h2>Golf Simulator Rentals by Event</h2>
       <div className="occasion-list">{occasions.map(([title, href, copy]) =>
