@@ -9,7 +9,9 @@ const batch = new Date("2026-12-04T00:00:00.000Z");
 const seasonal = new Date("2026-12-15T00:00:00.000Z");
 const citySeo = new Date("2026-12-17T00:00:00.000Z");
 const querySeo = new Date("2026-12-18T00:00:00.000Z");
+const dailySeo = new Date("2026-12-19T00:00:00.000Z");
 const citySeoCities = new Set(["denver", "boulder"]);
+const dailySeoCities = new Set(["fort-collins", "highlands-ranch"]);
 const northernTowns = new Date("2026-12-07T00:00:00.000Z");
 const addedTowns = new Date("2026-12-09T00:00:00.000Z");
 const addedTownCities = new Set([
@@ -93,7 +95,7 @@ function entry(path: string, changeFrequency: Frequency, priority: number, lastM
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    entry("", "weekly", 1, batch),
+    entry("", "weekly", 1, dailySeo),
     entry("/events", "weekly", 0.8, querySeo),
     entry("/locations", "weekly", 0.8, addedTowns),
     entry("/book", "monthly", 0.7),
@@ -111,7 +113,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       `/locations/${location.slug}`,
       "monthly",
       0.7,
-      citySeoCities.has(location.slug) ? citySeo : addedTownCities.has(location.slug) ? addedTowns : northernTownCities.has(location.slug) ? northernTowns : batchCities.has(location.slug) ? batch : expandedCities.has(location.slug) ? expanded : refreshedCities.has(location.slug) ? refreshed : published,
+      dailySeoCities.has(location.slug) ? dailySeo : citySeoCities.has(location.slug) ? citySeo : addedTownCities.has(location.slug) ? addedTowns : northernTownCities.has(location.slug) ? northernTowns : batchCities.has(location.slug) ? batch : expandedCities.has(location.slug) ? expanded : refreshedCities.has(location.slug) ? refreshed : published,
     )),
   ];
 }

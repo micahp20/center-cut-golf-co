@@ -305,6 +305,8 @@ export const locations: Location[] = [
     city: "Fort Collins",
     region: "Northern Front Range",
     angle: "Corporate celebrations, private events, and reception entertainment",
+    title: "Fort Collins Golf Simulator Rental | Mobile | Center Cut",
+    description: "Mobile golf simulator rental in Fort Collins, CO for corporate celebrations, private events, receptions, and campus-area gatherings. Request a custom quote.",
     local: [
       "Fort Collins is the Larimer County seat and the largest city in this part of Northern Colorado. Old Town, the Colorado State University community, breweries, and business venues give hosts a wide set of indoor rooms and private gathering spots. Bringing a simulator to the event can give guests an activity without arranging a separate golf outing. The rental is for the event. Center Cut Golf Co does not install simulators in homes and does not sell them.",
       "Corporate celebrations and family events are both common shapes for a request here. A quick target challenge fits a business reception. Casual turns fit a family party. Include room or activity-area dimensions, the building's load-in policy, and power notes in the quote request. An open area for people waiting matters as much as swing clearance. Beginners can take part when the format stays short. We confirm clubs, games, travel from our service area, and whether an attendant is included before booking. The price is in that quote.",
@@ -313,10 +315,64 @@ export const locations: Location[] = [
     venue: "Fort Collins event spaces include business venues and private gathering locations. Bringing a simulator to the event can give guests an easy activity without arranging a separate golf outing.",
     planning: "Include room or booth dimensions, the venue's load-in policy, and any required power or event-vendor details. An open space for waiting guests matters as much as swing clearance.",
     format: "A quick target challenge can suit a corporate reception, while casual turns work for a family event.",
+    notes: [
+      {
+        heading: "Fort Collins golf simulator rental for local events",
+        paragraphs: [
+          [
+            "A Fort Collins golf simulator rental is a mobile station at a gathering you are already hosting. Guests stay at the office, the house, or the reserved room instead of leaving for a separate golf outing. A ",
+            { href: "/events/corporate-events", label: "corporate event" },
+            " often wants short turns between remarks. A ",
+            { href: "/events/private-parties", label: "private party" },
+            " can stay more casual. Say when people will actually play, because that window is what the quote is built around.",
+          ],
+          [
+            "Old Town requests usually mean a private room, not the sidewalk. Harmony corridor offices need loading access and a waiting spot out of the swing. Campus-area gatherings near Colorado State University still need a room or yard the host controls. Start on the ",
+            { href: "/book", label: "quote form" },
+            " with the address, date, guest count, and indoor or outdoor plan. The ",
+            { href: "/events", label: "event guides" },
+            " help if the format is still open.",
+          ],
+        ],
+      },
+      {
+        heading: "Indoor and covered outdoor setups in Fort Collins",
+        paragraphs: [
+          [
+            "An indoor room is the simpler Fort Collins plan. Offices, reserved event rooms, and a house can be reviewed when the building allows the equipment, with space for a swing and a few people waiting. Some event setups use roughly a 15 ft × 15 ft footprint, plus clear space for a safe swing. A ceiling around 10 feet or higher is a helpful starting point. Share dimensions, the nearest outlet, and anything overhead.",
+          ],
+          [
+            "A covered patio can work when the floor is level, the roof leaves room for a swing, and power is nearby. An open yard needs those checks plus a weather backup. Name the indoor room if you have one, and send photos of the path from the street.",
+          ],
+        ],
+      },
+      {
+        heading: "Nearby Northern Colorado cities and event length",
+        paragraphs: [
+          [
+            "Fort Collins sits inside the Front Range area we travel, from Castle Rock north to Wellington. If the address is in ",
+            { href: "/locations/loveland", label: "Loveland" },
+            ", ",
+            { href: "/locations/windsor", label: "Windsor" },
+            ", ",
+            { href: "/locations/timnath", label: "Timnath" },
+            ", or ",
+            { href: "/locations/wellington", label: "Wellington" },
+            ", use that city guide. Guests may drive in from those towns, but the quote follows the venue street, not the city where most people live.",
+          ],
+          [
+            "Event length is part of the request. A multi-hour party, a half-day company gathering, and a longer tournament window are all worth describing. We set up, run the rental for the hours you name, and take the simulator down afterward. Pricing is quoted for that duration and that location. This page does not list an hourly rate.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you serve Fort Collins events?", "Yes. Fort Collins is in our northern Colorado service area, which runs up to Wellington. We travel to business venues and private gatherings for the rental period. Use the quote form with the date, address, event type, and whether the space is indoors or outside. We review load-in and the room before confirming availability. Pricing is prepared for that booking. We do not offer home simulator installation or sales."],
       ["Can beginners play at a Fort Collins reception?", "Yes. The plan can stay with short, informal swings or a simple target game so guests who do not golf can still join. A corporate reception usually wants those turns kept brief. A family event can be looser. Tell us the group and the hours. Clubs, the games available that day, and attendant coverage are spelled out in the quote, along with any travel terms for the Fort Collins address."],
       ["Can beginners participate at a Fort Collins event?", "Yes, the event can be planned around short, informal play. Exact clubs, available games, and attendant coverage will be confirmed in the quote."],
+      ["Can we book a Fort Collins golf simulator for a few hours or a longer event?", "Yes. Tell us the hours you want play available, whether that is a multi-hour party, a half-day corporate event, or a longer tournament window. Setup and teardown sit inside the venue access time. The quote follows that duration and the Fort Collins location. This page does not list an hourly rate."],
+      ["What should I send for a Fort Collins indoor or covered outdoor setup?", "Send the address, photos or rough dimensions, ceiling or roof clearance, the nearest power, and the path from the street. An indoor room is usually simpler. A covered patio needs a level floor and overhead room. An open yard also needs a weather backup."],
+      ["Do you also travel from Fort Collins to Loveland, Windsor, Timnath, and Wellington?", "Yes. Those nearby communities have their own service guides, and Wellington is the northern edge of the area we cover. Use the city where the event actually is, and put that venue address on the quote form."],
     ],
     nearby: ["wellington", "timnath", "loveland", "windsor", "greeley"],
     events: ["corporate-events", "private-parties", "weddings"],
@@ -395,6 +451,7 @@ export const locations: Location[] = [
     city: "Highlands Ranch",
     region: "South Metro",
     angle: "HOA gatherings, graduation parties and neighborhood celebrations",
+    description: "Mobile golf simulator rental in Highlands Ranch, Colorado for HOA gatherings, graduation parties and neighborhood celebrations. Request a custom quote.",
     local: [
       "Highlands Ranch is a large unincorporated community in Douglas County, south of Denver, rather than its own city. Much of it is residential, with HOA amenities, recreation centers, and private homes used for graduations, birthdays, and neighborhood gatherings. The service is a mobile event rental. We do not install simulators in homes and we do not sell them.",
       "At a home, photograph the path from the street and note slopes or trees overhead. A graduation open house, with guests coming and going all afternoon, usually fits a rolling target game better than a scheduled tournament. Send the area, the hours, and the expected turnout through the quote form. We look at access and space, then quote travel and the rental for that Highlands Ranch event.",
@@ -402,10 +459,33 @@ export const locations: Location[] = [
     venue: "For a Highlands Ranch neighborhood event, hosts use private residences, clubhouses, and shared green space. A driveway and a reserved community room are different kinds of access, so the quote follows the site you actually have.",
     planning: "Before reserving entertainment, ask the HOA or facility manager about commercial vendors, noise, parking and temporary structures. At a home, photograph the route from the street to the proposed setup and check for slopes and overhead trees.",
     format: "For a graduation open house with guests arriving throughout the afternoon, use a rolling target challenge with an optional family leaderboard instead of a scheduled tournament.",
+    notes: [
+      {
+        heading: "HOA, clubhouse, and neighborhood setups in Highlands Ranch",
+        paragraphs: [
+          [
+            "Highlands Ranch gatherings often start with an HOA clubhouse, a recreation-center room, or a backyard. Town Center and BackCountry are useful landmarks when you describe the address, but the quote still needs the room or yard the host has reserved. A clubhouse booking should include the manager's vendor rules, parking, and whether the equipment can come through the main doors. A backyard needs a level path, overhead clearance, and a weather backup.",
+          ],
+          [
+            "Corporate setups near Town Center can use an office or a reserved meeting room when the building allows a vendor load-in. If the address is in ",
+            { href: "/locations/lone-tree", label: "Lone Tree" },
+            ", ",
+            { href: "/locations/littleton", label: "Littleton" },
+            ", or ",
+            { href: "/locations/parker", label: "Parker" },
+            ", use that city guide. Highlands Ranch sits among those South Metro communities, and guests may drive in from more than one of them. Put the venue street on the ",
+            { href: "/book", label: "quote form" },
+            " so travel and setup are reviewed for that site.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you come to Highlands Ranch parties and HOA events?", "Yes. Highlands Ranch is in our South Metro service area. We travel to private homes and to community spaces when the event is set there. Booking starts on the quote form with the date, address, and whether the spot is indoors or outside. We confirm the site and availability in the quote. Prices are not published. We do not install or sell home simulators."],
       ["What is different about a shared Highlands Ranch facility?", "A private driveway and a clubhouse are not the same request. Send the size of the area you have, plus any insurance or vendor notes the manager already gave you. A home still needs a level path and overhead clearance. A drop-in graduation party fits casual turns. We will tell you if the space looks too small or the access looks unrealistic."],
       ["Can I arrange a simulator for a Highlands Ranch HOA event?", "Send the activity area the association has approved, the event hours, and the expected turnout so we can review the setup. Include any insurance or vendor notes you already have."],
+      ["Can an HOA clubhouse or Town Center gathering host the simulator?", "Often, when the association or facility manager has approved a commercial vendor and the room leaves space for a swing. Send the reserved area, the event hours, parking notes, and any insurance wording you already have. A backyard near BackCountry or another neighborhood can also be reviewed with photos of the path from the street."],
+      ["Do you also cover Lone Tree, Littleton, and Parker from a Highlands Ranch event?", "Yes. Those neighboring cities have their own service guides. Use the city where the venue actually is. A Highlands Ranch clubhouse is not a Lone Tree hotel stop, even when guests drive in from nearby. Put the street address on the quote form so the trip and the setup match that site."],
     ],
     nearby: ["castle-pines", "littleton", "lone-tree", "centennial", "castle-rock", "parker"],
     events: ["private-parties", "corporate-events", "weddings"],
@@ -1163,7 +1243,7 @@ function assertLocations(items: readonly Location[]) {
       const words = uniqueCopy(item).split(/\s+/).filter(Boolean).length;
       if (words < 1000) throw new Error(`${item.slug} unique copy is ${words} words`);
     }
-    const expectedFaqs = item.slug === "denver" ? 6 : item.slug === "boulder" ? 4 : 3;
+    const expectedFaqs = item.slug === "denver" || item.slug === "fort-collins" ? 6 : item.slug === "highlands-ranch" ? 5 : item.slug === "boulder" ? 4 : 3;
     if (item.faqs.length !== expectedFaqs) throw new Error(`${item.slug} needs ${expectedFaqs} FAQs`);
     for (const note of item.notes ?? []) {
       for (const part of note.paragraphs.flat()) {
@@ -1202,7 +1282,30 @@ function assertLocations(items: readonly Location[]) {
       const hrefs = new Set(noteLinks(item).map(part => part.href));
       if (!hrefs.has("/book") || !hrefs.has("/events")) throw new Error("boulder note needs /book and /events");
     }
-    if (item.slug !== "denver" && item.slug !== "boulder" && item.notes) {
+    if (item.slug === "fort-collins") {
+      const words = pageCopyWords(item, items);
+      if (words < 1100 || words > 1250) throw new Error(`fort-collins page is ${words} words`);
+      const headings = (item.notes ?? []).map(note => note.heading);
+      if (headings.join("|") !== "Fort Collins golf simulator rental for local events|Indoor and covered outdoor setups in Fort Collins|Nearby Northern Colorado cities and event length") {
+        throw new Error(`fort-collins notes changed: ${headings.join("|")}`);
+      }
+      const hrefs = new Set(noteLinks(item).map(part => part.href));
+      for (const href of ["/book", "/events", "/events/corporate-events", "/events/private-parties", "/locations/loveland", "/locations/windsor", "/locations/timnath", "/locations/wellington"]) {
+        if (!hrefs.has(href)) throw new Error(`fort-collins note is missing ${href}`);
+      }
+    }
+    if (item.slug === "highlands-ranch") {
+      const note = item.notes?.[0];
+      if (!note || item.notes?.length !== 1 || note.heading !== "HOA, clubhouse, and neighborhood setups in Highlands Ranch") {
+        throw new Error("highlands-ranch note is missing");
+      }
+      const hrefs = new Set(noteLinks(item).map(part => part.href));
+      for (const href of ["/book", "/locations/lone-tree", "/locations/littleton", "/locations/parker"]) {
+        if (!hrefs.has(href)) throw new Error(`highlands-ranch note is missing ${href}`);
+      }
+      if (!item.description?.includes("HOA gatherings")) throw new Error("highlands-ranch description must keep HOA capitalized");
+    }
+    if (item.slug !== "denver" && item.slug !== "boulder" && item.slug !== "fort-collins" && item.slug !== "highlands-ranch" && item.notes) {
       throw new Error(`${item.slug} should keep the shared city template`);
     }
     if (item.nearby.length < 3 || item.nearby.length > 6) throw new Error(`${item.slug} needs 3 to 6 nearby cities`);
