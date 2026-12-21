@@ -315,6 +315,8 @@ export const locations: Location[] = [
     city: "Longmont",
     region: "Northern Front Range",
     angle: "Backyard birthdays, weddings, and company events",
+    title: "Longmont, CO Golf Simulator Rental | Mobile | Center Cut",
+    description: "Golf Simulator Rental in Longmont, CO for backyard parties, weddings, and company events. Mobile event rental, not a home install. Request a custom quote.",
     local: [
       "Longmont is a Boulder County city on the northern Front Range, northeast of Boulder and south of Loveland. Downtown blocks, residential neighborhoods, and local event rooms are the usual backdrop for a backyard birthday, a wedding, or a smaller company gathering. The service is a mobile rental that comes to that address for the event. Center Cut Golf Co does not install a simulator in a house and does not sell home units.",
       "For a home, we need the yard, garage, or patio dimensions and a realistic path from the street, including slopes and anything overhead. For a rented room, we need the vendor arrival window and enough space for guests who are watching. A small birthday can rotate through casual swings. A larger reception usually works better as a short challenge so the line keeps moving. Put the date, address, photos or measurements, and preferred hours on the quote form. We confirm whether Longmont travel and the site work, then quote that event.",
@@ -323,10 +325,60 @@ export const locations: Location[] = [
     venue: "Longmont offers a mix of private residential spaces and event facilities. A golf simulator can bring entertainment to the venue guests already plan to use.",
     planning: "For a home, provide the yard or garage dimensions and an access route. For a venue, confirm when vendors can load in and whether spectators have space to gather.",
     format: "A small birthday group could rotate through casual swings; a larger reception may benefit from a structured challenge to keep the line moving.",
+    notes: [
+      {
+        heading: "Longmont golf simulator rental for local events",
+        paragraphs: [
+          [
+            "A Longmont golf simulator rental is a mobile station at a gathering you are already hosting. Guests stay at the house, the reserved room, or the company event instead of driving to a fixed indoor bay. Center Cut Golf Co brings the simulator for the hours you name and takes it down afterward. Searches for golf simulator installation near me, or golf simulator installation in Longmont, often mean a system left in a house. That is not this service. We provide turnkey mobile event rentals, not permanent residential builds.",
+          ],
+          [
+            "A backyard birthday or neighborhood celebration belongs with ",
+            { href: "/events/private-parties", label: "private parties" },
+            ". A wedding cocktail hour belongs with ",
+            { href: "/events/weddings", label: "weddings" },
+            ". A company gathering belongs with ",
+            { href: "/events/corporate-events", label: "corporate events" },
+            ". Say when guests will actually play, because that window is what the quote is built around. The ",
+            { href: "/events", label: "event guides" },
+            " help if the format is still open.",
+          ],
+          [
+            "Start on the ",
+            { href: "/book", label: "quote form" },
+            " with the Longmont address, the date, the guest count, and whether the setup would be indoors or outside. Sending the form does not hold the date. The rental ends when the event ends, and the equipment leaves with us.",
+          ],
+        ],
+      },
+      {
+        heading: "Downtown, Prospect, and backyard setups in Longmont",
+        paragraphs: [
+          [
+            "Downtown Longmont requests are often a rented room or a gathering already on the calendar near the older blocks. The sidewalks and festival streets are not a setup. The host needs a room or another site that has approved the equipment. Prospect and the surrounding neighborhoods are more often a house, a garage, or a yard. Those stops need a path from the street, overhead clearance, power, and a weather backup if any of the plan is outside.",
+          ],
+          [
+            "Corporate events and brewery-area gatherings can use a private room when the business has approved a vendor load-in. A taproom name is a landmark for describing the stop. It is not a partnership, and a public patio without that approval is not a setup site. A wedding can open a short target station before dinner. A backyard party can keep casual turns so people move between the yard and the table.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/boulder", label: "Boulder" },
+            ", ",
+            { href: "/locations/loveland", label: "Loveland" },
+            ", ",
+            { href: "/locations/berthoud", label: "Berthoud" },
+            ", or ",
+            { href: "/locations/erie", label: "Erie" },
+            ", use that city guide. Longmont sits between Boulder County and Northern Colorado, and guests may drive in from more than one of those towns. Put the venue street on the form so travel and setup are reviewed for that site.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you come to Longmont for backyard parties and weddings?", "Yes. Longmont is on the northern Front Range portion of our service area, between Boulder and Loveland. We travel to homes and to event facilities for birthdays, weddings, and company events. Booking starts with the quote form. Include the address, indoor or outdoor plan, guest count, and date. We review access before we agree to the site. The rental ends when the event ends. We do not install or sell home golf simulators, and we do not list a standard price."],
       ["What should I send for a Longmont home or venue?", "Send the date, the address or the general area of the venue, photos or measurements, about how many guests, and the hours you want play available. Note stairs, slopes, and overhead trees or ceiling height. If the party is outside, name a weather backup. A casual rotation fits a small group. A structured challenge fits a busier reception. We use what you send to judge setup and travel, then reply with a quote for that plan."],
       ["What should I send for a Longmont backyard party?", "Send a date, address or general venue area, photos or measurements of the proposed setup site, approximate guest count, and preferred operating hours."],
+      ["Do you install a golf simulator in a Longmont home?", "No. Center Cut Golf Co provides mobile golf simulator event rentals in Longmont. We set up for the gathering, run the station for the hours you name, and take the equipment away afterward. A permanent home installation is a different service, and we do not offer it. Put the event address, the date, and the indoor or outdoor plan on the quote form."],
+      ["Can a downtown Longmont or Prospect party host the rental?", "Yes, when the host has a room, garage, or yard with room for a swing and a few people waiting. A downtown reception needs the reserved room, not the sidewalk. A Prospect or other neighborhood house can be reviewed with photos of the path from the street. Name the actual site on the quote form."],
     ],
     nearby: ["boulder", "loveland", "berthoud", "windsor", "mead", "erie"],
     events: ["private-parties", "weddings", "corporate-events"],
@@ -538,19 +590,73 @@ export const locations: Location[] = [
     city: "Parker",
     region: "South Metro",
     angle: "Downtown receptions and Douglas County celebrations",
+    title: "Parker, CO Golf Simulator Rental | Mobile | Center Cut",
+    description: "Golf Simulator Rental in Parker, CO for backyard parties, HOA gatherings, and company events. Flexible multi-hour event quotes. Request a custom quote.",
     local: [
-      "Parker is a Douglas County town in the South Metro area, east of I-25 and south of Denver. Downtown Parker and the surrounding neighborhoods host receptions, family celebrations, and company gatherings. We rent a mobile simulator for the event. We do not install or sell home simulators.",
+      "Parker is a Douglas County town in the South Metro area, east of I-25 and south of Denver. Downtown Parker and the surrounding neighborhoods host receptions, family celebrations, and company gatherings. We rent a mobile simulator for the event. Center Cut Golf Co does not install or sell home simulators.",
       "Plan the operating window inside the venue's rental block, including setup and teardown. A floor plan helps, especially if you want the activity away from dining and the dance floor. A two-shot challenge can fit a cocktail hour. A team score can fit a company reception without asking every guest to play a full round. Send the timeline through the quote form, along with the address and whether the space is indoors or on a terrace. We review the space and the travel, then quote that Parker event on its own.",
     ],
     venue: "The PACE Center in downtown Parker offers multiple event spaces, including an event room and terrace. If you are planning a reception there or elsewhere in Parker, ask the venue separately whether a third-party simulator is permitted; no venue affiliation is implied.",
     planning: "Coordinate the simulator operating window with the venue rental block, which must also cover setup and teardown. Provide a floor plan and ask whether a separate activity area is available away from dining and dance-floor traffic.",
     format: "During a wedding cocktail hour, try a two-shot target challenge that guests can join before dinner. For a company reception, use a team score rather than requiring everyone to complete a round.",
+    notes: [
+      {
+        heading: "Parker golf simulator rental for local events",
+        paragraphs: [
+          [
+            "A Parker golf simulator rental is a mobile station at a gathering you are already hosting. People searching for a golf simulator near me in Parker usually want the activity at the party, not a separate stop across Douglas County. Center Cut Golf Co brings the simulator for the hours you name and takes it down afterward. This is an event rental. It is not a permanent home installation, and it is not a system left in a garage after the party.",
+          ],
+          [
+            "A flexible multi-hour or hourly-style event rental follows the play window, not a published hourly rate. A backyard party can keep the station open while guests come and go. A company outing can use a shorter block around remarks or a meal. Tell us the hours, the guest flow, and the Parker address on the ",
+            { href: "/book", label: "quote form" },
+            ". The price is prepared for that event. This page does not list a rate.",
+          ],
+          [
+            "A birthday, reunion, or backyard celebration belongs with ",
+            { href: "/events/private-parties", label: "private parties" },
+            ". A team outing or client reception belongs with ",
+            { href: "/events/corporate-events", label: "corporate events" },
+            ". A wedding cocktail hour belongs with ",
+            { href: "/events/weddings", label: "weddings" },
+            ". Say when guests will actually play, because that window is what the quote is built around. A short hourly-style block can cover a cocktail hour. A longer multi-hour rental can stay up through a neighborhood open house. Either way, setup and teardown sit inside the hours the host actually controls.",
+          ],
+        ],
+      },
+      {
+        heading: "Old Town, neighborhood, and backyard setups in Parker",
+        paragraphs: [
+          [
+            "Old Town Parker requests are often a reception room or a gathering already on the calendar near downtown. The sidewalks are not a setup. Stonegate, Pradera, the Pinery, and Stroh Ranch are more often a house, an HOA room, or a neighborhood clubhouse. Those stops need the manager's vendor rules when the room is shared, or a path from the street, overhead clearance, and power when the plan is a yard. A neighborhood name helps us place the stop. It is not a partnership.",
+          ],
+          [
+            "Corporate outings in Parker are usually an office, a reserved meeting room, or another indoor space the host controls. HOA and neighborhood gatherings need the association's approval for a commercial vendor. Backyard parties need a level surface and a weather backup if any of the plan is outside. Describe which of those you have. The quote follows the street, not the subdivision name. Guests looking for a golf simulator near Parker can stay at that address instead of driving to a separate indoor bay.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/castle-rock", label: "Castle Rock" },
+            ", ",
+            { href: "/locations/castle-pines", label: "Castle Pines" },
+            ", ",
+            { href: "/locations/lone-tree", label: "Lone Tree" },
+            ", ",
+            { href: "/locations/highlands-ranch", label: "Highlands Ranch" },
+            ", ",
+            { href: "/locations/centennial", label: "Centennial" },
+            ", or ",
+            { href: "/locations/aurora", label: "Aurora" },
+            ", use that city guide. Parker sits among those South Metro communities, and guests may drive in from more than one of them. Put the venue street on the form so travel and setup are reviewed for that site.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you travel to Parker for receptions?", "Yes. Parker is in Douglas County and inside our South Metro service area. We come to the venue for the event and leave afterward. Start with the quote form and include the date, address, guest count, and indoor or outdoor plan. Pricing is quoted for the event. We do not install home simulators or sell them."],
       ["How do I keep golf from taking over a Parker reception?", "Give the activity its own window and, if you can, its own corner away from dinner and speeches. A two-shot challenge lets guests join and then go back to the party. A company reception can use a team score so nobody has to finish a round. Send the reception timeline and the venue's vendor access times. We will say whether a short-play format fits the room, subject to space and the date being open."],
       ["How do I plan golf entertainment around a Parker wedding reception?", "Share the reception timeline and the venue's approved vendor access times. We can discuss a short-play format that does not interrupt speeches or dinner, subject to space and availability."],
+      ["Can we book a Parker golf simulator for a few hours?", "Yes. Tell us the hours you want play available, whether that is a multi-hour backyard party, a shorter company window, or a longer reception. Setup and teardown sit inside the venue access time. The quote follows that duration and the Parker location. This page does not list an hourly rate."],
+      ["Do you install a golf simulator in a Parker home?", "No. Center Cut Golf Co provides mobile event rentals in Parker. We set up for the gathering, run the station for the hours you name, and pack the equipment out afterward. A Stonegate, Pradera, Pinery, or Stroh Ranch house can be reviewed when the swing fits. Permanent home installation is not a service we offer."],
     ],
-    nearby: ["castle-rock", "centennial", "highlands-ranch", "lone-tree", "aurora"],
+    nearby: ["castle-rock", "castle-pines", "lone-tree", "highlands-ranch", "centennial", "aurora"],
     events: ["weddings", "corporate-events", "private-parties"],
     image: "weddings",
   },
@@ -667,20 +773,72 @@ export const locations: Location[] = [
     city: "Lakewood",
     region: "West Metro",
     angle: "West metro receptions and community fundraisers",
+    title: "Lakewood, CO Golf Simulator Rental | Mobile | Center Cut",
+    description: "Golf Simulator Rental in Lakewood, CO for Belmar receptions, private parties, and fundraisers. Mobile event rental, not a home install. Request a quote.",
     local: [
-      "Lakewood is a Jefferson County city immediately west of Denver, with neighborhood parks, community event sites, and indoor rental rooms. Belmar is the city's best-known downtown district. The simulator is a mobile rental for the event. We do not install one at a home and we do not sell simulators.",
+      "Lakewood is a Jefferson County city immediately west of Denver, with neighborhood parks, community event sites, and indoor rental rooms. Belmar is the city's best-known downtown district. The simulator is a mobile rental for the event. Center Cut Golf Co does not install one at a home and does not sell simulators.",
       "For a smaller indoor room, measure the open floor after tables and chairs are in place, not only the empty room. A skills station with a simple leaderboard can support a fundraiser. A casual target game fits a private celebration. Keep spectators in a planned spot so they are not in the swing. Request a quote with the date and address. Price and travel are part of the reply, not a listing on this page.",
     ],
     venue: "Heritage Lakewood Belmar Park has indoor and outdoor rental areas. A fundraiser or reception in Lakewood can also use a smaller indoor room.",
     planning: "If the event uses public festival grounds at a site such as Heritage Lakewood Belmar Park, ask the organizer about permit lead times, insurance, and vendor load-in. The park publishes separate requirements for large special events. For smaller indoor rooms, check the unobstructed swing area after tables and seating are installed.",
     format: "A skills station with a simple leaderboard can complement a community fundraiser, while a casual target game fits a smaller private celebration.",
+    notes: [
+      {
+        heading: "Lakewood golf simulator rental for local events",
+        paragraphs: [
+          [
+            "A Lakewood golf simulator rental is a mobile station at a gathering you are already hosting. Guests stay at the reserved room, the office, or the house instead of driving to a fixed indoor bay. Center Cut Golf Co brings the simulator for the hours you name and takes it down afterward. Searches for golf simulator installation in Lakewood often mean a system left in a house. That is not this service. We provide turnkey mobile event rentals, not permanent residential builds.",
+          ],
+          [
+            "A private celebration belongs with ",
+            { href: "/events/private-parties", label: "private parties" },
+            ". A company reception belongs with ",
+            { href: "/events/corporate-events", label: "corporate events" },
+            ". A skills station at a community fundraiser belongs with ",
+            { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
+            ". Say when guests will actually play, because that window is what the quote is built around. The ",
+            { href: "/events", label: "event guides" },
+            " help if the format is still open.",
+          ],
+          [
+            "Start on the ",
+            { href: "/book", label: "quote form" },
+            " with the Lakewood address, the date, the guest count, and whether the setup would be indoors or outside. Sending the form does not hold the date. The rental ends when the event ends, and the equipment leaves with us. A Foothills patio can still be reviewed when the ground is level and a weather backup is named.",
+          ],
+        ],
+      },
+      {
+        heading: "Belmar, Green Mountain, and west metro event setups",
+        paragraphs: [
+          [
+            "Belmar requests are often a reception, a fundraiser, or a company gathering in a reserved indoor room near that district. A public plaza or a festival lawn is not a setup unless the organizer has given written approval, which we do not assume. Green Mountain, Applewood, and the Foothills neighborhoods are more often a house, a garage, or a yard. Those stops need a path from the street, overhead clearance, power, and a weather backup if any of the plan is outside. Foothills lots can be sloped, so photos help. Send those photos with the quote.",
+          ],
+          [
+            "Corporate, private, and fundraiser events can all be reviewed when the room or yard leaves space for a swing and a few people waiting. A company reception usually wants short turns. A private party can stay more casual. A fundraiser can use a simple leaderboard if the schedule has a clear window. Name the actual site. The quote follows the Lakewood street, not the neighborhood nickname. An Applewood or Green Mountain backyard is a different carry-in from a Belmar reception room, so photos of the path from the street help. Center Cut Golf Co still treats each of those as a mobile event rental for that date, not a permanent installation.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/denver", label: "Denver" },
+            ", ",
+            { href: "/locations/golden", label: "Golden" },
+            ", ",
+            { href: "/locations/wheat-ridge", label: "Wheat Ridge" },
+            ", or ",
+            { href: "/locations/morrison", label: "Morrison" },
+            ", use that city guide. Lakewood sits in that west metro cluster, and guests may drive in from more than one of those communities. Put the venue street on the form so travel and setup are reviewed for that site.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you cover Lakewood receptions and fundraisers?", "Yes. Lakewood is in the west metro, inside our service area. We travel to the venue for the event. Use the quote form with the date, address, indoor or outdoor plan, and guest count. We confirm setup and availability in the quote and price the event then. We do not install or sell home golf simulators."],
       ["What should I check before a Lakewood public event?", "Send the written notes you already have on power, floor or turf protection, and crowd flow. Indoor rooms need the same honesty about furniture: measure the open floor after the banquet layout, and note the door and the load-in path. A leaderboard station can fit a fundraiser. A smaller party may only need casual play. We evaluate those constraints before we offer a quote."],
       ["What should I check for a Lakewood public event?", "Send the power plan, the floor or turf surface, and how guests will move through the space. Written notes from the organizer help us evaluate the site with the rest of the quote."],
+      ["Do you install a golf simulator in a Lakewood home?", "No. Center Cut Golf Co provides mobile golf simulator event rentals in Lakewood. We set up for the gathering, run the station for the hours you name, and take the equipment away afterward. A permanent home installation is a different service, and we do not offer it. Put the event address, the date, and the indoor or outdoor plan on the quote form."],
+      ["Can a Belmar or Green Mountain event host the rental?", "Yes, when the host has a room, garage, or yard with room for a swing and a few people waiting. A Belmar reception needs the reserved room, not the plaza. A Green Mountain, Applewood, or Foothills house can be reviewed with photos of the path from the street. Name the actual site on the quote form so travel and setup match that exact door."],
     ],
-    nearby: ["denver", "golden", "arvada", "littleton", "westminster", "wheat-ridge"],
-    events: ["tournaments-fundraisers", "weddings", "private-parties"],
+    nearby: ["denver", "golden", "arvada", "wheat-ridge", "morrison", "littleton"],
+    events: ["tournaments-fundraisers", "weddings", "private-parties", "corporate-events"],
     image: "tournaments-fundraisers",
   },
   {
@@ -1400,7 +1558,7 @@ function assertLocations(items: readonly Location[]) {
       const words = uniqueCopy(item).split(/\s+/).filter(Boolean).length;
       if (words < 1000) throw new Error(`${item.slug} unique copy is ${words} words`);
     }
-    const expectedFaqs = item.slug === "denver" || item.slug === "fort-collins" ? 6 : item.slug === "highlands-ranch" || item.slug === "brighton" || item.slug === "loveland" || item.slug === "aurora" ? 5 : item.slug === "boulder" ? 4 : 3;
+    const expectedFaqs = item.slug === "denver" || item.slug === "fort-collins" ? 6 : item.slug === "highlands-ranch" || item.slug === "brighton" || item.slug === "loveland" || item.slug === "aurora" || item.slug === "parker" || item.slug === "lakewood" || item.slug === "longmont" ? 5 : item.slug === "boulder" ? 4 : 3;
     if (item.faqs.length !== expectedFaqs) throw new Error(`${item.slug} needs ${expectedFaqs} FAQs`);
     for (const note of item.notes ?? []) {
       for (const part of note.paragraphs.flat()) {
@@ -1498,7 +1656,43 @@ function assertLocations(items: readonly Location[]) {
         if (!hrefs.has(href)) throw new Error(`aurora note is missing ${href}`);
       }
     }
-    if (item.slug !== "denver" && item.slug !== "boulder" && item.slug !== "fort-collins" && item.slug !== "highlands-ranch" && item.slug !== "brighton" && item.slug !== "loveland" && item.slug !== "aurora" && item.notes) {
+    if (item.slug === "parker") {
+      const words = pageCopyWords(item, items);
+      if (words < 1150 || words > 1250) throw new Error(`parker page is ${words} words`);
+      const headings = (item.notes ?? []).map(note => note.heading);
+      if (headings.join("|") !== "Parker golf simulator rental for local events|Old Town, neighborhood, and backyard setups in Parker") {
+        throw new Error(`parker notes changed: ${headings.join("|")}`);
+      }
+      const hrefs = new Set(noteLinks(item).map(part => part.href));
+      for (const href of ["/book", "/events/private-parties", "/events/corporate-events", "/locations/castle-rock", "/locations/castle-pines", "/locations/lone-tree", "/locations/highlands-ranch", "/locations/centennial", "/locations/aurora"]) {
+        if (!hrefs.has(href)) throw new Error(`parker note is missing ${href}`);
+      }
+    }
+    if (item.slug === "lakewood") {
+      const words = pageCopyWords(item, items);
+      if (words < 1150 || words > 1250) throw new Error(`lakewood page is ${words} words`);
+      const headings = (item.notes ?? []).map(note => note.heading);
+      if (headings.join("|") !== "Lakewood golf simulator rental for local events|Belmar, Green Mountain, and west metro event setups") {
+        throw new Error(`lakewood notes changed: ${headings.join("|")}`);
+      }
+      const hrefs = new Set(noteLinks(item).map(part => part.href));
+      for (const href of ["/book", "/events", "/events/private-parties", "/events/corporate-events", "/locations/denver", "/locations/golden", "/locations/wheat-ridge", "/locations/morrison"]) {
+        if (!hrefs.has(href)) throw new Error(`lakewood note is missing ${href}`);
+      }
+    }
+    if (item.slug === "longmont") {
+      const words = pageCopyWords(item, items);
+      if (words < 1150 || words > 1250) throw new Error(`longmont page is ${words} words`);
+      const headings = (item.notes ?? []).map(note => note.heading);
+      if (headings.join("|") !== "Longmont golf simulator rental for local events|Downtown, Prospect, and backyard setups in Longmont") {
+        throw new Error(`longmont notes changed: ${headings.join("|")}`);
+      }
+      const hrefs = new Set(noteLinks(item).map(part => part.href));
+      for (const href of ["/book", "/events", "/events/private-parties", "/events/corporate-events", "/locations/boulder", "/locations/loveland", "/locations/berthoud", "/locations/erie"]) {
+        if (!hrefs.has(href)) throw new Error(`longmont note is missing ${href}`);
+      }
+    }
+    if (item.slug !== "denver" && item.slug !== "boulder" && item.slug !== "fort-collins" && item.slug !== "highlands-ranch" && item.slug !== "brighton" && item.slug !== "loveland" && item.slug !== "aurora" && item.slug !== "parker" && item.slug !== "lakewood" && item.slug !== "longmont" && item.notes) {
       throw new Error(`${item.slug} should keep the shared city template`);
     }
     if (item.nearby.length < 3 || item.nearby.length > 6) throw new Error(`${item.slug} needs 3 to 6 nearby cities`);
