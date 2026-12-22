@@ -12,6 +12,31 @@ const querySeo = new Date("2026-12-18T00:00:00.000Z");
 const dailySeo = new Date("2026-12-19T00:00:00.000Z");
 const frontRangeSeo = new Date("2026-12-20T00:00:00.000Z");
 const batchSeo = new Date("2026-12-21T00:00:00.000Z");
+const onpageSeo = new Date("2026-12-22T00:00:00.000Z");
+const onpageSeoEvents = new Set(["weddings", "conferences-trade-shows", "corporate-events"]);
+const onpageSeoCities = new Set([
+  "windsor",
+  "castle-rock",
+  "denver",
+  "loveland",
+  "fort-collins",
+  "timnath",
+  "severance",
+  "mead",
+  "golden",
+  "aurora",
+  "boulder",
+  "westminster",
+  "arvada",
+  "erie",
+  "lafayette",
+  "louisville",
+  "frederick",
+  "northglenn",
+  "superior",
+  "morrison",
+  "milliken",
+]);
 const citySeoCities = new Set(["denver", "boulder"]);
 const dailySeoCities = new Set(["fort-collins", "highlands-ranch"]);
 const frontRangeSeoCities = new Set(["brighton", "loveland", "aurora"]);
@@ -99,9 +124,9 @@ function entry(path: string, changeFrequency: Frequency, priority: number, lastM
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    entry("", "weekly", 1, dailySeo),
-    entry("/events", "weekly", 0.8, batchSeo),
-    entry("/locations", "weekly", 0.8, addedTowns),
+    entry("", "weekly", 1, onpageSeo),
+    entry("/events", "weekly", 0.8, onpageSeo),
+    entry("/locations", "weekly", 0.8, onpageSeo),
     entry("/book", "monthly", 0.7),
     entry("/faq", "monthly", 0.6),
     entry("/llms.txt", "monthly", 0.4, batch),
@@ -111,13 +136,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       `/events/${event.slug}`,
       "monthly",
       0.7,
-      event.slug === "private-parties" || event.slug === "corporate-events" ? querySeo : event.slug === "tournaments-fundraisers" ? seasonal : refreshed,
+      onpageSeoEvents.has(event.slug) ? onpageSeo : event.slug === "private-parties" ? querySeo : event.slug === "tournaments-fundraisers" ? seasonal : refreshed,
     )),
     ...locations.map(location => entry(
       `/locations/${location.slug}`,
       "monthly",
       0.7,
-      batchSeoCities.has(location.slug) ? batchSeo : frontRangeSeoCities.has(location.slug) ? frontRangeSeo : dailySeoCities.has(location.slug) ? dailySeo : citySeoCities.has(location.slug) ? citySeo : addedTownCities.has(location.slug) ? addedTowns : northernTownCities.has(location.slug) ? northernTowns : batchCities.has(location.slug) ? batch : expandedCities.has(location.slug) ? expanded : refreshedCities.has(location.slug) ? refreshed : published,
+      onpageSeoCities.has(location.slug) ? onpageSeo : batchSeoCities.has(location.slug) ? batchSeo : frontRangeSeoCities.has(location.slug) ? frontRangeSeo : dailySeoCities.has(location.slug) ? dailySeo : citySeoCities.has(location.slug) ? citySeo : addedTownCities.has(location.slug) ? addedTowns : northernTownCities.has(location.slug) ? northernTowns : batchCities.has(location.slug) ? batch : expandedCities.has(location.slug) ? expanded : refreshedCities.has(location.slug) ? refreshed : published,
     )),
   ];
 }

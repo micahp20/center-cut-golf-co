@@ -46,7 +46,7 @@ export const countySections: readonly CountySection[] = [
     id: "county-adams",
     name: "Adams County",
     jump: "Adams",
-    intro: "Adams County covers Thornton, Westminster, Northglenn, and Commerce City north of Denver, plus Brighton, the county seat about 20 miles north along I-76. Office gatherings, family parties, and neighborhood celebrations are the usual requests. Put the street on the quote form so the drive, the carry-in, and availability can be confirmed before booking.",
+    intro: "Adams County covers Thornton, Westminster, Northglenn, and Commerce City north of Denver, plus Brighton, the county seat about 20 miles north along I-76. Office gatherings, family parties, and neighborhood celebrations can be reviewed. Put the street on the quote form so the drive, the carry-in, and availability can be confirmed before booking.",
     slugs: ["westminster", "northglenn", "thornton", "commerce-city", "brighton"],
   },
   {
@@ -60,7 +60,7 @@ export const countySections: readonly CountySection[] = [
     id: "county-boulder",
     name: "Boulder County",
     jump: "Boulder",
-    intro: "Boulder is the Boulder County seat, against the Flatirons, and Louisville, Superior, Lafayette, and Longmont are the other cities with pages in this county. Company socials, weddings, backyard birthdays, and neighborhood parties are what people ask about, often with guests driving in from more than one town. The simulator is rented for that address, and travel, the room, and the date are confirmed on the quote before booking.",
+    intro: "Boulder is the Boulder County seat, against the Flatirons, and Louisville, Superior, Lafayette, and Longmont are the other cities with pages in this county. Company socials, weddings, backyard birthdays, and neighborhood parties can be reviewed, often with guests driving in from more than one town. The simulator is rented for that address, and travel, the room, and the date are confirmed on the quote before booking.",
     slugs: ["boulder", "louisville", "superior", "lafayette", "longmont"],
   },
   {
@@ -74,7 +74,7 @@ export const countySections: readonly CountySection[] = [
     id: "county-weld",
     name: "Weld County",
     jump: "Weld",
-    intro: "Greeley is the Weld County seat, east of Fort Collins and Loveland. Windsor, Severance, Johnstown, Milliken, Mead, Frederick, Firestone, and Erie are the other communities with pages in this county, and Evans is covered on the Greeley page. Neighborhood gatherings, company events, exhibitions, and charity events are the requests that fit, from the Carbon Valley to the plains east of I-25, and a request does not reserve the date.",
+    intro: "Greeley is the Weld County seat, east of Fort Collins and Loveland. Windsor, Severance, Johnstown, Milliken, Mead, Frederick, Firestone, and Erie are the other communities with pages in this county, and Evans is covered on the Greeley page. Neighborhood gatherings, company events, exhibitions, and charity events are the event types that fit, from the Carbon Valley to the plains east of I-25, and a request does not reserve the date.",
     slugs: ["erie", "frederick", "firestone", "mead", "johnstown", "milliken", "windsor", "severance", "greeley"],
   },
 ];

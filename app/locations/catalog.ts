@@ -50,14 +50,14 @@ export const locations: Location[] = [
             "A team outing, a client reception, or a year-end company party is a ",
             { href: "/events/corporate-events", label: "corporate event" },
             ". The station usually sits indoors, and the hours have to fit around remarks or a meal. A December company party is part of that same guide. A conference break, an exhibitor booth, or a networking reception is a separate review, because show rules and the activity footprint decide whether a swing fits. Those limits are on the ",
-            { href: "/events/conferences-trade-shows", label: "conferences and trade shows" },
+            { href: "/events/conferences-trade-shows", label: "trade show golf simulator rental" },
             " guide.",
           ],
           [
             "A birthday, reunion, or family holiday party at a house, a clubhouse, or a rented room belongs with ",
             { href: "/events/private-parties", label: "private parties" },
             ". A cocktail hour or reception belongs with ",
-            { href: "/events/weddings", label: "weddings" },
+            { href: "/events/weddings", label: "wedding golf simulator rental" },
             ". A skills station during check-in or after a round belongs with ",
             { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
             ". Say when guests will be at the station, because that window is what the quote is built around.",
@@ -130,18 +130,72 @@ export const locations: Location[] = [
     city: "Castle Rock",
     region: "South Metro",
     angle: "Wedding receptions, birthdays, and private celebrations",
+    title: "Castle Rock, CO Golf Simulator Rental | Mobile | Center Cut",
+    description: "Golf simulator rental in Castle Rock, CO for weddings, parties, and company events. Mobile setup at your venue, not a walk-in bay. Request a custom quote.",
     local: [
-      "Castle Rock is a Douglas County town along I-25 and the southern end of the area we travel, which runs from Castle Rock north to Wellington. It is a South Metro community with a walkable downtown, neighborhoods of houses, and rooms used for weddings and private celebrations. The rental comes to the event you are already hosting. It is not a simulator we install in a home, and it is not equipment for sale.",
-      "Hosts here often ask about wedding receptions, birthdays, and neighborhood gatherings. A backyard, a covered patio, an HOA clubhouse, or an indoor event room can be worth a look when the ground is level, the path from the street is realistic, and there is room for a safe swing and a few spectators. Weather matters for anything outside, so an indoor backup is worth naming. Send photos and rough dimensions with the quote form. We confirm travel to Castle Rock, the site, and the price for that date before booking.",
-      "The walkable downtown and the surrounding neighborhoods host different parties. Say whether you have a reception room or a private yard so the access review matches that site, including stairs, gates, and where guests would stand.",
+      "Castle Rock is the Douglas County seat, on I-25 south of Castle Pines. It is the southern end of the area Center Cut Golf Co travels, from Castle Rock north to Wellington. Downtown sits just east of the interstate, around Wilcox Street, Perry Street, and Festival Park. The Meadows and Red Hawk are west of I-25. Crystal Valley and Plum Creek are toward the south end. The rental comes to the event you are already hosting. It is not a home installation, and it is not equipment for sale.",
+      "A wedding reception, a birthday, or a neighborhood gathering can use a mobile station at a house, a covered patio, an HOA clubhouse, or an indoor event room. The ground needs to be level, the path from the street needs to be realistic, and there needs to be room for a swing and a few people waiting off to the side. Weather matters outside, so name an indoor backup. Send photos with the quote form. We confirm travel to Castle Rock, the site, and the price for that date before booking.",
+      "Downtown blocks, a Meadows clubhouse, and a Crystal Valley yard are different carry-ins. Downtown often means street parking and a reserved room. A west-side neighborhood may have a longer driveway and HOA vendor rules. A south-end house may have more open sky and still need a photo of the surface and anything overhead. Say which site you have, including stairs, gates, and where guests would stand.",
     ],
     venue: "For a Castle Rock wedding or a hosted neighborhood celebration, golf can be part of the reception rather than a separate outing.",
     planning: "Let us know whether the proposed setup is indoors, on a covered patio, or in a backyard. Include dimensions, ground conditions, and a weather backup for outdoor plans.",
     format: "A relaxed target challenge works during a wedding cocktail hour, while a friendly scoreboard can make a birthday gathering more interactive.",
+    notes: [
+      {
+        heading: "Castle Rock golf simulator rental for local events",
+        paragraphs: [
+          [
+            "A Castle Rock golf simulator rental is a mobile station at a gathering you are already hosting. People searching for indoor golf in Castle Rock are often looking for a bay they can walk into. Center Cut Golf Co is not a walk-in facility. We bring the simulator to the event and take it down when the rental ends.",
+          ],
+          [
+            "A cocktail hour or reception belongs with ",
+            { href: "/events/weddings", label: "wedding golf simulator rental" },
+            ". A birthday, reunion, or backyard celebration belongs with ",
+            { href: "/events/private-parties", label: "private parties" },
+            ". A team outing or client reception belongs with ",
+            { href: "/events/corporate-events", label: "corporate events" },
+            ". Say when guests will actually play, because that window is what the quote is built around.",
+          ],
+          [
+            "Start on the ",
+            { href: "/book", label: "quote form" },
+            " with the Castle Rock address, the date, the guest count, and whether the setup would be indoors or outside. The ",
+            { href: "/events", label: "event guides" },
+            " help if the format is still open. Sending the form does not reserve the date. We do not install or sell home simulators.",
+          ],
+        ],
+      },
+      {
+        heading: "Indoor golf searches, downtown rooms, and neighborhood setups",
+        paragraphs: [
+          [
+            "If the search was for indoor golf in Castle Rock, this service is still an event rental. There is no public bay and no walk-in appointment. An indoor room at the event can still be the right plan: a reserved reception room, a clubhouse, or a room in a house. The building has to allow the equipment, with space for a swing and a few people waiting. Space, power, and access are confirmed in the quote.",
+          ],
+          [
+            "Festival Park, at 300 Second Street, is downtown Castle Rock's public gathering place. Philip S. Miller Park, at 1375 W. Plum Creek Parkway, is a regional park west of downtown. Those parks, the East Plum Creek Trail, and the Outlets at Castle Rock are landmarks for directions. A park visit, a trail walk, or a shopping trip is not approval to place a simulator. We review a private address, or a room where the host already has permission for a vendor.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/castle-pines", label: "Castle Pines" },
+            ", ",
+            { href: "/locations/parker", label: "Parker" },
+            ", ",
+            { href: "/locations/highlands-ranch", label: "Highlands Ranch" },
+            ", ",
+            { href: "/locations/lone-tree", label: "Lone Tree" },
+            ", or ",
+            { href: "/locations/littleton", label: "Littleton" },
+            ", use that city guide. Castle Rock sits at the south end of that South Metro group, and guests may drive in from more than one of those communities. Put the venue street on the form so travel and setup are reviewed for that site. Colorado Springs is outside the area we cover.",
+          ],
+        ],
+      },
+    ],
     faqs: [
-      ["Is Castle Rock inside the service area?", "Yes. Castle Rock is the southern edge of the area we cover for events. We travel to the venue rather than asking guests to go to a separate simulator business. Share the address on the quote form so we can review the drive, access, and setup. A request is not a reservation until availability and the site are confirmed. We quote each event on its own. We do not install or sell home golf simulators."],
-      ["Can a Castle Rock wedding or backyard party use the rental?", "That is the usual request: a reception, a birthday, or another private celebration. Indoors is often simpler. A patio or yard can work when the surface, overhead clearance, power, and a weather plan are suitable. We need those details before we can say yes. Tell us the date, about how many guests will play or watch, and whether you want a short cocktail-hour challenge or casual turns. The quote covers the rental for the event, not a permanent setup."],
-      ["Can a Castle Rock backyard work?", "Possibly. Send a photo of the space and its dimensions, including overhead clearance. We will review suitability and access before confirming a booking."],
+      ["Is Castle Rock inside the service area?", "Yes. Castle Rock is the southern edge of the area we cover, from Castle Rock north to Wellington. We travel to the venue. Share the address on the quote form so we can review the drive, access, and setup. A request is not a reservation until availability and the site are confirmed. We do not install or sell home golf simulators."],
+      ["Can a Castle Rock wedding or backyard party use the rental?", "Yes. A reception, a birthday, or another private celebration can use a mobile rental at the event. Indoors is often simpler. A patio or yard can work when the surface, overhead clearance, power, and a weather plan are suitable. Tell us the date, about how many guests will play or watch, and whether you want a short cocktail-hour challenge or casual turns."],
+      ["Is there indoor golf in Castle Rock that we can walk into?", "No. Center Cut Golf Co does not operate a walk-in indoor golf facility in Castle Rock. We bring a mobile simulator to a wedding, party, or company event and take it down afterward. Put the event address on the quote form and say whether the setup would be indoors."],
+      ["Can a Castle Rock backyard work?", "Possibly. Send a photo of the space, the path from the street, and anything overhead. A Meadows or Red Hawk yard, a Crystal Valley lot, and a downtown patio are different reviews. Name an indoor backup if the plan is outside. We will review suitability and access before confirming a booking."],
+      ["What should I send for a Castle Rock wedding or neighborhood event?", "Send the date, the street address, the guest count, the hours you want the station open, and whether the plan is indoors or outside. Say if the site is downtown, in The Meadows, or farther south toward Crystal Valley. Include venue or HOA rules if you have them. Space, power, access, and price are confirmed in the quote."],
     ],
     nearby: ["castle-pines", "parker", "highlands-ranch", "lone-tree", "centennial", "littleton"],
     events: ["weddings", "private-parties", "corporate-events"],
@@ -154,7 +208,7 @@ export const locations: Location[] = [
     angle: "Golf outings, weddings, and team events",
     local: [
       "Golden is the Jefferson County seat, west of Denver where the plains meet the foothills along Clear Creek. It is a smaller city with a compact downtown and private venues used for weddings, team gatherings, and events tied to a day of golf. We bring the simulator to the site for the event and remove it when the event is over. This is not a home installation and not a retail sale.",
-      "Groups ask about a skills contest during a golf outing, a reception activity, or a post-round gathering. Indoor rooms are the more predictable plan. An outdoor hospitality area can be reviewed if it is level and has power. Foothills sites sometimes have slopes, tight access, or weather exposure, so photos help. Send the placement area with your quote request. Pricing is written for that event after we see the date, the space, and the travel.",
+      "A skills contest during a golf outing, a reception activity, or a post-round gathering can be reviewed. Indoor rooms are the more predictable plan. An outdoor hospitality area can be reviewed if it is level and has power. Foothills sites sometimes have slopes, tight access, or weather exposure, so photos help. Send the placement area with your quote request. Pricing is written for that event after we see the date, the space, and the travel.",
       "Clear Creek and the compact downtown do not make a path or a sidewalk a setup site. We need a defined indoor room or an outdoor area the property has approved, with level ground and power you can point to on a photo.",
     ],
     venue: "Golden-area golf events and private venues can be a fit for a simulator skills contest, a reception activity, or a post-round gathering.",
@@ -177,8 +231,8 @@ export const locations: Location[] = [
     title: "Aurora, CO Golf Simulator Rental | Mobile | Center Cut",
     description: "Golf Simulator Party Rental in Aurora, CO for private parties, corporate outings, and conferences. Mobile event rental at your venue. Request a quote.",
     local: [
-      "Aurora is one of Colorado's largest cities, east of Denver, with land in both Arapahoe and Adams counties. The city includes residential neighborhoods, hotels, office and medical campuses, and community facilities, so the events we hear about vary. A mobile simulator can be a shared activity for guests who do not all play golf, if the room and the venue rules allow it. We rent it for the event. Center Cut Golf Co does not install or sell home systems.",
-      "Corporate outings, private parties, and trade-show or conference footprints are the requests that fit this page. Circulation matters as much as the swing: people waiting need a spot that does not block a hallway or a booth aisle. Tell us the address, whether the area is a room, an outdoor site, or an exhibitor space, and the hours you want it running. Show rules and load-in windows belong in the quote request too. We assess fit first. The price is part of that quote, not a number listed here.",
+      "Aurora is one of Colorado's largest cities, east of Denver, with land in both Arapahoe and Adams counties. The city includes residential neighborhoods, hotels, office and medical campuses, and community facilities, so the event types we can review vary. A mobile simulator can be a shared activity for guests who do not all play golf, if the room and the venue rules allow it. We rent it for the event. Center Cut Golf Co does not install or sell home systems.",
+      "Corporate outings, private parties, and trade-show or conference footprints are the event types that fit this page. Circulation matters as much as the swing: people waiting need a spot that does not block a hallway or a booth aisle. Tell us the address, whether the area is a room, an outdoor site, or an exhibitor space, and the hours you want it running. Show rules and load-in windows belong in the quote request too. We assess fit first. The price is part of that quote, not a number listed here.",
       "Aurora stretches east of Denver, so a hotel ballroom, a neighborhood party room, and a show floor are different reviews. The street address matters more than assuming a downtown loading dock. Describe the actual room when you write.",
     ],
     venue: "Aurora hosts different kinds of gathering spaces, from community facilities to business-event venues. A mobile golf experience can work as a shared activity for guests of mixed skill levels.",
@@ -288,7 +342,7 @@ export const locations: Location[] = [
             "People looking for an indoor golf simulator near Boulder are often trying to find a bay they can drive to. Center Cut Golf Co is not a walk-in venue. The simulator is a mobile rental. It is brought to an indoor space the host already has, then taken down when the event ends. An office, a room at home, and an event venue the host has reserved are the indoor spaces that fit. Guests stay at the gathering instead of leaving for a public course or a separate simulator business.",
           ],
           [
-            "Boulder sits inside the Front Range area we travel, from Castle Rock north to Wellington. Company socials, wedding celebrations, and private gatherings are the usual requests, and the room often mixes people who golf with people who do not. A short target challenge lets both groups take one turn. The ",
+            "Boulder sits inside the Front Range area we travel, from Castle Rock north to Wellington. Company socials, wedding celebrations, and private gatherings can all use a short station, and the room often mixes people who golf with people who do not. A short target challenge lets both groups take one turn. The ",
             { href: "/events", label: "event guides" },
             " explain those gatherings. A Boulder date starts on the ",
             { href: "/book", label: "quote form" },
@@ -444,6 +498,8 @@ export const locations: Location[] = [
             { href: "/locations/berthoud", label: "Berthoud" },
             ", or ",
             { href: "/locations/johnstown", label: "Johnstown" },
+            ", or ",
+            { href: "/locations/greeley", label: "Greeley golf simulator rental" },
             ", use that city guide. Loveland sits in that Northern Colorado cluster, and guests may drive in from more than one of those towns. Put the venue street on the form so travel and setup are reviewed for that site. The rental ends when the event ends.",
           ],
         ],
@@ -469,7 +525,7 @@ export const locations: Location[] = [
     description: "Mobile golf simulator rental in Fort Collins, CO for corporate celebrations, private events, receptions, and campus-area gatherings. Request a custom quote.",
     local: [
       "Fort Collins is the Larimer County seat and the largest city in this part of Northern Colorado. Old Town, the Colorado State University community, breweries, and business venues give hosts a wide set of indoor rooms and private gathering spots. Bringing a simulator to the event can give guests an activity without arranging a separate golf outing. The rental is for the event. Center Cut Golf Co does not install simulators in homes and does not sell them.",
-      "Corporate celebrations and family events are both common shapes for a request here. A quick target challenge fits a business reception. Casual turns fit a family party. Include room or activity-area dimensions, the building's load-in policy, and power notes in the quote request. An open area for people waiting matters as much as swing clearance. Beginners can take part when the format stays short. We confirm clubs, games, travel from our service area, and whether an attendant is included before booking. The price is in that quote.",
+      "Corporate celebrations and family events can both use a mobile rental here. A quick target challenge fits a business reception. Casual turns fit a family party. Include room or activity-area dimensions, the building's load-in policy, and power notes in the quote request. An open area for people waiting matters as much as swing clearance. Beginners can take part when the format stays short. We confirm clubs, games, travel from our service area, and whether an attendant is included before booking. The price is in that quote.",
       "Old Town is not itself a setup site. We need a private room or another venue that has approved a vendor, with a defined footprint. A public sidewalk or a festival street needs the organizer's permission before we can review it as a plan.",
     ],
     venue: "Fort Collins event spaces include business venues and private gathering locations. Bringing a simulator to the event can give guests an easy activity without arranging a separate golf outing.",
@@ -513,7 +569,7 @@ export const locations: Location[] = [
             "Fort Collins sits inside the Front Range area we travel, from Castle Rock north to Wellington. If the address is in ",
             { href: "/locations/loveland", label: "Loveland" },
             ", ",
-            { href: "/locations/windsor", label: "Windsor" },
+            { href: "/locations/windsor", label: "golf simulator rentals in Windsor" },
             ", ",
             { href: "/locations/timnath", label: "Timnath" },
             ", or ",
@@ -548,12 +604,24 @@ export const locations: Location[] = [
     local: [
       "Timnath is a statutory town in Larimer County, southeast of Fort Collins. The older town sits east of the Cache la Poudre River, just east of the Harmony Road interchange on I-25. Harmony Road is the east-west road through the south side of town, and the historical downtown runs north-south along County Road 5, parallel to the interstate. Fort Collins is the city to the west, across I-25. Windsor is the town to the south, in Weld County. Severance is the town to the east. Loveland is farther south, and Wellington, the north edge of our service area, is up the interstate. Center Cut Golf Co brings the simulator to the Timnath address for the event and packs it out the same day. We do not install home simulators, and we do not sell them.",
       "A stop in the older downtown and a stop in the newer neighborhoods east and southeast of that center are different reviews. The older blocks are a small agricultural town: a short street, houses close to the road, and a path from the curb that may include a gate or a tight side yard. Newer streets toward Windsor or east toward Severance often have a longer driveway and more open sky, and they still need a photo of the surface and anything overhead. Guests may drive from Fort Collins, Windsor, Loveland, or Wellington and expect the activity to stay at the party rather than at a simulator business in another city.",
-      "Backyard celebrations, weddings, and smaller company gatherings are what hosts ask about along this part of the northern Front Range. An indoor room or a garage is the simpler plan when trees along the Poudre or a low roof cut into the swing. A yard can work when it is level, power is nearby, and people waiting have a place that is not in the swing. The east-west roads that cross I-25 toward Timnath include Harmony Road, Prospect Road, and East Mulberry Street at Highway 14. Tell us which approach matches the address so the drive is not planned from the wrong exit.",
+      "Backyard celebrations, weddings, and smaller company gatherings can use a mobile rental along this part of the northern Front Range. An indoor room or a garage is the simpler plan when trees along the Poudre or a low roof cut into the swing. A yard can work when it is level, power is nearby, and people waiting have a place that is not in the swing. The east-west roads that cross I-25 toward Timnath include Harmony Road, Prospect Road, and East Mulberry Street at Highway 14. Tell us which approach matches the address so the drive is not planned from the wrong exit.",
       "The Cache la Poudre, a roadside trail, and a town park are not setup sites. A trail visit is not permission to place equipment. Send a private address, or a room where the host already has approval, plus power and whether the swing would be indoors or in a yard. We rent the simulator for that date only. This is an event rental, not a home installation, and there is nothing on this page for sale. A request does not reserve the calendar until travel, the space, and the price are confirmed.",
     ],
     venue: "Timnath events are usually a house or a rented room east of I-25, either in the older downtown or in a newer neighborhood toward Windsor or Severance. The golf can be one station during the gathering rather than a drive west into Fort Collins.",
     planning: "The Poudre River corridor, Harmony Road itself, and town parks are not setup sites. A shelter reservation is not approval for equipment. Send a private address or the approved room, with photos, power, and a weather backup if the plan is outside.",
     format: "A wedding can open a short target station during the hour before dinner. A backyard party can skip the scoreboard and let people hit when they walk past. A company gathering can keep the turns brief so the rest of the agenda still fits.",
+    notes: [
+      {
+        heading: "When the Timnath guest list includes Windsor",
+        paragraphs: [
+          [
+            "Timnath sits east of I-25, and Windsor is the Weld County town to the south. A house in Timnath is still a Timnath stop. If the party itself is in Windsor, use the ",
+            { href: "/locations/windsor", label: "golf simulator rentals in Windsor, CO" },
+            " guide and put that street on the quote. Guests can drive from either town. The carry-in follows the address on the form.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you travel to Timnath for weddings and backyard parties?", "Yes. Timnath is in Larimer County, east of Fort Collins and I-25, and it is inside the northern Front Range area we cover from Castle Rock to Wellington. We come to the address for the rental and leave afterward. Put the date, indoor or outdoor plan, guest count, and hours on the quote form. We look at the drive and the carry-in before confirming. The price is for that booking. We do not install home simulators or sell them."],
       ["Should the quote say Timnath, Fort Collins, or Windsor?", "Use the city where the event actually is. I-25 is the line with Fort Collins on the west, and Windsor is the Weld County town to the south. A house east of the interstate in Timnath is not a Fort Collins stop, even when guests live on the Fort Collins side. Fort Collins, Windsor, and Severance have their own pages. Put the Timnath street on this form, and say whether you are in the older downtown or in a newer neighborhood. The exit, whether Harmony, Prospect, or Mulberry, and the path from the curb follow that choice."],
@@ -850,7 +918,7 @@ export const locations: Location[] = [
       "Arvada sits northwest of Denver in both Jefferson and Adams counties. Olde Town is the historic downtown, and the city also has recreation facilities and residential neighborhoods used for family parties, school fundraisers, and community events. We rent a mobile simulator for the event. We do not install or sell home simulators.",
       "Youth-oriented events need a supervised waiting area and a setup that stays clear of other sports and walkways. Check insurance and equipment rules before you lock the schedule. A short accuracy contest, with expectations matched to the ages attending, works better than a full round when families are moving among activities. An adult gathering can use a separate, still simple, format. Share room size, floor type, doorway access, and ages on the quote form. We review Arvada travel and the room, then quote that date.",
     ],
-    venue: "Arvada's Apex Park and Recreation District offers facility rentals for groups and parties. Olde Town and the residential neighborhoods are other settings people ask about for a family party or fundraiser.",
+    venue: "Arvada's Apex Park and Recreation District offers facility rentals for groups and parties. Olde Town and the residential neighborhoods are other settings that can work for a family party or fundraiser.",
     planning: "For a school or youth-oriented event, plan a supervised waiting area and keep the simulator clear of other sports and pedestrian routes. Check the facility's equipment and insurance requirements before setting the schedule. We do not have an arrangement with Apex or with a school.",
     format: "Use a short accuracy contest with age-appropriate participation and a separate adult leaderboard. Avoid a full-round format when families are moving among activities.",
     faqs: [
@@ -868,7 +936,7 @@ export const locations: Location[] = [
     region: "Northwest Metro",
     angle: "Staff appreciation events and hotel meeting socials",
     local: [
-      "Westminster straddles Adams and Jefferson counties along the U.S. 36 corridor between Denver and Boulder. Hotels, offices, and neighborhoods draw people from both directions, so an activity at the event site can be easier than adding another stop. We bring a mobile simulator for the social part of the event and remove it afterward. Staff appreciation gatherings and hotel meeting socials are the usual fit. We do not install home simulators and we do not sell them.",
+      "Westminster straddles Adams and Jefferson counties along the U.S. 36 corridor between Denver and Boulder. Hotels, offices, and neighborhoods draw people from both directions, so an activity at the event site can be easier than adding another stop. We bring a mobile simulator for the social part of the event and remove it afterward. Staff appreciation gatherings and hotel meeting socials can use a short station. We do not install home simulators and we do not sell them.",
       "Tell us whether you are looking at a ballroom, a meeting room, or a courtyard, and send a floor plan that shows the banquet layout plus the vendor entrance and access hours. A department-versus-department target game, with short turns, lets late arrivals join. Guests who do not want to play should have room to watch or to skip it entirely. Put the schedule and group size on the quote form. We confirm Westminster travel, the space, and availability, and we price that event rather than pointing at a package rate.",
     ],
     venue: "For a Westminster gathering along the US 36 corridor, meeting attendees may be coming from both Denver and Boulder. A simulator at the event site can provide an optional activity without adding a separate stop to the itinerary.",
@@ -911,20 +979,79 @@ export const locations: Location[] = [
     city: "Windsor",
     region: "Northern Front Range",
     angle: "Neighborhood gatherings, golf fundraisers and company celebrations",
+    title: "Windsor, CO Golf Simulator Rental | Mobile | Center Cut",
+    description: "Golf simulator rentals in Windsor, CO for neighborhood parties, company celebrations, and golf fundraisers. Mobile rental at your venue. Request a quote.",
     local: [
-      "Windsor is a Weld County town between Fort Collins and Greeley. Neighborhoods around Windsor Lake and private venues host community gatherings, company celebrations, and golf-themed fundraisers. The simulator is rented for the event and leaves when it is over. We do not install or sell home simulators.",
-      "For an outdoor event, look for a level spot off the walking path. Wind, power, and a backup plan matter, especially in an open area. A short target contest can sit before or after the main fundraiser program. A neighborhood party can use casual turns so guests move between activities. Send the site, surface, access, and hours through the quote form. We evaluate Windsor travel and the setup, and we price that event only after the review.",
+      "Windsor is a town in Weld County, with part of the community also in Larimer County, between Fort Collins, Loveland, and Greeley. Main Street is Colorado Highway 392 through the original downtown. Windsor Lake sits just north of that core, beside Boardwalk Park. The Cache la Poudre River runs along the western and southern sides of town. Water Valley is the lake and golf community to the east. RainDance is the newer neighborhood toward Crossroads Boulevard and I-25. Center Cut Golf Co brings a mobile simulator to the Windsor address and takes it away afterward. We do not install or sell home simulators.",
+      "A neighborhood gathering, a company celebration, or a golf-themed fundraiser can use a short station at a house, a clubhouse, or another room the host controls. For an outdoor event, look for a level spot off the walking path. Wind, power, and a backup plan matter in an open area. A short target contest can sit before or after the main fundraiser program. A neighborhood party can use casual turns. Send the site, surface, access, and hours through the quote form. We evaluate Windsor travel and the setup, and we price that event after the review.",
+      "A downtown block near Main Street, a house by Windsor Lake, and a newer street in RainDance or Water Valley are different carry-ins. Older lots can mean a gate and trees close to the roof. A newer driveway may be longer and still needs a photo of the surface and anything overhead. Guests may drive from Fort Collins, Loveland, Greeley, Severance, Timnath, or Mead. The quote follows the Windsor street, not the town where most people live.",
     ],
     venue: "For Windsor events near Windsor Lake or at a private neighborhood venue, the choice between public and private property matters. A public recreation space requires its own authorization; a private gathering needs approval from the property owner or facility. We do not have a partnership with the town, the lake, or a golf course.",
     planning: "For an outdoor event, look for a level spot off the walking path. Share wind exposure, available power, and a backup plan rather than assuming a lakeside site will work.",
     format: "For a golf-themed fundraiser, schedule a short target competition before or after the main event. At a neighborhood celebration, offer casual turns so guests can move freely between activities.",
+    notes: [
+      {
+        heading: "Windsor golf simulator rental for local events",
+        paragraphs: [
+          [
+            "Golf simulator rentals in Windsor, CO are a mobile station at a gathering you are already hosting. Guests stay at the house, the clubhouse, or the reserved room instead of driving to Fort Collins or Greeley. Center Cut Golf Co brings the equipment for the hours you name and packs it out afterward. This is an event rental, not a home installation and not a walk-in bay.",
+          ],
+          [
+            "A birthday, reunion, or neighborhood celebration belongs with ",
+            { href: "/events/private-parties", label: "private parties" },
+            ". A team outing or company reception belongs with ",
+            { href: "/events/corporate-events", label: "corporate events" },
+            ". A skills station around a golf fundraiser belongs with ",
+            { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
+            ". A wedding cocktail hour belongs with ",
+            { href: "/events/weddings", label: "wedding golf simulator rental" },
+            ". Say when guests will actually play, because that window is what the quote is built around.",
+          ],
+          [
+            "Start on the ",
+            { href: "/book", label: "quote form" },
+            " with the Windsor address, the date, the guest count, and whether the setup would be indoors or outside. The ",
+            { href: "/events", label: "event guides" },
+            " help if the format is still open. Sending the form does not reserve the date.",
+          ],
+        ],
+      },
+      {
+        heading: "Downtown, Windsor Lake, Water Valley, and nearby towns",
+        paragraphs: [
+          [
+            "Downtown Windsor requests are often a house on the older grid or a gathering already on the calendar near Main Street. The sidewalks and Main Park are not a setup. Windsor Lake and Boardwalk Park are public recreation. A walk around the lake, a swim-beach visit, or a concert at the park is not approval to place equipment. The host needs a private address, or a room that has approved a vendor, with a defined place for the swing and a few people waiting.",
+          ],
+          [
+            "Water Valley and the Poudre corridor are more often a house, a clubhouse, or a yard near the river trails. RainDance and the Crossroads Boulevard side sit closer to I-25, with newer construction and a different path from parking. Eastman Park and the Poudre River Trail are public corridors. Name the neighborhood if it helps place the stop. It is not a partnership. Highway 392 and Highway 257 explain the drive. They do not replace the street on the quote.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/greeley", label: "Greeley golf simulator rental" },
+            ", ",
+            { href: "/locations/fort-collins", label: "Fort Collins" },
+            ", ",
+            { href: "/locations/loveland", label: "Loveland" },
+            ", ",
+            { href: "/locations/severance", label: "Severance" },
+            ", ",
+            { href: "/locations/timnath", label: "Timnath" },
+            ", or ",
+            { href: "/locations/johnstown", label: "Johnstown" },
+            ", use that city guide. Guest lists often mix those towns. Put the venue street on the form so travel and setup are reviewed for that site.",
+          ],
+        ],
+      },
+    ],
     faqs: [
-      ["Do you come to Windsor neighborhood events and fundraisers?", "Yes. Windsor is between Fort Collins and Greeley and is inside our northern Colorado service area. We travel to private gatherings and to other event sites in town. Use the quote form with the date, address, guest count, and indoor or outdoor plan. The quote confirms travel, the space, and the price. We do not install home simulators or sell them."],
+      ["Do you come to Windsor neighborhood events and fundraisers?", "Yes. Windsor is between Fort Collins and Greeley and is inside our northern Colorado service area. We travel to private gatherings and to other event sites in town. Use the quote form with the date, address, guest count, and indoor or outdoor plan. The quote confirms travel, the space, and the price. We do not install or sell home simulators."],
       ["Can a Windsor event be outside?", "It can be reviewed, not assumed. We need a level location off pedestrian paths, power, a note on wind exposure, and a backup if weather turns. A fundraiser can schedule a short target contest beside the main program. A neighborhood party can stay casual. Send the site and the hours. We decide feasibility before booking."],
-      ["Can the simulator be part of a Windsor outdoor community event?", "Provide the site location, surface, access, and event hours so we can evaluate equipment suitability and weather contingencies."],
+      ["Should a search for golf simulator rentals in Windsor, CO use this page?", "Yes, when the event address is in Windsor. Mead, Severance, Timnath, Fort Collins, Loveland, and Greeley have their own guides. Put the Windsor street on the quote form. A request does not reserve the date."],
+      ["Can the simulator sit near Windsor Lake or Boardwalk Park?", "Only if the host has a private site or a room with permission for the equipment. Windsor Lake, Boardwalk Park, Main Park, Eastman Park, and the Poudre River Trail are public places. A visit or a shelter hold is not approval. Send the private address, photos of the carry-in, and a weather backup if any of the plan is outside."],
+      ["What should I send for a Windsor house, clubhouse, or company gathering?", "Send the date, the street, the guest count, the hours, and whether the plan is indoors or outside. Say if you are downtown, near Windsor Lake, in Water Valley, or toward RainDance and I-25. Include photos of the path from parking and anything overhead. Space, power, access, and price are confirmed in the quote."],
     ],
     nearby: ["greeley", "loveland", "fort-collins", "johnstown", "timnath", "severance"],
-    events: ["tournaments-fundraisers", "private-parties", "corporate-events"],
+    events: ["tournaments-fundraisers", "private-parties", "corporate-events", "weddings"],
     image: "tournaments-fundraisers",
   },
   {
@@ -937,12 +1064,24 @@ export const locations: Location[] = [
     local: [
       "Severance is a town in Weld County, in Northern Colorado, founded in 1906. It sits north of Windsor, east of Fort Collins, and northwest of Greeley. Eaton is the next town to the east. State highways and county roads connect the town south to Windsor and west toward I-25. The Great Western Trail runs through the center of town on the former Great Western Railway, southwest toward Windsor and northeast toward Eaton. Center Cut Golf Co rents a mobile simulator for the gathering at your address. We bring it for the event and take it with us. We do not install a home system, and we do not sell simulators.",
       "Windsor is the larger town to the south, and many guest lists mix the two. Timnath and Fort Collins are to the west, in Larimer County, across the county line. Greeley, the Weld County seat, is farther to the southeast. A party in the older center of Severance and a party in a newer neighborhood toward Windsor are different carry-ins. One may be a short walk from a county road, with a gate and a yard that was once a farm lot. The other may be a subdivision street with a longer driveway and more open sky. Send the street either way. The nearest city name is not the door.",
-      "Family parties, neighborhood gatherings, and small company events are the requests that fit. This is not a convention district. Hosts usually have a house, a garage, or a local room. An indoor spot is easier to confirm. A yard can be reviewed when the ground is level, power is close, and there is room for a swing and a few people waiting off to the side. Wind on the plains is part of an outdoor plan, so name a backup room if the sky is part of the idea. Tell us whether children will play, because a birthday and a short company hour do not want the same pace.",
+      "Family parties, neighborhood gatherings, and small company events are the event types that fit. This is not a convention district. The site is often a house, a garage, or a local room. An indoor spot is easier to confirm. A yard can be reviewed when the ground is level, power is close, and there is room for a swing and a few people waiting off to the side. Wind on the plains is part of an outdoor plan, so name a backup room if the sky is part of the idea. Tell us whether children will play, because a birthday and a short company hour do not want the same pace.",
       "The Great Western Trail and any town park are public corridors, not setup sites. A walk on the trail is not approval to place equipment. We review a private address, or a room where the host already has permission for a vendor. Include photos, power, and whether the station would be indoors or outside. Travel inside the Castle Rock to Wellington service area is confirmed for that specific stop, along with the price. Sending the quote form does not reserve the date, and the rental leaves when the event ends.",
     ],
     venue: "Severance gatherings are usually a house or a small rented room north of Windsor, with the older center and the newer neighborhoods as the two common settings. The golf stays at that party instead of sending guests south into Windsor or west to Fort Collins.",
     planning: "The Great Western Trail and town parks need that owner's permission, which we do not assume from a walk or a shelter hold. A home or a private room is what we can review from the quote form. Include power, photos of the carry-in, and a weather backup if you want the station outside.",
     format: "A family party can rotate a few swings so the rest of the yard stays a party. A small company gathering can use one target game and then give the space back. A neighborhood celebration can stay casual so people join when they are ready.",
+    notes: [
+      {
+        heading: "Severance parties and the Windsor town line",
+        paragraphs: [
+          [
+            "Severance sits north of Windsor, and guest lists often mix the two towns. A Severance street stays on this page. If the gathering is in Windsor, open the ",
+            { href: "/locations/windsor", label: "golf simulator rentals in Windsor, CO" },
+            " guide and send that address. The nearest town name is not the door, and a request does not reserve the date.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you travel to Severance for family parties and neighborhood gatherings?", "Yes. Severance is in Weld County, north of Windsor and east of Fort Collins, inside the Northern Colorado area we cover. We bring the simulator to the address and remove it after the rental. Request a quote with the date, the street, indoor or outdoor plans, and the guest count. We answer with travel, the space, and a price together. Sending the form does not hold the date. We do not install a simulator in a home, and we do not sell one."],
       ["Is a Severance address different from Windsor, Timnath, or Fort Collins?", "Yes. Windsor is the town to the south and has its own page. Timnath and Fort Collins are west of here, in Larimer County, and they have their own guides too. Eaton is the next town to the east. If the event is in Eaton, name Eaton on the quote so we review that street rather than assuming Severance. Put the city that is actually on the address, because a county road can feel close to more than one town. Tell us about a yard gate, a farm lane, or a subdivision driveway. We review that stop before we say the date works."],
@@ -1008,7 +1147,7 @@ export const locations: Location[] = [
     local: [
       "Erie is a town in both Boulder and Weld counties, west of I-25. The town's planning area runs from the north side of State Highway 52 south to State Highway 7, and from U.S. 287 on the west toward the interstate on the east. County Line Road follows the Boulder-Weld line and is a main north-south route through town. Old Town still centers on Briggs Street, where older houses sit among the shops, a remnant of the coal-mining community that predates the subdivisions farther south.",
       "Coal Creek Park, at 575 Kattell Street just east of Briggs Street, is about 6.5 acres, with walking trails, a picnic shelter, a playground, and a seasonal splash pad. Erie Community Park, at 450 Powers Street, has sports fields next to the community center. Off-street trails, including the Coal Creek and Rock Creek corridors, connect toward Lafayette, Louisville, and Broomfield. Newer neighborhoods fill in south toward Highway 7 and east toward I-25, so a Briggs Street party and a house near the highway are not the same site.",
-      "People ask about backyard birthdays, weddings, and smaller company gatherings, with guests driving from Boulder, Lafayette, Longmont, and Broomfield. An Old Town lot can be narrow, with mature trees and street parking. A newer yard south of downtown is often wider and still needs a photo of anything overhead. Say which one you have, and whether the activity would be in a garage, a patio, or a rented room. We rent the simulator for the event and take it with us. We do not install or sell home simulators.",
+      "Backyard birthdays, weddings, and smaller company gatherings can be reviewed here, with guests driving from Boulder, Lafayette, Longmont, and Broomfield. An Old Town lot can be narrow, with mature trees and street parking. A newer yard south of downtown is often wider and still needs a photo of anything overhead. Say which one you have, and whether the activity would be in a garage, a patio, or a rented room. We rent the simulator for the event and take it with us. We do not install or sell home simulators.",
     ],
     venue: "Erie celebrations are usually at a house or a local room, with Old Town and the newer neighborhoods south of it as the two common settings. Golf can be one station during the party rather than a separate outing.",
     planning: "Coal Creek Park and Erie Community Park are public parks, and a shelter reservation is not approval for a simulator. Send a private address, or the written approval and the exact area, plus photos, power, and how guests would line up off the walking path.",
@@ -1101,7 +1240,7 @@ export const locations: Location[] = [
     angle: "Old Town parties, weddings, and neighborhood celebrations",
     description: "Mobile golf simulator rental in Lafayette, Colorado for Old Town parties, weddings, and neighborhood celebrations in Boulder County. Request a custom quote.",
     local: [
-      "Lafayette is a Boulder County city south of the Boulder-to-Erie stretch and north of Broomfield, with Louisville to the west. Old Town runs along Public Road, the main street, where small blocks, local shops, and houses sit close to the sidewalk. City hall is on South Public Road. Many gatherings people ask about draw guests from Boulder, Erie, and Broomfield in the same afternoon, so the party stays in town instead of adding a drive to a golf course.",
+      "Lafayette is a Boulder County city south of the Boulder-to-Erie stretch and north of Broomfield, with Louisville to the west. Old Town runs along Public Road, the main street, where small blocks, local shops, and houses sit close to the sidewalk. City hall is on South Public Road. A gathering here can draw guests from Boulder, Erie, and Broomfield in the same afternoon, so the party stays in town instead of adding a drive to a golf course.",
       "Waneka Lake Park, at 1600 Caria Drive west of Public Road, covers 147 acres. The city describes a 1.2-mile fitness trail around the lake, picnic shelters, and room for walking and wildlife viewing. It is the large public park in Lafayette. The streets east and west of Public Road, and the neighborhoods toward the Erie and Broomfield lines, are where home parties actually happen.",
       "A Lafayette booking is usually a wedding, a birthday, or a company social at a house or a rented room. Old Town lots can be tight, with alleys and street parking instead of a wide driveway, and trees close to the house. A street farther from Public Road may have a broader yard and a simpler path from the garage. Photograph the difference and send it with the quote. The simulator is rented for the event and leaves with us. We do not install or sell home simulators.",
     ],
@@ -1151,7 +1290,7 @@ export const locations: Location[] = [
     local: [
       "Louisville is a home-rule city in southeastern Boulder County. It began as a coal-mining camp around the Welch Mine in 1877, was named for Louis Nawatny, and incorporated on June 3, 1882. U.S. Highway 36, the Denver-Boulder Turnpike, forms the city's southwestern edge. Superior is the town on the other side of that highway. Lafayette is the city to the northeast. Louisville describes itself as about nine miles east of Boulder. State Highway 42 and the Northwest Parkway are the other routes people use when they drive in.",
       "Historic downtown is on Main Street, and city hall is at 749 Main Street. The blocks are small, with older houses, local shops, and street parking rather than a highway interchange. A wedding or a birthday that draws people from Boulder, Lafayette, and Broomfield can stay on those blocks or in a neighborhood just off them. If the party is in Superior, that town has its own guide. A guest who only lives there is still booked at the Louisville address when the event is on this side of U.S. 36. An alley lot near Main Street and a wider yard toward Lafayette will not share the same path from the curb.",
-      "People ask about weddings, neighborhood parties, and smaller company socials. Say whether you have a room near Main Street, a house, or a patio, and send a photo of anything overhead. This is a rental for the event. A home installation is a different business, and there is nothing on this page for sale.",
+      "Weddings, neighborhood parties, and smaller company socials can use a mobile rental. Say whether you have a room near Main Street, a house, or a patio, and send a photo of anything overhead. This is a rental for the event. A home installation is a different business, and there is nothing on this page for sale.",
     ],
     venue: "Louisville events are often a Main Street room, a house a few blocks off downtown, or a neighborhood yard between Superior and Lafayette. The activity can stay on site for the part of the day you choose.",
     planning: "Main Street, the U.S. 36 shoulder, and a city park are not setup sites. A shelter reservation is not approval for equipment. Send a private address, or the written okay and the exact area, plus photos, power, and whether the swing would be indoors or in a yard the owner has cleared.",
@@ -1223,7 +1362,7 @@ export const locations: Location[] = [
     local: [
       "Frederick is a statutory town in Weld County, incorporated in 1907. It sits in the Carbon Valley with Firestone to the north and Dacono to the south. People often call Frederick, Firestone, and Dacono the Tri-Towns. Erie is to the southwest and Longmont is to the west. The town is on the I-25 corridor where Colorado Highway 52 crosses the interstate, north of the Denver metro and south of Berthoud. The town's transportation plan also describes State Highway 119 along the north side, so one Frederick address can sit near Highway 52 and another closer to Highway 119.",
       "Frederick was laid out as a coal town, and it still has a historic downtown alongside newer residential streets. A party in the older blocks and a gathering in a newer subdivision are different paths from the curb. Guests drive in from Erie, Longmont, Berthoud, and the north side of the Denver metro. We also serve nearby Dacono, to the south. Firestone, to the north, has its own guide, so a Firestone street should use that page. A Dacono address can be quoted here if you write the town and the street on the form. The activity has to fit the space you already have, with room for a swing and a few people waiting off to the side.",
-      "Neighborhood celebrations, company events, and family parties are the usual request. Send the street, not only the town name, and say whether you are thinking of a garage, a yard, or a rented room. The visit is for the event on your form. We do not install a system in a house, and we do not sell simulators.",
+      "Neighborhood celebrations, company events, and family parties can use a mobile rental. Send the street, not only the town name, and say whether you are thinking of a garage, a yard, or a rented room. The visit is for the event on your form. We do not install a system in a house, and we do not sell simulators.",
     ],
     venue: "Frederick gatherings are usually a house or a rented room in the Carbon Valley, with the older downtown and the newer neighborhoods as the two common settings. The golf stays at that party instead of becoming a separate stop on I-25.",
     planning: "Highway 52 frontage and town open space need that property owner's own approval, which a picnic hold does not provide. A home, a rented room, or another private address is what we can review from the quote form. Include power, photos of the carry-in, and whether you want the station indoors or outside.",
@@ -1323,7 +1462,7 @@ export const locations: Location[] = [
       "Northglenn is a home-rule city about nine miles north of Denver. Perl-Mack laid out a planned subdivision here in 1959 on about 280 acres of unincorporated Adams County. Residents voted to incorporate on October 13, 1964. Thornton opposed that vote in court. The Colorado Supreme Court upheld it on January 31, 1969, and the city incorporated on April 19, 1969. A home-rule charter followed in 1975. The city's own profile describes the main city as about 6.5 square miles and roughly 39,000 residents. Thornton borders it on the north, the east, and the south. Westminster is the city on the west. A Northglenn street and a Thornton street can face each other, so the quote needs the city on the deed, not only the nearest highway exit.",
       "Interstate 25 runs north-south through Northglenn. The civic campus, including city hall, sits near I-25 and 120th Avenue, and 120th is the commercial edge on that north side. The Northglenn Mall, once the large indoor center here, was torn down in 1999, and the Northglenn Marketplace was built on the site as an open-air shopping center. Webster Lake Promenade, at 120th Avenue and Grant Street, is a later retail block on the same side of town. West of the interstate, residential streets run toward Westminster. East of it, York Street is the city line, and the blocks across that street are in Thornton.",
       "E.B. Rains Jr. Memorial Park is the central public park. The city renamed Webster Lake Park on May 27, 1985, for Officer E.B. Rains Jr. The city's history describes a 39-acre park around the 11-acre Webster Lake, an old irrigation pond, with a renovation unveiled on July 4, 2001. It is where Northglenn gathers outdoors. The RTD N Line's only station inside the city is Northglenn and 112th, at 11355 York Street on that eastern edge. It opened with the rest of the N Line on September 21, 2020. Trains run between Denver Union Station and the Eastlake and 124th station in Thornton. Guests can arrive that way. The platform itself is not a setup.",
-      "Family parties, company gatherings, and neighborhood celebrations are the requests that fit this page. A mid-century house west of I-25 often has a backyard and a gate on a residential street. A meeting room near 120th Avenue is a different carry-in, usually a door off a parking lot rather than a freight elevator in a tower. Tell us which one you have, and whether children will be in the line. We deliver the simulator for the event on the form and take it with us. We do not install or sell home simulators.",
+      "Family parties, company gatherings, and neighborhood celebrations are the event types that fit this page. A mid-century house west of I-25 often has a backyard and a gate on a residential street. A meeting room near 120th Avenue is a different carry-in, usually a door off a parking lot rather than a freight elevator in a tower. Tell us which one you have, and whether children will be in the line. We deliver the simulator for the event on the form and take it with us. We do not install or sell home simulators.",
     ],
     venue: "Northglenn gatherings are usually a house between I-25 and Westminster or a rented room near 120th Avenue. The golf stays at that party instead of becoming a separate stop on the interstate.",
     planning: "E.B. Rains Jr. Memorial Park, the Northglenn Marketplace lot, and the N Line platform need that owner's permission, which we do not assume from a picnic reservation or a store visit. A home or a private room is what we can review from the quote form. Include power, photos of the carry-in, and whether you want the station indoors or in the yard.",
@@ -1348,7 +1487,7 @@ export const locations: Location[] = [
       "Superior is a home-rule town in Boulder County, between Boulder and Denver on U.S. 36. The town says it was founded in 1896 and incorporated on June 4, 1904, and that the name reportedly refers to the quality of the coal mined here. The Industrial Mine closed in 1945. For a long time afterward the population stayed near 250, and Superior was a quiet ranching and farming community. The town now reports 13,087 residents. Rock Creek Ranch is the largest residential development. Original Town, the older blocks tied to the mine, is a much smaller piece of the same municipality, west of McCaslin Boulevard.",
       "U.S. 36, the Denver-Boulder Turnpike, forms the town's north edge and separates Superior from Louisville, aside from a small piece of Louisville that remains south of the highway on the west, where Louisville's water treatment plant sits. Broomfield, its own city and county, lies to the east and the south. Boulder County open space lies to the west. McCaslin Boulevard is the main north-south road. Its interchange with U.S. 36 was rebuilt as a diverging diamond, finished in 2016, and an RTD park-n-ride is part of that interchange. Coal Creek Drive is the way into Original Town, south of Marshall Road. Rock Creek Parkway runs east-west from McCaslin toward Coalton Road through the newer neighborhoods.",
       "The Marshall Fire on December 30, 2021 burned through Superior, Louisville, and unincorporated Boulder County. It is recorded as the most destructive wildfire in Colorado history. Superior lost 398 structures, and in Original Town only seven of the historic houses survived. Rebuilding has changed those blocks. A party in Original Town and a party in Rock Creek are not the same site, and a house that looks new may sit beside a lot that is still under construction or behind a fence line that was replaced after the fire. Say which part of town you are in, and send a current photo rather than one from an older listing.",
-      "Weddings, neighborhood parties, and smaller company gatherings are what hosts ask about, often with guests driving from Louisville, Broomfield, and Boulder. The activity stays at the Superior address. We do not send the group to a simulator shop in another town. An Original Town lot can be a short walk from Coal Creek Drive, with a new house close to the property line. A Rock Creek yard is often wider and still needs a note on the surface and anything overhead. The rental comes for the event and leaves with us. We do not install or sell home simulators.",
+      "Weddings, neighborhood parties, and smaller company gatherings can use a mobile rental, often with guests driving from Louisville, Broomfield, and Boulder. The activity stays at the Superior address. We do not send the group to a simulator shop in another town. An Original Town lot can be a short walk from Coal Creek Drive, with a new house close to the property line. A Rock Creek yard is often wider and still needs a note on the surface and anything overhead. The rental comes for the event and leaves with us. We do not install or sell home simulators.",
     ],
     venue: "Superior events are usually a house in Rock Creek or Original Town, or a rented room the host has already reserved. The golf can be one station during the gathering rather than a drive over U.S. 36 into Louisville.",
     planning: "The U.S. 36 park-n-ride, Marshall Road, and town open space are not setup sites. A trail or a park needs the town's permission, and we do not treat a shelter reservation as that permission. Send a private address or the approved room, plus photos, power, and a weather backup if the plan is outside.",
@@ -1398,7 +1537,7 @@ export const locations: Location[] = [
       "Morrison is a home-rule town in Jefferson County, about 20 miles southwest of downtown Denver, where Bear Creek leaves the foothills. George Morrison, a stonemason who had settled at Mount Vernon, platted the town in 1874 beside the creek. The Denver, South Park and Pacific Railroad reached it the same year, on a spur that hauled quarry stone and weekend visitors. The town incorporated on January 29, 1906, after a unanimous election on January 9. The 2020 census counted 396 residents. The current town limits cover about 1.6 square miles, and the elevation in the center of town is 6,368 feet. Bear Creek Avenue is the main street. The Morrison Historic District, the older commercial blocks and houses along that street, was listed on the National Register of Historic Places in 1976. State Highway 8, Morrison Road, meets State Highway 74, the road up Bear Creek Canyon, in the middle of town. Golden, the Jefferson County seat, is to the north. Lakewood is the larger city to the east. Littleton is to the southeast, and Denver is the city most guests are driving from. Center Cut Golf Co brings the simulator to the address for the event and packs it out the same day. We do not install a system in a house, and we do not sell simulators.",
       "The town limits and a Morrison mailing address are not the same map, and that is the first thing a quote has to get right. ZIP code 80465 belongs to the town and also covers a wide stretch of unincorporated Jefferson County, west up Turkey Creek and south of the incorporated blocks. Thousands of addresses that print as Morrison sit outside the town. Red Rocks Park and Amphitheatre is the landmark everyone uses for directions, and it sits beside the town as part of the Denver Mountain Parks system. A concert calendar is not a floor plan, and the amphitheatre grounds are not a town park we can book from this page. East of the historic street, the Dakota Hogback stands between Bear Creek and C-470. Dinosaur Ridge runs along that ridge. The rock layer called the Morrison Formation was named for the outcrops near this town, and the type section is the roadcut on the north side of West Alameda Parkway about two miles north of the downtown blocks. West of those blocks, Highway 74 follows the creek into the canyon. An address toward Idledale or farther up the canyon can share the Morrison post office and still be a narrower road, a different gate, and a different question about whether the drive is one we can make. Write the street, and say which of those three places you actually have.",
       "A party on Bear Creek Avenue and a party east of the hogback do not load in the same way. The older blocks are small. Houses from the quarry years sit close to the curb, parking is along the street, and the walk from the car to a yard may be a gate, a short stair, or a side yard pinched by the creek and the slope. Cottonwoods and roof lines sit low over those lots. East of the hogback, toward C-470 and Rooney Valley, the ground opens. A house on that side can have a longer driveway and more open sky, and it still needs a photo of the surface and of anything overhead. Some of that valley is inside Morrison, some of it is Lakewood, and some of it is unincorporated Jefferson County. Lakewood has its own guide. If the deed says Lakewood, use that page. Guests often come from Lakewood, Golden, Littleton, or Denver and expect the activity to stay at the gathering. Tell us which road we should use. Morrison Road from the east, the hogback roads from Golden to the north, and Highway 74 from the canyon are three different arrivals, and the exit is not a substitute for the door.",
-      "Weddings, private celebrations, and smaller company gatherings are the requests that fit this part of the foothills. An indoor room is the more predictable plan when a roof, a tree, or the canyon wall cuts into the swing. A yard or a patio can be reviewed when the ground is level, power is close, and people who are waiting have a place that is not in the swing. Weather changes quickly against the foothills, so an outdoor plan needs a second spot. Red Rocks, Dinosaur Ridge, the Bear Creek Trail, Mount Falcon Park, and the shoulder of C-470 are public land. A trail walk, a park pass, or a concert ticket is not approval to place equipment. Send a house, a rented room, or another private address, with photos of the path from the curb, the surface, and the ceiling or the branches. Say how many people will hit and how many will only watch. The form does not hold the date. Travel from the Castle Rock to Wellington service area, the space, and the price are confirmed together for that Morrison stop. The rental leaves when the event ends.",
+      "Weddings, private celebrations, and smaller company gatherings are the event types that fit this part of the foothills. An indoor room is the more predictable plan when a roof, a tree, or the canyon wall cuts into the swing. A yard or a patio can be reviewed when the ground is level, power is close, and people who are waiting have a place that is not in the swing. Weather changes quickly against the foothills, so an outdoor plan needs a second spot. Red Rocks, Dinosaur Ridge, the Bear Creek Trail, Mount Falcon Park, and the shoulder of C-470 are public land. A trail walk, a park pass, or a concert ticket is not approval to place equipment. Send a house, a rented room, or another private address, with photos of the path from the curb, the surface, and the ceiling or the branches. Say how many people will hit and how many will only watch. The form does not hold the date. Travel from the Castle Rock to Wellington service area, the space, and the price are confirmed together for that Morrison stop. The rental leaves when the event ends.",
     ],
     venue: "Morrison gatherings are usually a house or a small rented room, either on the Bear Creek blocks or east of the hogback toward C-470. The golf stays at that party instead of a drive back into Lakewood or north to Golden.",
     planning: "Red Rocks, the Bear Creek Trail, Dinosaur Ridge, Mount Falcon Park, and the highway shoulder need that owner's own permission, which a concert ticket or a trail walk does not provide. A home or a private room is what we can review from the quote form. Include power, photos of the carry-in, and a weather backup if the plan is outside.",
@@ -1447,12 +1586,24 @@ export const locations: Location[] = [
     local: [
       "Mead is a statutory town in Weld County, on the plains north of Longmont. Paul Mead platted it in 1906 beside the Great Western Railway, on the line that ran between Johnstown and Longmont to carry sugar beets. He named the town for his father, Dr. Martin Mead. His uncle, L. C. Mead, had already founded the nearby community of Highlandlake, and the railroad is what put the new plat on the map instead of the older settlement. Mead incorporated on March 17, 1908. The 2020 census counted 4,781 residents. The town's own profile has since listed 6,622 residents and about 15 square miles of incorporated land, which is a useful warning that the original Main Street plat and the town limits are no longer the same size. Colorado Highway 66 is the east-west road, and Interstate 25 crosses it on the east side of town. Denver's capitol is about 35 miles south. Longmont is the city to the southwest. Berthoud is the town to the north. Firestone and Frederick are to the south, along the interstate. Johnstown is to the northeast. Center Cut Golf Co brings the simulator to the Mead address for the event and takes it away the same day. We do not install a home system, and we do not sell simulators.",
       "Old Town and the newer streets do not share a carry-in. The historic core is Main Street, a short commercial block and the houses around the original plat. A stop there can mean street parking, a gate, and a lot that was laid out for a railroad town. Growth since the 1990s has added subdivisions around that center, with longer driveways and more open sky, and houses on county roads still use Mead as a mailing town while sitting outside the incorporated limits. ZIP code 80542 is the town's code. Send the street either way. Highway 66 will get us to the area, and it will not get us to the door. West of town the highway runs toward Longmont. East of town it runs toward Platteville. If the gathering is in Platteville, write Platteville on the quote so we review that street rather than a Mead subdivision. Firestone, Frederick, Berthoud, Longmont, and Johnstown already have their own guides. A guest who lives in one of those towns is still booked at the Mead address when the event is here.",
-      "Backyard parties, weddings, and smaller company gatherings are what hosts ask about on this stretch of Highway 66. This is not a downtown hotel district. The usual site is a house, a garage, or a local room the host already has. An indoor spot is easier to confirm when the wind is up, which it often is on the open ground east of the foothills. A yard can be reviewed when the surface is level, power is close, and there is room for a swing plus a few people waiting off to the side. Guests commonly drive from Longmont, Berthoud, Firestone, or the north side of the Denver metro and expect the activity to stay at the party. Tell us whether children will play. A birthday and a short company hour do not want the same pace, and a wedding cocktail hour is a third schedule. Say how long the station should stay open, including the time we need to set up and take down inside the hours you actually have the space.",
+      "Backyard parties, weddings, and smaller company gatherings can use a mobile rental on this stretch of Highway 66. This is not a downtown hotel district. The site is often a house, a garage, or a local room the host already has. An indoor spot is easier to confirm when the wind is up, which it often is on the open ground east of the foothills. A yard can be reviewed when the surface is level, power is close, and there is room for a swing plus a few people waiting off to the side. Guests commonly drive from Longmont, Berthoud, Firestone, or the north side of the Denver metro and expect the activity to stay at the party. Tell us whether children will play. A birthday and a short company hour do not want the same pace, and a wedding cocktail hour is a third schedule. Say how long the station should stay open, including the time we need to set up and take down inside the hours you actually have the space.",
       "Highland Lake, on the northwest side of the original town, belongs to the older Highlandlake story and is not a setup site. A walk around the lake is not approval to place equipment. Interstate 25 frontage, the Highway 66 shoulder, and town open space are public right-of-way or land that needs that owner's own permission. A picnic reservation does not provide it. Send a house, a rented room, or another private address. Include photos of the path from the road, the surface, and anything overhead, and say whether the station would be indoors or outside. If the plan is a yard, name a second spot for weather. The form does not hold the date. Travel inside the area we cover from Castle Rock to Wellington, the space, and the price are confirmed together for that Mead stop. Nothing stays on site after the rental, and there is nothing on this page for sale.",
     ],
     venue: "Mead gatherings are usually a house or a small rented room, either on the original Main Street blocks or in a newer neighborhood toward Highway 66. The golf stays at that party instead of a drive southwest into Longmont or south to Firestone.",
     planning: "Highland Lake, I-25 frontage, and the Highway 66 shoulder are not setup sites. A shelter hold is not approval for equipment. Send a private address or the approved room, with photos, power, and a weather backup if the plan is outside. If the street is in Platteville, name Platteville rather than Mead.",
     format: "A wedding can open a short target station during the hour before dinner. A backyard party can skip the scoreboard and let people hit when they walk past. A small company gathering can keep one target game and then give the room back to the rest of the agenda.",
+    notes: [
+      {
+        heading: "Mead addresses and nearby Windsor",
+        paragraphs: [
+          [
+            "Mead is on Highway 66, west of the towns closer to Greeley. Windsor is a separate Weld County town with its own streets, lake, and downtown. If the event is in Mead, keep the Mead address on this form. If the gathering is in Windsor, use the ",
+            { href: "/locations/windsor", label: "golf simulator rentals in Windsor, CO" },
+            " guide. Search results sometimes mix nearby Northern Colorado towns. The quote follows the street where guests will actually be.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you travel to Mead for backyard parties and weddings?", "Yes. Mead is in Weld County, north of Longmont along Highway 66, and it is inside the northern Front Range area we cover from Castle Rock to Wellington. We come to the address for the rental and leave afterward. Put the date, indoor or outdoor plan, guest count, and the street on the quote form. We look at the drive and the carry-in before confirming. The price is for that booking. Sending the form does not hold the date. We do not install home simulators, and we do not sell them."],
       ["Should the quote say Mead, Firestone, Berthoud, or Longmont?", "Use the town where the event actually is. Firestone and Frederick are south of here and have their own pages. Berthoud is to the north, Longmont is to the southwest, and Johnstown is to the northeast. Each of those has a guide. Highway 66 and I-25 explain the region, and they do not replace the street. A Main Street lot and a newer driveway toward the interstate will not load in the same way. If the gathering is in Platteville, east on Highway 66, write Platteville so we do not plan a Mead stop for a different town. Photos of the gate, the surface, and anything overhead tell us which Mead address you have."],
@@ -1472,7 +1623,7 @@ export const locations: Location[] = [
     local: [
       "Milliken is a statutory town in Weld County, east of Johnstown and west of Greeley. It was named for Judge John D. Milliken and incorporated on October 1, 1910. The same year, the town annexed Hillsboro, the older settlement on what is now the southwestern corner. Hillsboro had grown up as a trading post on the Denver, Laramie and Northwestern Railroad. That railroad was abandoned in 1917, and the town that remained was a farming community, known for sugar beets and, later, potatoes. The 2020 census counted 8,386 residents, which is a different town from the few hundred people who lived here through the middle of the last century. ZIP code 80543 is the town's code. Colorado Highway 60 enters from Johnstown, where the same highway is First Street, and becomes Broad Street in Milliken. Colorado Highway 257, Quentine Avenue, meets Broad Street in town and runs north toward Windsor. About two miles east of town, Highway 60 turns south, crosses the South Platte River, and ends at U.S. 85 in the unincorporated community of Houston. Center Cut Golf Co rents a mobile simulator for the gathering at your address. We bring it for the event and take it with us. We do not install a home system, and we do not sell simulators.",
       "Johnstown and Milliken share a highway and a school district, and the quote still has to name the right town. Weld RE-5J serves Milliken, and the high school is in Johnstown, so a guest list often mixes the two. Johnstown has its own guide. If the event is on the Johnstown side of that line, use the Johnstown page. If it is in Milliken, put the Milliken street on this form. Windsor is the town to the north, up Quentine Avenue, and Windsor has its own page too. Greeley is the Weld County seat to the east. Evans, directly south of Greeley, is covered on the Greeley page rather than here. A party in the older blocks along Broad Street and a party in a newer neighborhood are different carry-ins. One may be a short walk from the original grid, with a gate and a lot laid out when the town was still a farm stop. The other may be a subdivision street with a longer driveway. The Hillsboro corner, on the southwest side near Quentine and Broad, is yet another path. Send the street. The nearest city name is not the door.",
-      "Family parties, neighborhood gatherings, and small company events are the requests that fit. This is not a convention district, and it is not a second copy of a Greeley exhibition hall. Hosts usually have a house, a garage, or a local room. An indoor spot is easier to confirm. A yard can be reviewed when the ground is level, power is close, and there is room for a swing and a few people waiting off to the side. Wind on the plains is part of an outdoor plan, so name a backup room if the sky is part of the idea. Tell us whether children will play, because a birthday and a short company hour do not want the same pace. Guests may drive from Johnstown, Windsor, Greeley, or Loveland and expect the activity to stay at the Milliken address. We do not send the group to a simulator business in another city. Say how long you want the station open, and include setup and teardown inside the hours the space is actually yours.",
+      "Family parties, neighborhood gatherings, and small company events are the event types that fit. This is not a convention district, and it is not a second copy of a Greeley exhibition hall. The site is often a house, a garage, or a local room. An indoor spot is easier to confirm. A yard can be reviewed when the ground is level, power is close, and there is room for a swing and a few people waiting off to the side. Wind on the plains is part of an outdoor plan, so name a backup room if the sky is part of the idea. Tell us whether children will play, because a birthday and a short company hour do not want the same pace. Guests may drive from Johnstown, Windsor, Greeley, or Loveland and expect the activity to stay at the Milliken address. We do not send the group to a simulator business in another city. Say how long you want the station open, and include setup and teardown inside the hours the space is actually yours.",
       "The Daniels School is the landmark people use when they talk about the older town. The brick two-room school was built in 1911 on land James Daniels had given the district in 1879, and it was listed on the National Register of Historic Places in 2005. It is a piece of town history, not a floor we schedule. Broad Street, the Highway 60 shoulder, Quentine Avenue, and town parks are public corridors. A walk downtown or a shelter reservation is not approval to place equipment. We review a private address, or a room where the host already has permission for a vendor. Include photos, power, and whether the station would be indoors or outside. If the address is in Houston, at the U.S. 85 end of Highway 60, write Houston rather than Milliken. Travel inside the Castle Rock to Wellington service area is confirmed for the specific stop, along with the price. Sending the quote form does not reserve the date, and the rental leaves when the event ends.",
     ],
     venue: "Milliken gatherings are usually a house or a small rented room east of Johnstown, on the older Broad Street blocks, in the Hillsboro corner, or in a newer neighborhood. The golf stays at that party instead of a drive west into Johnstown or east to Greeley.",
@@ -1558,7 +1709,7 @@ function assertLocations(items: readonly Location[]) {
       const words = uniqueCopy(item).split(/\s+/).filter(Boolean).length;
       if (words < 1000) throw new Error(`${item.slug} unique copy is ${words} words`);
     }
-    const expectedFaqs = item.slug === "denver" || item.slug === "fort-collins" ? 6 : item.slug === "highlands-ranch" || item.slug === "brighton" || item.slug === "loveland" || item.slug === "aurora" || item.slug === "parker" || item.slug === "lakewood" || item.slug === "longmont" ? 5 : item.slug === "boulder" ? 4 : 3;
+    const expectedFaqs = item.slug === "denver" || item.slug === "fort-collins" ? 6 : item.slug === "highlands-ranch" || item.slug === "brighton" || item.slug === "loveland" || item.slug === "aurora" || item.slug === "parker" || item.slug === "lakewood" || item.slug === "longmont" || item.slug === "windsor" || item.slug === "castle-rock" ? 5 : item.slug === "boulder" ? 4 : 3;
     if (item.faqs.length !== expectedFaqs) throw new Error(`${item.slug} needs ${expectedFaqs} FAQs`);
     for (const note of item.notes ?? []) {
       for (const part of note.paragraphs.flat()) {
@@ -1692,7 +1843,31 @@ function assertLocations(items: readonly Location[]) {
         if (!hrefs.has(href)) throw new Error(`longmont note is missing ${href}`);
       }
     }
-    if (item.slug !== "denver" && item.slug !== "boulder" && item.slug !== "fort-collins" && item.slug !== "highlands-ranch" && item.slug !== "brighton" && item.slug !== "loveland" && item.slug !== "aurora" && item.slug !== "parker" && item.slug !== "lakewood" && item.slug !== "longmont" && item.notes) {
+    if (item.slug === "windsor") {
+      const words = pageCopyWords(item, items);
+      if (words < 1050 || words > 1250) throw new Error(`windsor page is ${words} words`);
+      const headings = (item.notes ?? []).map(note => note.heading);
+      if (headings.join("|") !== "Windsor golf simulator rental for local events|Downtown, Windsor Lake, Water Valley, and nearby towns") {
+        throw new Error(`windsor notes changed: ${headings.join("|")}`);
+      }
+      const hrefs = new Set(noteLinks(item).map(part => part.href));
+      for (const href of ["/book", "/events", "/events/private-parties", "/events/corporate-events", "/events/tournaments-fundraisers", "/events/weddings", "/locations/greeley", "/locations/fort-collins", "/locations/loveland", "/locations/severance", "/locations/timnath", "/locations/johnstown"]) {
+        if (!hrefs.has(href)) throw new Error(`windsor note is missing ${href}`);
+      }
+    }
+    if (item.slug === "castle-rock") {
+      const words = pageCopyWords(item, items);
+      if (words < 1050 || words > 1250) throw new Error(`castle-rock page is ${words} words`);
+      const headings = (item.notes ?? []).map(note => note.heading);
+      if (headings.join("|") !== "Castle Rock golf simulator rental for local events|Indoor golf searches, downtown rooms, and neighborhood setups") {
+        throw new Error(`castle-rock notes changed: ${headings.join("|")}`);
+      }
+      const hrefs = new Set(noteLinks(item).map(part => part.href));
+      for (const href of ["/book", "/events", "/events/weddings", "/events/private-parties", "/events/corporate-events", "/locations/castle-pines", "/locations/parker", "/locations/highlands-ranch", "/locations/lone-tree", "/locations/littleton"]) {
+        if (!hrefs.has(href)) throw new Error(`castle-rock note is missing ${href}`);
+      }
+    }
+    if (item.slug !== "denver" && item.slug !== "boulder" && item.slug !== "fort-collins" && item.slug !== "highlands-ranch" && item.slug !== "brighton" && item.slug !== "loveland" && item.slug !== "aurora" && item.slug !== "parker" && item.slug !== "lakewood" && item.slug !== "longmont" && item.slug !== "windsor" && item.slug !== "castle-rock" && item.slug !== "mead" && item.slug !== "severance" && item.slug !== "timnath" && item.notes) {
       throw new Error(`${item.slug} should keep the shared city template`);
     }
     if (item.nearby.length < 3 || item.nearby.length > 6) throw new Error(`${item.slug} needs 3 to 6 nearby cities`);
