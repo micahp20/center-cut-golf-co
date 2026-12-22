@@ -128,7 +128,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     <main>{children}</main>
     <footer>
     <div className="container footer-areas">
-      <div className="footer-areas-heading"><h2>Popular Service Areas</h2><Link href="/locations">View all service areas</Link></div>
+      <div className="footer-areas-heading"><h2>Service Areas</h2><Link href="/locations">View all service areas</Link></div>
       <div className="footer-region-grid">
         {serviceRegions.map(region => (
           <section className="footer-region" key={region.title} aria-label={region.title}>
