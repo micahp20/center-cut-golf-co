@@ -310,16 +310,20 @@ export const events: readonly EventPage[] = [
     slug: "tournaments-fundraisers",
     name: "Tournaments & Fundraisers",
     menu: "Charity golf events, sponsor activities, and skills contests",
-    title: "Tournament Mobile Golf Simulator | Center Cut",
-    heading: "Golf Simulator for Tournaments & Fundraisers",
-    description: "Add a skills contest or sponsor activity to a golf tournament or fundraiser in Denver or Northern Colorado. Request a mobile simulator quote.",
-    tagline: "Add a contest that keeps guests playing between tee times.",
+    title: "Golf Simulator Tournament Rental | Fundraisers | Center Cut",
+    heading: "Golf Simulator Tournament Rental and Fundraisers",
+    description: "Golf simulator tournament rental and golf fundraisers from Castle Rock to Wellington. Closest-to-the-pin, longest drive, and team scoring. Request a quote.",
+    tagline: "A golf simulator tournament rental adds a skills contest to a golf fundraiser you are already hosting.",
     alt: "Golf tournament spectators in golf attire cheering around a simulator fundraiser on a course",
     quoteType: "Golf Tournament",
-    cities: ["golden", "loveland", "lakewood", "windsor", "greeley", "centennial"],
+    cities: ["golden", "centennial", "lone-tree", "arvada", "windsor", "lakewood"],
     sections: [
-      ["Add a side event to your schedule", "Use the simulator as a warm-up during check-in, a sponsor station near the clubhouse, or an activity during the post-round reception. A closest-to-the-pin challenge gives guests a quick contest they can join between other parts of the event."],
-      ["Plan the format and location", "Share the tournament schedule, expected traffic, and whether the station will be indoors or outside. If it’s for a fundraiser, tell us your goals and how you’d like the contest or sponsor activity to fit into the event."],
+      ["Add a golf simulator tournament rental to the day", "A golf simulator tournament rental is a mobile station at a golf fundraiser, a charity outing, a school or booster event, or a league gathering. Center Cut Golf Co brings the simulator to the course, clubhouse, or other venue and takes it down when the rental ends. Use it during check-in, as a sponsor station near the clubhouse, or at the post-round reception. Guests who are not playing a full round can still take a turn. We do not install or sell home simulators."],
+      ["Closest-to-the-pin, longest drive, and team scoring", "Closest-to-the-pin challenges, longest-drive contests, and team competitions can be discussed. A closest-to-the-pin station gives guests a short contest between other parts of the event. Team scoring can group a company, a sponsor table, or a scramble team without a full simulated round. Available games, scoring, and leaderboard options depend on the final equipment and the event plan."],
+      ["Plan the flow by guest count", "Share about how many guests will visit the station, how many will only watch, and the hours the station can stay open. A larger guest list usually needs shorter turns, a clear place to wait, and a window that does not collide with tee times, dinner, or awards. Setup and teardown sit inside the hours the host controls. We do not publish a guests-per-hour rate."],
+      ["Indoor rooms, tents, and outdoor stations", "An indoor clubhouse or event room is the simpler plan when weather is uncertain. A tent the organizer has already arranged, or a level outdoor area with power, can be reviewed when the ground, overhead clearance, and a weather backup are workable. Some event setups use roughly a 15 ft × 15 ft footprint, plus clear space for a safe swing. A ceiling around 10 feet or higher is a helpful starting point indoors. Those figures are planning estimates."],
+      ["Planning questions for a golf fundraiser", "Ask the course or venue whether a third-party activity is allowed, where load-in happens, and whether they want a floor plan or insurance documents. If the fundraiser includes a raffle, a prize drawing, or another contest of chance, the organizer should check the rules that apply. This page is not legal advice. Keep contest rules separate from tickets or donations."],
+      ["What to send for a tournament or fundraiser quote", "Send the date, the venue address, about how many guests, the hours you want the station open, and whether the plan is indoors or outside. Say whether this is a golf tournament, a charity fundraiser, a school or booster event, or a league gathering. Include the contest format and a weather backup if part of the day is outside. The quote form does not reserve the date."],
     ],
     seasonal: {
       heading: "Fall tournaments & charity fundraisers",
@@ -342,10 +346,35 @@ export const events: readonly EventPage[] = [
         ],
       ],
     },
+    feature: {
+      heading: "Golf fundraisers in Lone Tree, Centennial, Arvada, and Golden",
+      paragraphs: [
+        [
+          "A golf simulator tournament rental is reviewed at the venue, not from the city name alone. Center Cut Golf Co travels from Castle Rock to Wellington. A company golf day in ",
+          { href: "/locations/lone-tree", label: "Lone Tree" },
+          ", a campus fundraiser in ",
+          { href: "/locations/centennial", label: "Centennial" },
+          ", a school or booster event in ",
+          { href: "/locations/arvada", label: "Arvada" },
+          ", or a golf outing in ",
+          { href: "/locations/golden", label: "Golden" },
+          " still needs the street, the load-in path, and the hours guests will be at the station.",
+        ],
+        [
+          "If the format is still open, start with the ",
+          { href: "/events", label: "event guides" },
+          ". For a tournament or golf fundraiser, put the date, the venue, the guest count, and the contest format on the ",
+          { href: "/book?event=Golf%20Tournament", label: "tournament quote form" },
+          ". Sending the form does not hold the date. Availability, the site, and the price are confirmed before booking.",
+        ],
+      ],
+    },
     faqHeading: "Tournament and fundraiser questions",
     faqs: [
-      ["Can a fall tournament add a closest-to-the-pin or long-drive contest?", "Yes. Center Cut Golf Co can review a clubhouse, a tent the organizer has arranged, or another event space for a skills station during a tournament on the Colorado Front Range, from Castle Rock to Wellington. Tell us the date, the address, when guests will visit the station, and whether you want short closest-to-the-pin turns or a long-drive format. We confirm the site, availability, and the price before booking. Sending the quote form does not reserve the date. The simulator is rented for the event and removed afterward."],
-      ["Do you bring a simulator to school, booster, or charity fundraisers?", "We can review a school, booster, or other charity fundraiser, and a season-ending league gathering, when the venue is on the Colorado Front Range from Castle Rock to Wellington. Share the address, who will be there, and whether the setup is indoors or outside. If it is outside, include power and a weather backup. We look at that site and say whether it looks workable before anyone is booked. A quote request is not a reservation. We do not install or sell home simulators."],
+      ["Can a fall tournament add a closest-to-the-pin or long-drive contest?", "Yes. Center Cut Golf Co can review a clubhouse, a tent the organizer has arranged, or another event space for a skills station during a tournament from Castle Rock to Wellington. Tell us the date, the address, when guests will visit the station, and whether you want closest-to-the-pin turns or a long-drive format. Sending the quote form does not reserve the date."],
+      ["Do you bring a simulator to school, booster, or charity fundraisers?", "We can review a school, booster, or other charity fundraiser, and a season-ending league gathering, from Castle Rock to Wellington. Share the address, who will be there, and whether the setup is indoors or outside. If it is outside, include power and a weather backup. A quote request is not a reservation. We do not install or sell home simulators."],
+      ["How should we plan a golf simulator tournament rental around guest count?", "Share about how many guests will play, how many will watch, and the hours the station can stay open. A larger guest list usually needs shorter turns and a clear waiting area. We do not publish a guests-per-hour rate. The quote follows the play window, the format, and the site."],
+      ["Can a golf fundraiser use team scoring on the simulator?", "Team scoring can be discussed when the event plan supports it. Available games, scoring, and leaderboard options depend on the final equipment and the event plan. If the fundraiser also includes a raffle or prize drawing, the organizer should check the rules that apply. This page is not legal advice."],
     ],
   },
 ];
@@ -384,7 +413,13 @@ if (!privateHoliday?.holiday || privateHoliday.holiday.paragraphs.length !== 1) 
 }
 assertSeasonal(corporateHoliday, "Summer company picnics & team outings", 5);
 assertSeasonal(privateHoliday, "Graduation parties", 5);
-assertSeasonal(tournamentEvent, "Fall tournaments & charity fundraisers", 2);
+assertSeasonal(tournamentEvent, "Fall tournaments & charity fundraisers", 4);
+if (!tournamentEvent?.feature || tournamentEvent.feature.heading !== "Golf fundraisers in Lone Tree, Centennial, Arvada, and Golden") {
+  throw new Error("Tournament feature section is missing");
+}
+if (tournamentEvent.heading !== "Golf Simulator Tournament Rental and Fundraisers") {
+  throw new Error("Tournament heading changed");
+}
 if (!privateHoliday?.feature || privateHoliday.feature.heading !== "Backyard golf simulator rentals") {
   throw new Error("Private party backyard section is missing");
 }

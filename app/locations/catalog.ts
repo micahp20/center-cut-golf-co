@@ -206,18 +206,72 @@ export const locations: Location[] = [
     city: "Golden",
     region: "West Metro",
     angle: "Golf outings, weddings, and team events",
+    title: "Golden, CO Golf Simulator Rental | Mobile | Center Cut",
+    description: "Golf simulator rental in Golden, CO for golf outings, weddings, and team events. Mobile setup at your venue, not a walk-in bay. Request a custom quote.",
     local: [
-      "Golden is the Jefferson County seat, west of Denver where the plains meet the foothills along Clear Creek. It is a smaller city with a compact downtown and private venues used for weddings, team gatherings, and events tied to a day of golf. We bring the simulator to the site for the event and remove it when the event is over. This is not a home installation and not a retail sale.",
-      "A skills contest during a golf outing, a reception activity, or a post-round gathering can be reviewed. Indoor rooms are the more predictable plan. An outdoor hospitality area can be reviewed if it is level and has power. Foothills sites sometimes have slopes, tight access, or weather exposure, so photos help. Send the placement area with your quote request. Pricing is written for that event after we see the date, the space, and the travel.",
-      "Clear Creek and the compact downtown do not make a path or a sidewalk a setup site. We need a defined indoor room or an outdoor area the property has approved, with level ground and power you can point to on a photo.",
+      "Golden is the Jefferson County seat, west of Denver where the plains meet the foothills. Clear Creek runs through town. Washington Avenue is the downtown street. Colorado School of Mines sits just south of downtown. North Table Mountain, South Table Mountain, and Lookout Mountain frame the valley. Center Cut Golf Co brings a mobile simulator to the Golden address and takes it away afterward. We do not install or sell home simulators.",
+      "A golf outing, a wedding reception, a team gathering, or a fundraiser can use a short station at a clubhouse, a rented room, or another site the host controls. Fossil Trace Golf Club, at 3050 Illinois Street, is the city-owned course at the base of Table Mountain. Naming that course is a direction, not a partnership. A tee time is not approval to place equipment. Send the placement area, power, and load-in path with the quote. We confirm travel, the site, and the price before booking.",
+      "A Washington Avenue room, a meeting space near the Mines campus, and a hillside house toward Lookout Mountain are different carry-ins. Downtown often means street parking and a reserved room. A foothills lot can be sloped, with more weather exposure. Clear Creek, the creek trail, and a downtown sidewalk are not setup sites. Say which site you have, including stairs, gates, and where guests would stand.",
     ],
-    venue: "Golden-area golf events and private venues can be a fit for a simulator skills contest, a reception activity, or a post-round gathering.",
-    planning: "If the setup is at a course or venue, share the exact placement area, power source, and load-in instructions.",
-    format: "A closest-to-the-pin contest can complement tournament check-in or a fundraiser; an informal driving challenge may work better for a group celebration.",
+    venue: "Golden golf outings, wedding receptions, and team gatherings can use a simulator skills contest, a reception activity, or a post-round station at a site the host already controls.",
+    planning: "If the setup is at a course, a clubhouse, or another Golden venue, share the exact placement area, power source, and load-in instructions. A downtown sidewalk, the Clear Creek trail, or a mesa trailhead is not a setup site.",
+    format: "A closest-to-the-pin contest can sit beside tournament check-in or a fundraiser. An informal driving challenge may fit a wedding or a team celebration better.",
+    notes: [
+      {
+        heading: "Golden golf simulator rental for local events",
+        paragraphs: [
+          [
+            "A golf simulator rental in Golden is a mobile station at a gathering you are already hosting. People searching for indoor golf in Golden, or for a golf simulator Golden CO, are often looking for a bay they can walk into. Center Cut Golf Co is not a walk-in facility. We bring the simulator to the event and take it down when the rental ends. This is a mobile rental, not a home installation, and it is not equipment for sale.",
+          ],
+          [
+            "A skills station during check-in, between groups, or at a post-round reception belongs with ",
+            { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
+            ". A wedding cocktail hour belongs with ",
+            { href: "/events/weddings", label: "wedding golf simulator rental" },
+            ". A team outing or client reception belongs with ",
+            { href: "/events/corporate-events", label: "corporate events" },
+            ". Say when guests will actually play, because that window is what the quote is built around.",
+          ],
+          [
+            "Start on the ",
+            { href: "/book", label: "quote form" },
+            " with the Golden address, the date, the guest count, and whether the setup would be indoors or outside. The ",
+            { href: "/events", label: "event guides" },
+            " help if the format is still open. Sending the form does not reserve the date.",
+          ],
+        ],
+      },
+      {
+        heading: "Indoor golf searches, downtown rooms, and foothills setups",
+        paragraphs: [
+          [
+            "If the search was for indoor golf in Golden, this service is still an event rental. There is no public bay and no walk-in appointment. A reserved reception room, a clubhouse, or a room the host controls can still be reviewed when the building allows the equipment. Some event setups use roughly a 15 ft × 15 ft footprint, plus clear space for a safe swing. A ceiling around 10 feet or higher is a helpful starting point. Those figures are planning estimates. Space, power, and access are confirmed in the quote.",
+          ],
+          [
+            "Washington Avenue, Clear Creek, and the Mines campus are landmarks for directions. A walk on the creek trail, a campus visit, or a stop downtown is not approval to place a simulator. We review a private address, or a room where the host already has permission for a vendor. A hillside patio toward Lookout Mountain, a downtown courtyard, and a clubhouse hospitality area do not share a carry-in. Outdoor plans need level ground, overhead clearance, power, and an indoor backup if wind or weather turns. Send a photo of the spot you have in mind.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/arvada", label: "Arvada" },
+            ", ",
+            { href: "/locations/lakewood", label: "Lakewood" },
+            ", ",
+            { href: "/locations/morrison", label: "Morrison" },
+            ", ",
+            { href: "/locations/denver", label: "Denver" },
+            ", or ",
+            { href: "/locations/wheat-ridge", label: "Wheat Ridge" },
+            ", use that city guide. Golden sits in that west metro group, and guests may drive in from more than one of those communities. Put the venue street on the form so travel and setup are reviewed for that site.",
+          ],
+        ],
+      },
+    ],
     faqs: [
-      ["Do you bring a simulator to Golden events?", "Yes. Golden is within the west-metro portion of our service area. We travel to the venue for weddings, team events, and golf-related gatherings. The equipment is rented for the event only. Include the address, indoor or outdoor placement, and the schedule on the quote form. We will say whether access and the space look workable and whether the date is open. We do not publish a rate card, and we do not sell or install home simulators."],
-      ["What should I know about an outdoor Golden setup?", "Outdoor feasibility depends on a level surface, overhead clearance, power, and weather. A hillside patio or a tight downtown courtyard may not leave a safe swing. An indoor room avoids most of that. Describe both options if you have them, and send photos. A closest-to-the-pin station can fit a fundraiser or check-in period. A looser driving challenge may fit a celebration better. We confirm the format in the quote."],
-      ["Can this be part of a golf fundraiser in Golden?", "Tell us your tournament schedule, expected participation, and contest goal. We can discuss how a simulator station could fit and what equipment or staffing would need to be confirmed."],
+      ["Do you bring a simulator to Golden events?", "Yes. Golden is in our west-metro service area. We travel to the venue for weddings, team events, and golf-related gatherings. Include the address, indoor or outdoor placement, and the schedule on the quote form. We do not publish a rate card, and we do not sell or install home simulators."],
+      ["What should I know about an outdoor Golden setup?", "Outdoor feasibility depends on a level surface, overhead clearance, power, and weather. A hillside patio or a tight downtown courtyard may not leave a safe swing. Describe both indoor and outdoor options if you have them, and send photos. We confirm the format in the quote."],
+      ["Can this be part of a golf fundraiser in Golden?", "Yes, when the organizer has a defined place for the station and a window when guests will actually play. Tell us the tournament schedule, expected participation, and contest goal. A closest-to-the-pin or longest-drive format can be discussed. Available games and staffing are confirmed in the quote. We do not assume a course or clubhouse has approved the equipment."],
+      ["Is there indoor golf in Golden that we can walk into?", "No. Center Cut Golf Co does not operate a walk-in indoor golf facility in Golden. We bring a mobile simulator to a golf outing, wedding, team event, or fundraiser and take it down afterward. Put the event address on the quote form and say whether the setup would be indoors."],
+      ["Can a Golden course or clubhouse host the rental?", "Possibly, when the organizer or the property has approved the equipment and named the exact placement area. Fossil Trace Golf Club is a city-owned course in Golden. Naming it is a landmark, not a partnership. Send the load-in path, power, indoor or outdoor plan, and a weather backup if any of the plan is outside. A creek trail, a mesa trailhead, or a downtown sidewalk is not a setup site."],
     ],
     nearby: ["arvada", "lakewood", "westminster", "denver", "broomfield", "morrison"],
     events: ["tournaments-fundraisers", "weddings", "corporate-events"],
@@ -672,7 +726,7 @@ export const locations: Location[] = [
         heading: "Parker golf simulator rental for local events",
         paragraphs: [
           [
-            "A Parker golf simulator rental is a mobile station at a gathering you are already hosting. People searching for a golf simulator near me in Parker usually want the activity at the party, not a separate stop across Douglas County. Center Cut Golf Co brings the simulator for the hours you name and takes it down afterward. This is an event rental. It is not a permanent home installation, and it is not a system left in a garage after the party.",
+            "A Parker golf simulator rental is a mobile station at a gathering you are already hosting. People searching for a golf simulator near me in Parker usually want the activity at the party, not a separate stop across Douglas County. If the search was for indoor golf in Parker, or indoor golf near me, this is still an event rental. Center Cut Golf Co is not a walk-in facility. We bring the simulator for the hours you name and take it down afterward. This is not a permanent home installation, and it is not a system left in a garage after the party.",
           ],
           [
             "A flexible multi-hour or hourly-style event rental follows the play window, not a published hourly rate. A backyard party can keep the station open while guests come and go. A company outing can use a shorter block around remarks or a meal. Tell us the hours, the guest flow, and the Parker address on the ",
@@ -725,7 +779,7 @@ export const locations: Location[] = [
       ["Do you install a golf simulator in a Parker home?", "No. Center Cut Golf Co provides mobile event rentals in Parker. We set up for the gathering, run the station for the hours you name, and pack the equipment out afterward. A Stonegate, Pradera, Pinery, or Stroh Ranch house can be reviewed when the swing fits. Permanent home installation is not a service we offer."],
     ],
     nearby: ["castle-rock", "castle-pines", "lone-tree", "highlands-ranch", "centennial", "aurora"],
-    events: ["weddings", "corporate-events", "private-parties"],
+    events: ["weddings", "corporate-events", "private-parties", "tournaments-fundraisers"],
     image: "weddings",
   },
   {
@@ -778,20 +832,77 @@ export const locations: Location[] = [
     city: "Lone Tree",
     region: "South Metro",
     angle: "Business meetings, receptions and client entertainment",
+    title: "Lone Tree, CO Golf Simulator Rental | Mobile | Center Cut",
+    description: "Golf simulator rental in Lone Tree, CO for meetings, client receptions, and company events. Mobile setup at your venue, not a walk-in bay. Request a quote.",
     local: [
-      "Lone Tree is a Douglas County city along the I-25 corridor in the South Metro area, with hotels, offices, and event spaces used for meetings and client entertaining. A simulator at the meeting site can be an optional social activity between sessions. We do not install home simulators and we do not sell them.",
-      "Reserve a dedicated area that is not needed for presentations. Door width, floor protection, and whether the equipment can stay put during room turns all matter. A team target game during the social portion lets guests hit a shot or two without a full round. Share the agenda, the room layout, and the hours you want play available when you request a quote. We assess fit and travel to Lone Tree before pricing the event. There is no rate card on this page.",
+      "Lone Tree is a Douglas County city on I-25, south of C-470 and County Line Road. Park Meadows, at 8401 Park Meadows Center Drive, sits on the north edge beside Lincoln Station. West of I-25 are Lone Tree Parkway, Heritage Hills, and Carriage Club. RidgeGate covers both sides of the highway, with Sky Ridge Medical Center at 10101 RidgeGate Parkway. Center Cut Golf Co brings a mobile simulator to the Lone Tree address and takes it away afterward. We do not install or sell home simulators.",
+      "A business meeting, a client reception, a conference social, or a company celebration can use a short station in a hotel, an office, or another room the host controls. The Lone Tree Arts Center, at 10075 Commons Street, has rentable event spaces. The Lone Tree Civic Center, at 8527 Lone Tree Parkway, also lists meeting-space rentals. Those buildings are landmarks, not partner locations. Confirm the exact room and the outside-vendor policy with the venue. Send the agenda, the room layout, and the play window. There is no rate card on this page.",
+      "A Park Meadows hotel, a RidgeGate office floor, and a house in Heritage Hills or Carriage Club are different carry-ins. A hotel or office usually means a loading path, an elevator, and a vendor arrival window. A neighborhood house needs a path from the street, overhead clearance, and power. Park Meadows sidewalks, a rail platform, and a hospital corridor are not setup sites. Say which site you have, including door width and whether the room turns over between sessions.",
     ],
-    venue: "Lone Tree Arts Center has rentable event spaces, and the surrounding I-25 corridor also lends itself to business gatherings. If considering an arts venue, hotel or office, confirm the exact room and outside-vendor policy directly; these are examples, not partner locations.",
-    planning: "For a meeting with breakout sessions, reserve a dedicated area that is not needed for presentations. Check door widths, floor protection and whether event equipment can remain in place during room changes.",
+    venue: "Lone Tree meetings and client receptions are often a hotel, an office, or a reserved event room along I-25. A simulator can be an optional social activity between sessions when that room is free.",
+    planning: "For a meeting with breakout sessions, reserve a dedicated area that is not needed for presentations. Check door widths, floor protection, elevator access, and whether event equipment can remain in place during room changes.",
     format: "Run a team target competition during the social portion of a conference. Guests can take turns between sessions without committing to a full simulated round.",
+    notes: [
+      {
+        heading: "Lone Tree golf simulator rental for local events",
+        paragraphs: [
+          [
+            "A golf simulator rental in Lone Tree is a mobile station at a gathering you are already hosting. People searching for indoor golf in Lone Tree, or for a golf simulator Lone Tree CO, are often looking for a bay they can walk into. Center Cut Golf Co is not a walk-in facility. We bring the simulator to the event and take it down when the rental ends. This is a mobile rental, not a home installation, and it is not equipment for sale.",
+          ],
+          [
+            "A team outing or client reception belongs with ",
+            { href: "/events/corporate-events", label: "corporate events" },
+            ". A conference break belongs with ",
+            { href: "/events/conferences-trade-shows", label: "trade show golf simulator rental" },
+            ". A wedding cocktail hour belongs with ",
+            { href: "/events/weddings", label: "weddings" },
+            ". A skills station at a charity outing or company golf day belongs with ",
+            { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
+            ". Say when guests will actually play, because that window is what the quote is built around.",
+          ],
+          [
+            "Start on the ",
+            { href: "/book", label: "quote form" },
+            " with the Lone Tree address, the date, the guest count, and whether the setup would be indoors or outside. The ",
+            { href: "/events", label: "event guides" },
+            " help if the format is still open. Sending the form does not reserve the date.",
+          ],
+        ],
+      },
+      {
+        heading: "Indoor golf searches, hotel rooms, and neighborhood setups",
+        paragraphs: [
+          [
+            "If the search was for indoor golf in Lone Tree, this service is still an event rental. There is no public bay and no walk-in appointment. A hotel ballroom, an office meeting room, a reserved event hall, or a room in a house can still be reviewed when the building allows the equipment. Some event setups use roughly a 15 ft × 15 ft footprint, plus clear space for a safe swing. A ceiling around 10 feet or higher is a helpful starting point. Those figures are planning estimates. Space, power, and access are confirmed in the quote.",
+          ],
+          [
+            "Park Meadows, Lincoln Station, RidgeGate, and Sky Ridge are landmarks for directions. A shopping trip, a train arrival, or a hospital visit is not approval to place a simulator. We review a private address, or a room where the host already has permission for a vendor. If the same ballroom is also the presentation room, a reception-only window may fit better than leaving the equipment up all day. Guests should be able to skip the station.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/centennial", label: "Centennial" },
+            ", ",
+            { href: "/locations/castle-pines", label: "Castle Pines" },
+            ", ",
+            { href: "/locations/highlands-ranch", label: "Highlands Ranch" },
+            ", ",
+            { href: "/locations/parker", label: "Parker" },
+            ", or ",
+            { href: "/locations/greenwood-village", label: "Greenwood Village" },
+            ", use that city guide. Lone Tree sits among those South Metro communities, and guests may drive in from more than one of them. Put the venue street on the form so travel and setup are reviewed for that site.",
+          ],
+        ],
+      },
+    ],
     faqs: [
-      ["Do you travel to Lone Tree business events?", "Yes. Lone Tree is in Douglas County, inside our South Metro service area. We bring the simulator to the meeting, reception, or client event and remove it afterward. Use the quote form with the date, room, guest count, and whether the space is indoors. The quote covers availability, setup, and price. Home installation and sales are separate from this rental and not something we do."],
-      ["Can a simulator fit a Lone Tree meeting agenda?", "Often only if it has its own space and a defined social window. A ballroom that is also the presentation room may not work while sessions are in that room. Send the agenda, a floor plan, door widths, and the play window. A team target game can run between sessions. Guests should be able to skip it. We will say whether a reception-only plan looks more realistic than leaving the equipment up all day, then quote the option that fits."],
-      ["Can the simulator fit into a Lone Tree corporate agenda?", "Share the agenda, room layout and desired play window. We can help assess whether a reception-only or staggered challenge is the better fit before quoting."],
+      ["Do you travel to Lone Tree business events?", "Yes. Lone Tree is in Douglas County, inside our South Metro service area. We bring the simulator to the meeting, reception, or client event and remove it afterward. Use the quote form with the date, room, guest count, and whether the space is indoors. We do not install or sell home simulators."],
+      ["Can a simulator fit a Lone Tree meeting agenda?", "Only if it has its own space and a defined social window. A ballroom that is also the presentation room may not work while sessions are in that room. Send the agenda, a floor plan, door widths, and the play window. A team target game can run between sessions. Guests should be able to skip it."],
+      ["Is there indoor golf in Lone Tree that we can walk into?", "No. Center Cut Golf Co does not operate a walk-in indoor golf facility in Lone Tree. We bring a mobile simulator to a meeting, reception, or company event and take it down afterward. Put the event address on the quote form and say whether the setup would be indoors."],
+      ["Can a Lone Tree hotel, office, or Arts Center room host the rental?", "Possibly, when the property has approved an outside vendor and the room leaves space for a swing. The Lone Tree Arts Center and the Civic Center are examples of rentable rooms, not partner venues. Send the building, the floor, the load-in path, and the hours the room is free."],
+      ["What should I send for a Lone Tree meeting or client reception?", "Send the date, the street address, the guest count, the hours, and the agenda. Say if the site is a hotel near Park Meadows, an office in RidgeGate, or a house west of I-25. Space, power, access, and price are confirmed in the quote."],
     ],
     nearby: ["castle-pines", "highlands-ranch", "centennial", "parker", "littleton", "greenwood-village"],
-    events: ["corporate-events", "conferences-trade-shows", "weddings"],
+    events: ["corporate-events", "conferences-trade-shows", "weddings", "tournaments-fundraisers"],
     image: "corporate-events",
   },
   {
@@ -799,17 +910,72 @@ export const locations: Location[] = [
     city: "Centennial",
     region: "South Metro",
     angle: "Company picnics and community event entertainment",
+    title: "Centennial, CO Golf Simulator Rental | Mobile | Center Cut",
+    description: "Golf simulator rental in Centennial, CO for company picnics, campus events, and fundraisers. We come to your venue. Not a walk-in bay. Request a quote.",
     local: [
-      "Centennial is an Arapahoe County city in the south metro, between Denver and the Douglas County communities farther south. It has business campuses, city parks, and residential neighborhoods. Private business campuses and rented event rooms are the settings we can review most directly. We rent the simulator for events. We do not install or sell home systems.",
-      "A company picnic on a business campus is usually easier to measure than a shelter at a city park. Identify power and a safe path for guests, and keep any line away from food service. A short accuracy challenge can sit beside other picnic activities, with a separate place for people watching. We then look at setup, travel, and the date. The quote is custom. Nothing on this page is a price.",
+      "Centennial is an Arapahoe County city in the South Metro area, between Denver and Douglas County. I-25 runs through the middle. Arapahoe Road and Dry Creek Road are the main east-west corridors. The Streets at SouthGlenn, at Arapahoe Road and University Boulevard, is the west-side mixed-use center. Centennial Center Park sits near the Civic Center on East Arapahoe Road. Dry Creek Station is the light-rail stop inside the city. Center Cut Golf Co brings a mobile simulator to the Centennial address and takes it away afterward. We do not install or sell home simulators.",
+      "A company picnic, a campus gathering, a community fundraiser, or a neighborhood party can use a short station at a business campus, a rented room, or a house the host controls. Southglenn and Cherry Knolls sit on the west side. Walnut Hills and Homestead are west of I-25. Willow Creek and Foxridge are east of the highway. Piney Creek and Smoky Hill are farther east toward Parker Road and E-470. Send the address, the indoor or outdoor plan, and the hours. We confirm travel, the site, and the price before booking.",
+      "A Dry Creek office, a SouthGlenn rented room, and a Piney Creek yard do not share a load-in. An office usually means a building entrance, an elevator, and a vendor window. A house needs a path from the street, overhead clearance, and power. Centennial Center Park, the High Line Canal Trail, and a shopping plaza are public places. A park visit or a shelter hold is not approval to place equipment.",
     ],
-    venue: "Centennial Center Park has reservable facilities. Private business campuses and rented event rooms are other settings to evaluate for a simulator.",
-    planning: "Do not assume a shelter reservation at Centennial Center Park covers golf entertainment. The city restricts inflatable and amusement equipment unless it has given permission. Identify an authorized equipment area, suitable power, and a safe path for guests, or choose a private campus or rented room instead.",
-    format: "A short accuracy challenge can work at a company picnic where families participate in several activities. Offer a separate spectator area and avoid placing the queue near food service.",
+    venue: "Centennial company picnics and community events can use a private campus, a rented room, or another site the host controls. Centennial Center Park is a public park with its own permit rules.",
+    planning: "Do not assume a shelter reservation at Centennial Center Park covers a simulator. The city prohibits installing structures, including inflatable amusements, and using park land for private enterprise unless a permit specifically allows it. Identify an authorized equipment area, suitable power, and a safe path for guests, or choose a private campus or rented room instead.",
+    format: "A short accuracy challenge can work at a company picnic where families take part in several activities. Offer a separate spectator area and keep the queue away from food service.",
+    notes: [
+      {
+        heading: "Centennial golf simulator rental for local events",
+        paragraphs: [
+          [
+            "A golf simulator rental in Centennial is a mobile station at a gathering you are already hosting. People searching for indoor golf in Centennial, or for a golf simulator Centennial CO, are often looking for a bay they can walk into. Center Cut Golf Co is not a walk-in facility. We bring the simulator to the event and take it down when the rental ends. This is a mobile rental, not a home installation, and it is not equipment for sale.",
+          ],
+          [
+            "A company picnic, a campus reception, or a team outing belongs with ",
+            { href: "/events/corporate-events", label: "corporate events" },
+            ". A neighborhood party or a family gathering belongs with ",
+            { href: "/events/private-parties", label: "private parties" },
+            ". A skills station at a community fundraiser or a charity golf day belongs with ",
+            { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
+            ". Say when guests will actually play, because that window is what the quote is built around.",
+          ],
+          [
+            "Start on the ",
+            { href: "/book", label: "quote form" },
+            " with the Centennial address, the date, the guest count, and whether the setup would be indoors or outside. The ",
+            { href: "/events", label: "event guides" },
+            " help if the format is still open. Sending the form does not reserve the date.",
+          ],
+        ],
+      },
+      {
+        heading: "Indoor golf searches, campus rooms, and neighborhood setups",
+        paragraphs: [
+          [
+            "If the search was for indoor golf in Centennial, this service is still an event rental. There is no public bay and no walk-in appointment. A reserved campus room, a rented event room, or a room in a house can still be reviewed when the building allows the equipment. Some event setups use roughly a 15 ft × 15 ft footprint, plus clear space for a safe swing. A ceiling around 10 feet or higher is a helpful starting point. Those figures are planning estimates. Space, power, and access are confirmed in the quote.",
+          ],
+          [
+            "The Streets at SouthGlenn, Dry Creek Station, and Centennial Center Park are landmarks for directions. A shopping trip, a train arrival, or a park reservation is not approval to place a simulator. We review a private address, or a room where the host already has permission for a vendor. An outdoor picnic needs a level area, power, a path that is safe for guests, and a weather backup. Keep the queue off the food line. A short accuracy game fits a schedule that already has other activities.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/lone-tree", label: "Lone Tree" },
+            ", ",
+            { href: "/locations/greenwood-village", label: "Greenwood Village" },
+            ", ",
+            { href: "/locations/aurora", label: "Aurora" },
+            ", ",
+            { href: "/locations/littleton", label: "Littleton" },
+            ", or ",
+            { href: "/locations/parker", label: "Parker" },
+            ", use that city guide. Centennial sits among those South Metro communities, and guests may drive in from more than one of them. Put the venue street on the form so travel and setup are reviewed for that site.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you bring simulators to Centennial company events?", "Yes. Centennial is in our South Metro service area. We travel to business campuses, rented rooms, and other sites for company events. Request a quote with the date, address, indoor or outdoor plan, and guest count. Pricing is per event. We do not install or sell home golf simulators."],
-      ["Can a Centennial picnic be indoors or outside?", "Either can be reviewed. An indoor room avoids weather. An outdoor picnic needs a level area, power, a path that is safe for guests, and a plan if it rains. Keep the queue off the food line. A short accuracy game fits a schedule that already has other activities. Send the site plan with your quote request. We will say whether the footprint looks usable before we talk about booking."],
-      ["Can I rent a simulator for Centennial Center Park?", "Send the site plan, the date, and how guests would reach the activity. We look at setup and availability once we have those details. A private campus or a rented room is often simpler to review than a public park."],
+      ["Can a Centennial picnic be indoors or outside?", "Either can be reviewed. An indoor room avoids weather. An outdoor picnic needs a level area, power, a safe path for guests, and a rain plan. Keep the queue off the food line. Send the site plan with your quote request."],
+      ["Can I rent a simulator for Centennial Center Park?", "Only if the City of Centennial has issued a permit that specifically allows the equipment. A shelter reservation is not that permit. Park rules restrict structures, inflatable amusements, and private enterprise unless the city has given permission. A private campus or a rented room is usually simpler to review."],
+      ["Is there indoor golf in Centennial that we can walk into?", "No. Center Cut Golf Co does not operate a walk-in indoor golf facility in Centennial. We bring a mobile simulator to a company picnic, campus event, or fundraiser and take it down afterward. Put the event address on the quote form and say whether the setup would be indoors."],
+      ["What should I send for a Centennial campus or neighborhood event?", "Send the date, the street address, the guest count, the hours, and whether the plan is indoors or outside. Say if the site is near SouthGlenn, along Dry Creek or I-25, or farther east toward Piney Creek or Smoky Hill. Space, power, access, and price are confirmed in the quote."],
     ],
     nearby: ["aurora", "littleton", "highlands-ranch", "lone-tree", "parker", "greenwood-village"],
     events: ["corporate-events", "private-parties", "tournaments-fundraisers"],
@@ -914,17 +1080,72 @@ export const locations: Location[] = [
     city: "Arvada",
     region: "West Metro",
     angle: "Family parties, recreation events and school fundraisers",
+    title: "Arvada, CO Golf Simulator Rental | Mobile | Center Cut",
+    description: "Golf simulator rental in Arvada, CO for family parties, school fundraisers, and recreation events. Mobile setup at your venue. Request a custom quote.",
     local: [
-      "Arvada sits northwest of Denver in both Jefferson and Adams counties. Olde Town is the historic downtown, and the city also has recreation facilities and residential neighborhoods used for family parties, school fundraisers, and community events. We rent a mobile simulator for the event. We do not install or sell home simulators.",
-      "Youth-oriented events need a supervised waiting area and a setup that stays clear of other sports and walkways. Check insurance and equipment rules before you lock the schedule. A short accuracy contest, with expectations matched to the ages attending, works better than a full round when families are moving among activities. An adult gathering can use a separate, still simple, format. Share room size, floor type, doorway access, and ages on the quote form. We review Arvada travel and the room, then quote that date.",
+      "Arvada sits northwest of Denver in both Jefferson and Adams counties. Olde Town is the historic downtown around Grandview Avenue, with the G Line stop at the edge of that district. Wadsworth Boulevard and Ralston Road cross the city. Northwest Arvada holds newer neighborhoods toward the foothills, including Candelas and Leyden Rock. Center Cut Golf Co brings a mobile simulator to the Arvada address and takes it away afterward. We do not install or sell home simulators.",
+      "A family party, a school or booster fundraiser, a recreation-room gathering, or a neighborhood celebration can use a short station at a house, a rented room, or another site the host controls. The Apex Center, at 13150 West 72nd Avenue, is the flagship of the Apex Park and Recreation District. The Arvada Center for the Arts and Humanities is at 6901 Wadsworth Boulevard. Those buildings are landmarks, not partner venues. A class or a recreation visit is not approval to place equipment. Send room size, floor type, doorway access, and ages.",
+      "An Olde Town house, a central Arvada lot, and a Candelas or Leyden Rock clubhouse are different carry-ins. Older blocks near Grandview can mean street parking and a tight path from the curb. A newer northwest house may have a longer driveway and still need a photo of anything overhead. Olde Town sidewalks, the Ralston Creek Trail, and a park lawn are not setup sites. Youth-oriented events need a supervised waiting area clear of other sports and walkways.",
     ],
-    venue: "Arvada's Apex Park and Recreation District offers facility rentals for groups and parties. Olde Town and the residential neighborhoods are other settings that can work for a family party or fundraiser.",
-    planning: "For a school or youth-oriented event, plan a supervised waiting area and keep the simulator clear of other sports and pedestrian routes. Check the facility's equipment and insurance requirements before setting the schedule. We do not have an arrangement with Apex or with a school.",
-    format: "Use a short accuracy contest with age-appropriate participation and a separate adult leaderboard. Avoid a full-round format when families are moving among activities.",
+    venue: "Arvada family parties and school fundraisers can use a house, a rented recreation room, or another site the host controls. Olde Town and the northwest neighborhoods are different settings, not partner venues.",
+    planning: "For a school or youth-oriented event, plan a supervised waiting area and keep the simulator clear of other sports and pedestrian routes. Check the facility's equipment and insurance requirements before setting the schedule. We do not have an arrangement with Apex, a school, or the Arvada Center.",
+    format: "Use a short accuracy contest with age-appropriate participation. An adult gathering can use a separate, still simple, format. Avoid a full-round format when families are moving among activities.",
+    notes: [
+      {
+        heading: "Arvada golf simulator rental for local events",
+        paragraphs: [
+          [
+            "A golf simulator rental in Arvada is a mobile station at a gathering you are already hosting. People searching for indoor golf in Arvada, or for a golf simulator Arvada CO, are often looking for a bay they can walk into. Center Cut Golf Co is not a walk-in facility. We bring the simulator to the event and take it down when the rental ends. This is a mobile rental, not a home installation, and it is not equipment for sale.",
+          ],
+          [
+            "A birthday, reunion, or family party belongs with ",
+            { href: "/events/private-parties", label: "private parties" },
+            ". A school, booster, or community fundraiser belongs with ",
+            { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
+            ". A company gathering belongs with ",
+            { href: "/events/corporate-events", label: "corporate events" },
+            ". Say when guests will actually play, because that window is what the quote is built around.",
+          ],
+          [
+            "Start on the ",
+            { href: "/book", label: "quote form" },
+            " with the Arvada address, the date, the guest count, and whether the setup would be indoors or outside. The ",
+            { href: "/events", label: "event guides" },
+            " help if the format is still open. Sending the form does not reserve the date.",
+          ],
+        ],
+      },
+      {
+        heading: "Indoor golf searches, Olde Town, and northwest neighborhood setups",
+        paragraphs: [
+          [
+            "If the search was for indoor golf in Arvada, this service is still an event rental. There is no public bay and no walk-in appointment. A rented recreation room, a clubhouse, or a room in a house can still be reviewed when the building allows the equipment. Some event setups use roughly a 15 ft × 15 ft footprint, plus clear space for a safe swing. A ceiling around 10 feet or higher is a helpful starting point. Those figures are planning estimates. Space, power, and access are confirmed in the quote.",
+          ],
+          [
+            "Olde Town, the Apex Center, Candelas, and Leyden Rock are landmarks for directions. A trail walk, a recreation visit, or a downtown stroll is not approval to place a simulator. We review a private address, or a room where the host already has permission for a vendor. Check insurance and equipment rules before you lock the schedule. A short accuracy contest, with expectations matched to the ages attending, works better than a full round when families are moving among activities. An adult gathering can stay simple without using the same pace as a youth event.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/golden", label: "Golden" },
+            ", ",
+            { href: "/locations/westminster", label: "Westminster" },
+            ", ",
+            { href: "/locations/lakewood", label: "Lakewood" },
+            ", ",
+            { href: "/locations/wheat-ridge", label: "Wheat Ridge" },
+            ", or ",
+            { href: "/locations/denver", label: "Denver" },
+            ", use that city guide. Arvada sits in that west and northwest metro group, and guests may drive in from more than one of those communities. Put the venue street on the form so travel and setup are reviewed for that site.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you come to Arvada family parties and fundraisers?", "Yes. Arvada is in our west metro service area, across Jefferson and Adams counties. We travel to homes and to rented rooms. Request a quote with the date, address, ages or guest mix, and whether the space is indoors or outside. Pricing is in the quote. We do not install home simulators or sell them."],
-      ["Can a rented Arvada recreation room work?", "It can, when the room still has a safe swing after other uses of the building are considered. Send the real dimensions, floor type, doorway width, power, and participant ages. Plan a supervised place to wait, off to the side of other activities. A short accuracy contest fits families who are also doing something else. A full round usually does not. We assess that before confirming a booking."],
-      ["Can we use a rented Arvada recreation room?", "Share the actual room dimensions, floor type, doorway access and participant ages so we can assess whether an appropriate setup is available."],
+      ["Can a rented Arvada recreation room work?", "It can, when the room still has a safe swing after other uses of the building are considered. Send the dimensions, floor type, doorway width, power, and participant ages. Plan a supervised place to wait. A short accuracy contest fits families who are also doing something else."],
+      ["Is there indoor golf in Arvada that we can walk into?", "No. Center Cut Golf Co does not operate a walk-in indoor golf facility in Arvada. We bring a mobile simulator to a family party, school fundraiser, or recreation event and take it down afterward. Put the event address on the quote form and say whether the setup would be indoors."],
+      ["Can a school or booster fundraiser in Arvada use the rental?", "Yes, when the school or the host has approved the equipment and the space leaves a safe swing plus a supervised waiting area. Keep the station clear of other sports and walkways. Tell us the ages attending, the schedule, and whether the setup is indoors. Contest rules should stay separate from tickets or donations. We do not have an arrangement with a school."],
+      ["What should I send for an Olde Town or northwest Arvada party?", "Send the date, the street address, the guest count, the ages if children will play, and whether the plan is indoors or outside. Say if the site is near Olde Town, in central Arvada, or toward Candelas or Leyden Rock. Space, power, access, and price are confirmed in the quote."],
     ],
     nearby: ["westminster", "golden", "lakewood", "broomfield", "denver", "wheat-ridge"],
     events: ["private-parties", "tournaments-fundraisers", "corporate-events"],
@@ -1046,7 +1267,7 @@ export const locations: Location[] = [
     faqs: [
       ["Do you come to Windsor neighborhood events and fundraisers?", "Yes. Windsor is between Fort Collins and Greeley and is inside our northern Colorado service area. We travel to private gatherings and to other event sites in town. Use the quote form with the date, address, guest count, and indoor or outdoor plan. The quote confirms travel, the space, and the price. We do not install or sell home simulators."],
       ["Can a Windsor event be outside?", "It can be reviewed, not assumed. We need a level location off pedestrian paths, power, a note on wind exposure, and a backup if weather turns. A fundraiser can schedule a short target contest beside the main program. A neighborhood party can stay casual. Send the site and the hours. We decide feasibility before booking."],
-      ["Should a search for golf simulator rentals in Windsor, CO use this page?", "Yes, when the event address is in Windsor. Mead, Severance, Timnath, Fort Collins, Loveland, and Greeley have their own guides. Put the Windsor street on the quote form. A request does not reserve the date."],
+      ["Do you rent a golf simulator for a Windsor event?", "Yes, when the event address is in Windsor. We bring the simulator to that venue and take it down afterward. Mead, Severance, Timnath, Fort Collins, Loveland, and Greeley have their own guides. Put the Windsor street on the quote form. A request does not reserve the date."],
       ["Can the simulator sit near Windsor Lake or Boardwalk Park?", "Only if the host has a private site or a room with permission for the equipment. Windsor Lake, Boardwalk Park, Main Park, Eastman Park, and the Poudre River Trail are public places. A visit or a shelter hold is not approval. Send the private address, photos of the carry-in, and a weather backup if any of the plan is outside."],
       ["What should I send for a Windsor house, clubhouse, or company gathering?", "Send the date, the street, the guest count, the hours, and whether the plan is indoors or outside. Say if you are downtown, near Windsor Lake, in Water Valley, or toward RainDance and I-25. Include photos of the path from parking and anything overhead. Space, power, access, and price are confirmed in the quote."],
     ],
@@ -1224,7 +1445,7 @@ export const locations: Location[] = [
     ],
     faqs: [
       ["Do you travel to Brighton for community and company events?", "Yes. Brighton is the Adams County seat, about 20 miles north of downtown Denver, and it is inside the area we cover up to Wellington. We travel to the address you send and leave when the rental ends. Start with the quote form: date, venue, indoor or outdoor plan, and guest count. We confirm the drive and the space together. Pricing is per event. We do not install or sell home golf simulators."],
-      ["Can the rental be part of a Brighton family party?", "That is a common request. Tell us whether the party is at home, in a rented room, or at another private site, and send photos if it is outside. A subdivision near I-76 and a house closer to downtown will not have the same access. Casual turns usually fit a mixed-age group better than a long round. We quote the hours you actually need."],
+      ["Can the rental be part of a Brighton family party?", "Yes. Tell us whether the party is at home, in a rented room, or at another private site, and send photos if it is outside. A subdivision near I-76 and a house closer to downtown will not have the same access. Casual turns usually fit a mixed-age group better than a long round. We quote the hours you actually need."],
       ["How should I describe an outdoor Brighton party?", "Send the surface, the path from the street, power, and a backup if the weather turns. A house near I-76 and a site closer to downtown do not load in the same way. If you also have an indoor room, describe both and say which one you prefer. We compare those options, the guest count, and the date when we write the quote."],
       ["Is a Brighton golf simulator rental a bay we drive to?", "No. Center Cut Golf Co brings the simulator to the Brighton address for the event and takes it away afterward. Guests stay at the party instead of driving to a fixed indoor bay. A backyard, garage, rented room, or company space can be reviewed when the swing fits. Put the street, the date, and the indoor or outdoor plan on the quote form."],
       ["Can a company event along I-76 or E-470 use a mobile setup?", "Yes, when the host has an indoor room or another approved space with room for a swing. Highway frontage is not a venue. Tell us the building, the load-in path, the guest count, and the hours. A Downtown Brighton gathering or a residential garage party is a different carry-in, so name the actual site."],
@@ -1709,7 +1930,7 @@ function assertLocations(items: readonly Location[]) {
       const words = uniqueCopy(item).split(/\s+/).filter(Boolean).length;
       if (words < 1000) throw new Error(`${item.slug} unique copy is ${words} words`);
     }
-    const expectedFaqs = item.slug === "denver" || item.slug === "fort-collins" ? 6 : item.slug === "highlands-ranch" || item.slug === "brighton" || item.slug === "loveland" || item.slug === "aurora" || item.slug === "parker" || item.slug === "lakewood" || item.slug === "longmont" || item.slug === "windsor" || item.slug === "castle-rock" ? 5 : item.slug === "boulder" ? 4 : 3;
+    const expectedFaqs = item.slug === "denver" || item.slug === "fort-collins" ? 6 : item.slug === "highlands-ranch" || item.slug === "brighton" || item.slug === "loveland" || item.slug === "aurora" || item.slug === "parker" || item.slug === "lakewood" || item.slug === "longmont" || item.slug === "windsor" || item.slug === "castle-rock" || item.slug === "lone-tree" || item.slug === "centennial" || item.slug === "arvada" || item.slug === "golden" ? 5 : item.slug === "boulder" ? 4 : 3;
     if (item.faqs.length !== expectedFaqs) throw new Error(`${item.slug} needs ${expectedFaqs} FAQs`);
     for (const note of item.notes ?? []) {
       for (const part of note.paragraphs.flat()) {
@@ -1855,6 +2076,15 @@ function assertLocations(items: readonly Location[]) {
         if (!hrefs.has(href)) throw new Error(`windsor note is missing ${href}`);
       }
     }
+    if (item.slug === "lone-tree" || item.slug === "centennial" || item.slug === "arvada" || item.slug === "golden") {
+      const words = pageCopyWords(item, items);
+      if (words < 1050 || words > 1250) throw new Error(`${item.slug} page is ${words} words`);
+      const hrefs = new Set(noteLinks(item).map(part => part.href));
+      if (!hrefs.has("/events/tournaments-fundraisers")) throw new Error(`${item.slug} note is missing tournaments link`);
+      const copy = [uniqueCopy(item), ...(item.notes ?? []).flatMap(note => [note.heading, ...note.paragraphs.map(richWords)])].join(" ");
+      if (!copy.includes(`indoor golf in ${item.city}`)) throw new Error(`${item.slug} is missing indoor golf passage`);
+      if (!copy.includes("not a walk-in facility")) throw new Error(`${item.slug} is missing walk-in clarifier`);
+    }
     if (item.slug === "castle-rock") {
       const words = pageCopyWords(item, items);
       if (words < 1050 || words > 1250) throw new Error(`castle-rock page is ${words} words`);
@@ -1867,7 +2097,7 @@ function assertLocations(items: readonly Location[]) {
         if (!hrefs.has(href)) throw new Error(`castle-rock note is missing ${href}`);
       }
     }
-    if (item.slug !== "denver" && item.slug !== "boulder" && item.slug !== "fort-collins" && item.slug !== "highlands-ranch" && item.slug !== "brighton" && item.slug !== "loveland" && item.slug !== "aurora" && item.slug !== "parker" && item.slug !== "lakewood" && item.slug !== "longmont" && item.slug !== "windsor" && item.slug !== "castle-rock" && item.slug !== "mead" && item.slug !== "severance" && item.slug !== "timnath" && item.notes) {
+    if (item.slug !== "denver" && item.slug !== "boulder" && item.slug !== "fort-collins" && item.slug !== "highlands-ranch" && item.slug !== "brighton" && item.slug !== "loveland" && item.slug !== "aurora" && item.slug !== "parker" && item.slug !== "lakewood" && item.slug !== "longmont" && item.slug !== "windsor" && item.slug !== "castle-rock" && item.slug !== "mead" && item.slug !== "severance" && item.slug !== "timnath" && item.slug !== "lone-tree" && item.slug !== "centennial" && item.slug !== "arvada" && item.slug !== "golden" && item.notes) {
       throw new Error(`${item.slug} should keep the shared city template`);
     }
     if (item.nearby.length < 3 || item.nearby.length > 6) throw new Error(`${item.slug} needs 3 to 6 nearby cities`);
