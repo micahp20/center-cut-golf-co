@@ -13,6 +13,17 @@ const dailySeo = new Date("2026-12-19T00:00:00.000Z");
 const frontRangeSeo = new Date("2026-12-20T00:00:00.000Z");
 const batchSeo = new Date("2026-12-21T00:00:00.000Z");
 const onpageSeo = new Date("2026-12-22T00:00:00.000Z");
+const thinPageSeo = new Date("2026-12-24T00:00:00.000Z");
+const thinPageSeoEvents = new Set(["tournaments-fundraisers"]);
+const thinPageSeoCities = new Set([
+  "lone-tree",
+  "centennial",
+  "arvada",
+  "golden",
+  "brighton",
+  "windsor",
+  "parker",
+]);
 const onpageSeoEvents = new Set(["weddings", "conferences-trade-shows", "corporate-events"]);
 const onpageSeoCities = new Set([
   "windsor",
@@ -136,13 +147,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       `/events/${event.slug}`,
       "monthly",
       0.7,
-      onpageSeoEvents.has(event.slug) ? onpageSeo : event.slug === "private-parties" ? querySeo : event.slug === "tournaments-fundraisers" ? seasonal : refreshed,
+      thinPageSeoEvents.has(event.slug) ? thinPageSeo : onpageSeoEvents.has(event.slug) ? onpageSeo : event.slug === "private-parties" ? querySeo : event.slug === "tournaments-fundraisers" ? seasonal : refreshed,
     )),
     ...locations.map(location => entry(
       `/locations/${location.slug}`,
       "monthly",
       0.7,
-      onpageSeoCities.has(location.slug) ? onpageSeo : batchSeoCities.has(location.slug) ? batchSeo : frontRangeSeoCities.has(location.slug) ? frontRangeSeo : dailySeoCities.has(location.slug) ? dailySeo : citySeoCities.has(location.slug) ? citySeo : addedTownCities.has(location.slug) ? addedTowns : northernTownCities.has(location.slug) ? northernTowns : batchCities.has(location.slug) ? batch : expandedCities.has(location.slug) ? expanded : refreshedCities.has(location.slug) ? refreshed : published,
+      thinPageSeoCities.has(location.slug) ? thinPageSeo : onpageSeoCities.has(location.slug) ? onpageSeo : batchSeoCities.has(location.slug) ? batchSeo : frontRangeSeoCities.has(location.slug) ? frontRangeSeo : dailySeoCities.has(location.slug) ? dailySeo : citySeoCities.has(location.slug) ? citySeo : addedTownCities.has(location.slug) ? addedTowns : northernTownCities.has(location.slug) ? northernTowns : batchCities.has(location.slug) ? batch : expandedCities.has(location.slug) ? expanded : refreshedCities.has(location.slug) ? refreshed : published,
     )),
   ];
 }
