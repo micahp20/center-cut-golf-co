@@ -59,7 +59,7 @@ export default function EventsPage() {
       </section>
       <section className="container event-hub" aria-labelledby="event-hub-party-title">
         <h2 id="event-hub-party-title">Golf simulator party and event rentals</h2>
-        <p>A golf simulator party keeps the activity at the gathering you are already hosting. Guests can take a short turn, then go back to food, photos, or conversation. The same mobile golf simulator event rentals work for a company reception, a <Link href="/events/weddings">wedding golf simulator rental</Link> during cocktail hour, a <Link href="/events/conferences-trade-shows">trade show golf simulator rental</Link> at a conference break, or a fundraiser station. Center Cut Golf Co brings the simulator to the venue for the hours you name and packs it out when the rental ends.</p>
+        <p>A <Link href="/events/private-parties">golf simulator party</Link> keeps the activity at the gathering you are already hosting. Guests can take a short turn, then go back to food, photos, or conversation. The same mobile golf simulator event rentals work for a company reception, a <Link href="/events/weddings">wedding golf simulator rental</Link> during cocktail hour, a <Link href="/events/conferences-trade-shows">trade show golf simulator rental</Link> at a conference break, or a fundraiser station. Center Cut Golf Co brings the simulator to the venue for the hours you name and packs it out when the rental ends.</p>
         <p>These golf simulator rental for events bookings cover Denver and Colorado&apos;s Front Range, from Castle Rock to Wellington. The quote follows the address, the date, the guest count, and the play window. We do not install a simulator in a house, and we do not sell home systems. Open the <Link href="/locations">service areas</Link> for a city guide, or start on the <Link href="/book">quote form</Link>.</p>
       </section>
       <section className="home-duration container" aria-labelledby="event-hub-duration-title">
@@ -89,7 +89,7 @@ export default function EventsPage() {
         <h2 id="event-hub-types-title">Choose the event type</h2>
         <p>The right next page depends on how the day is organized. Each guide covers the usual format, the planning notes, and what to send with a quote.</p>
         <ul className="event-hub-links">
-          <li><Link href="/events/private-parties">Private parties</Link> for birthdays, reunions, and a golf simulator party at a house or rented room.</li>
+          <li><Link href="/events/private-parties">Golf simulator party</Link> rentals for birthdays, reunions, and private gatherings at a house or rented room.</li>
           <li><Link href="/events/corporate-events">Corporate events</Link> for team outings, client receptions, and company celebrations.</li>
           <li><Link href="/events/weddings">Wedding golf simulator rental</Link> for a short station during a cocktail hour, reception, or welcome party.</li>
           <li><Link href="/events/conferences-trade-shows">Trade show golf simulator rental</Link> for a booth, conference activity area, or evening reception that still leaves room for a swing.</li>
