@@ -14,6 +14,7 @@ const frontRangeSeo = new Date("2026-12-20T00:00:00.000Z");
 const batchSeo = new Date("2026-12-21T00:00:00.000Z");
 const onpageSeo = new Date("2026-12-22T00:00:00.000Z");
 const thinPageSeo = new Date("2026-12-24T00:00:00.000Z");
+const p221Seo = new Date("2026-12-28T00:00:00.000Z");
 const thinPageSeoEvents = new Set(["tournaments-fundraisers"]);
 const thinPageSeoCities = new Set([
   "lone-tree",
@@ -136,7 +137,7 @@ function entry(path: string, changeFrequency: Frequency, priority: number, lastM
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     entry("", "weekly", 1, onpageSeo),
-    entry("/events", "weekly", 0.8, onpageSeo),
+    entry("/events", "weekly", 0.8, p221Seo),
     entry("/locations", "weekly", 0.8, onpageSeo),
     entry("/book", "monthly", 0.7),
     entry("/faq", "monthly", 0.6),
@@ -147,13 +148,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       `/events/${event.slug}`,
       "monthly",
       0.7,
-      thinPageSeoEvents.has(event.slug) ? thinPageSeo : onpageSeoEvents.has(event.slug) ? onpageSeo : event.slug === "private-parties" ? querySeo : event.slug === "tournaments-fundraisers" ? seasonal : refreshed,
+      event.slug === "private-parties" ? p221Seo : thinPageSeoEvents.has(event.slug) ? thinPageSeo : onpageSeoEvents.has(event.slug) ? onpageSeo : event.slug === "tournaments-fundraisers" ? seasonal : refreshed,
     )),
     ...locations.map(location => entry(
       `/locations/${location.slug}`,
       "monthly",
       0.7,
-      thinPageSeoCities.has(location.slug) ? thinPageSeo : onpageSeoCities.has(location.slug) ? onpageSeo : batchSeoCities.has(location.slug) ? batchSeo : frontRangeSeoCities.has(location.slug) ? frontRangeSeo : dailySeoCities.has(location.slug) ? dailySeo : citySeoCities.has(location.slug) ? citySeo : addedTownCities.has(location.slug) ? addedTowns : northernTownCities.has(location.slug) ? northernTowns : batchCities.has(location.slug) ? batch : expandedCities.has(location.slug) ? expanded : refreshedCities.has(location.slug) ? refreshed : published,
+      p221Seo,
     )),
   ];
 }

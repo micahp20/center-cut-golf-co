@@ -75,7 +75,9 @@ export const locations: Location[] = [
             { href: "/book", label: "quote form" },
             ", or start from the ",
             { href: "/events", label: "event guides" },
-            " if the format is still open.",
+            " if the format is still open. A short window can follow the ",
+            { href: "/", label: "hourly golf simulator rental" },
+            " notes on the home page. This Denver page does not list an hourly rate.",
           ],
         ],
       },
@@ -142,7 +144,7 @@ export const locations: Location[] = [
     format: "A relaxed target challenge works during a wedding cocktail hour, while a friendly scoreboard can make a birthday gathering more interactive.",
     notes: [
       {
-        heading: "Castle Rock golf simulator rental for local events",
+        heading: "Castle Rock golf simulator rental at the gathering",
         paragraphs: [
           [
             "A Castle Rock golf simulator rental is a mobile station at a gathering you are already hosting. People searching for indoor golf in Castle Rock are often looking for a bay they can walk into. Center Cut Golf Co is not a walk-in facility. We bring the simulator to the event and take it down when the rental ends.",
@@ -154,14 +156,14 @@ export const locations: Location[] = [
             { href: "/events/private-parties", label: "private parties" },
             ". A team outing or client reception belongs with ",
             { href: "/events/corporate-events", label: "corporate events" },
-            ". Say when guests will actually play, because that window is what the quote is built around.",
+            ". Name the hours guests will be at the station, because that play window is what a Castle Rock quote is built around.",
           ],
           [
             "Start on the ",
             { href: "/book", label: "quote form" },
             " with the Castle Rock address, the date, the guest count, and whether the setup would be indoors or outside. The ",
             { href: "/events", label: "event guides" },
-            " help if the format is still open. Sending the form does not reserve the date. We do not install or sell home simulators.",
+            " help if the format is still open. A Castle Rock request is reviewed before anyone is booked. We do not install or sell home simulators.",
           ],
         ],
       },
@@ -218,7 +220,7 @@ export const locations: Location[] = [
     format: "A closest-to-the-pin contest can sit beside tournament check-in or a fundraiser. An informal driving challenge may fit a wedding or a team celebration better.",
     notes: [
       {
-        heading: "Golden golf simulator rental for local events",
+        heading: "Golden golf simulator rental at a hosted event",
         paragraphs: [
           [
             "A golf simulator rental in Golden is a mobile station at a gathering you are already hosting. People searching for indoor golf in Golden, or for a golf simulator Golden CO, are often looking for a bay they can walk into. Center Cut Golf Co is not a walk-in facility. We bring the simulator to the event and take it down when the rental ends. This is a mobile rental, not a home installation, and it is not equipment for sale.",
@@ -230,14 +232,14 @@ export const locations: Location[] = [
             { href: "/events/weddings", label: "wedding golf simulator rental" },
             ". A team outing or client reception belongs with ",
             { href: "/events/corporate-events", label: "corporate events" },
-            ". Say when guests will actually play, because that window is what the quote is built around.",
+            ". Tell us the Golden hours when people will take turns, because that window sets the quote.",
           ],
           [
             "Start on the ",
             { href: "/book", label: "quote form" },
             " with the Golden address, the date, the guest count, and whether the setup would be indoors or outside. The ",
             { href: "/events", label: "event guides" },
-            " help if the format is still open. Sending the form does not reserve the date.",
+            " help if the format is still open. Availability for a Golden date is confirmed after that review.",
           ],
         ],
       },
@@ -306,14 +308,14 @@ export const locations: Location[] = [
             { href: "/events/corporate-events", label: "corporate events" },
             ". A conference break or exhibitor activity is a separate review, because show rules and the activity footprint decide whether a swing fits. Those limits are on the ",
             { href: "/events/conferences-trade-shows", label: "conferences and trade shows" },
-            " guide. Say when guests will actually play, because that window is what the quote is built around.",
+            " guide. Name the Aurora hours guests will take a turn, because that window is what the quote follows.",
           ],
           [
             "Start on the ",
             { href: "/book", label: "quote form" },
             " with the Aurora address, the date, the guest count, and whether the setup would be indoors or outside. The ",
             { href: "/events", label: "event guides" },
-            " help if the format is still open. Sending the form does not hold the date.",
+            " help if the format is still open. An Aurora date is confirmed after the space is reviewed.",
           ],
         ],
       },
@@ -361,15 +363,63 @@ export const locations: Location[] = [
     local: [
       "Broomfield is both a city and a county, between Denver and Boulder along U.S. 36. Office parks and residential neighborhoods sit close together, which is why many gatherings here mix coworkers with family celebrations and guests driving in from more than one part of the metro. We travel to the venue. The simulator is rented for the event and removed at the end. We do not leave a home installation behind, and we do not sell simulators.",
       "An office or event-center booking should mention elevator and load-in access. A party at home should describe the level area you have in mind, nearby power, and ceiling or tree clearance. Beginners can join a short target game during a work social. Casual play fits a birthday or reunion. The final game, any staffing, and the price are written into the quote after we see the date and the space. Send those details through the quote form rather than assuming a standard package.",
-      "Office parks along U.S. 36 and the neighborhoods around them are different stops. An office load-in is usually an elevator and a freight path. A home event is a yard or a room and the outlet closest to it.",
+      "Office parks along U.S. 36 and the neighborhoods around them are different stops. An office load-in is usually an elevator and a freight path. A home event is a yard or a room and the outlet closest to it. Guests may drive from Westminster, Louisville, Superior, or Boulder. The quote still follows the Broomfield street, not the city where most people work.",
     ],
     venue: "Broomfield sits between Denver and Boulder, making it a natural setting for team celebrations and neighborhood parties with guests traveling from different parts of the metro.",
     planning: "For an office or event center, confirm elevator and load-in access. For a home party, share your level footprint, available power, and ceiling or overhead clearance.",
     format: "A quick competition can be easy to join during a work social, while casual play is well suited to a birthday or reunion.",
+    notes: [
+      {
+        heading: "Broomfield golf simulator rental for office and family events",
+        paragraphs: [
+          [
+            "A Broomfield golf simulator rental is a mobile station at a gathering you are already hosting. Coworkers stay at the office or the reserved room, and a family party stays at the house, instead of driving to a separate indoor bay. Center Cut Golf Co brings the simulator for the hours you name and takes it down afterward. This is an event rental, not a walk-in facility and not a home installation.",
+          ],
+          [
+            "A team social, a client reception, or a company celebration belongs with ",
+            { href: "/events/corporate-events", label: "corporate events" },
+            ". A birthday, reunion, or neighborhood gathering belongs with ",
+            { href: "/events/private-parties", label: "private parties" },
+            ". Tell us when Broomfield guests will actually take turns. A work social usually wants short turns so people can eat and talk. A family party can stay more casual.",
+          ],
+          [
+            "Start on the ",
+            { href: "/book", label: "quote form" },
+            " with the Broomfield address, the date, the guest count, and whether the setup would be indoors or outside. The ",
+            { href: "/events", label: "event guides" },
+            " help if the format is still open. We confirm a Broomfield date after the room and the drive are reviewed.",
+          ],
+        ],
+      },
+      {
+        heading: "Community Center rooms and Interlocken meeting space",
+        paragraphs: [
+          [
+            "A host may already have booked the Broomfield Community Center. That building has casual rooms, meeting rooms, and banquet rooms, and it does not keep a preferred-vendor list. Setup and cleanup have to fit inside the reservation. The terrace comes with reserving all of Lakeshore. We are not affiliated with the venue. Ask the Community Center for permission to bring a third-party activity, check ceiling height, and send the room name with the quote. We do not claim the simulator fits a specific Community Center room.",
+          ],
+          [
+            "Omni Interlocken, at 500 Interlocken Blvd, lists 15 meeting rooms and 40,000 sq ft of meeting space. A host may have booked one of those rooms for a company gathering. We are not affiliated with Omni Interlocken. Ask the hotel whether an outside activity is allowed, check ceiling height in the assigned room, and send the load-in notes. Meeting-room square footage is not a promise that a swing fits.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/westminster", label: "Westminster" },
+            ", ",
+            { href: "/locations/boulder", label: "Boulder" },
+            ", ",
+            { href: "/locations/louisville", label: "Louisville" },
+            ", or ",
+            { href: "/locations/lafayette", label: "Lafayette" },
+            ", use that city guide. Broomfield sits among those communities, and guests may drive in from more than one of them. Put the venue street on the form so travel and setup are reviewed for that site.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you cover Broomfield office events and home parties?", "Yes. Broomfield is between Denver and Boulder and is inside our service area. We can review an office, an event center, or a residential party. The service is a mobile rental for the event, booked through the quote form. Include which kind of site it is, the date, and about how many people will be there. We confirm access and whether an indoor or outdoor spot is suitable. Pricing depends on that plan. We do not install or sell home golf simulators."],
       ["Will coworkers who do not golf be able to join in Broomfield?", "The event can be planned around a short, beginner-friendly target challenge instead of a full round. That tends to fit a work social where people are also eating and talking. A home reunion can stay even more casual. Tell us the audience when you request a quote. Exact games, clubs, and whether someone is there to run the station are confirmed in the quote, along with travel to the Broomfield address."],
-      ["Will the simulator work for coworkers who don't golf?", "The event can be planned around beginner-friendly target challenges rather than full-course play. Final game and staff options are confirmed during quoting."],
+      ["What should a Broomfield host send about the Community Center or an Interlocken meeting room?", "Name the room, the reservation hours, and whether setup and cleanup have to fit inside that reservation. The Broomfield Community Center has casual rooms, meeting rooms, and banquet rooms, and it does not keep a preferred-vendor list. Omni Interlocken, at 500 Interlocken Blvd, lists 15 meeting rooms and 40,000 sq ft of meeting space. We are not affiliated with either venue. Ask the venue for permission, check ceiling height, and send those notes with the quote. We do not claim the simulator fits a specific room."],
+      ["Is there a walk-in golf simulator in Broomfield?", "No. Center Cut Golf Co does not operate a walk-in bay in Broomfield. We bring a mobile simulator to an office event, a Community Center reservation, or a home party and take it down afterward. Put the event address on the quote form and say whether the setup would be indoors."],
+      ["Can a Broomfield home party use a yard or a garage?", "Possibly. Send photos of the surface, the path from the street, power, and anything overhead. Name an indoor backup if any of the plan is outside. A U.S. 36 office and a neighborhood house do not share a carry-in, so describe the actual site."],
     ],
     nearby: ["westminster", "boulder", "louisville", "superior", "erie", "lafayette"],
     events: ["corporate-events", "private-parties"],
@@ -393,10 +443,10 @@ export const locations: Location[] = [
         heading: "An indoor golf simulator near Boulder",
         paragraphs: [
           [
-            "People looking for an indoor golf simulator near Boulder are often trying to find a bay they can drive to. Center Cut Golf Co is not a walk-in venue. The simulator is a mobile rental. It is brought to an indoor space the host already has, then taken down when the event ends. An office, a room at home, and an event venue the host has reserved are the indoor spaces that fit. Guests stay at the gathering instead of leaving for a public course or a separate simulator business.",
+            "People looking for a golf simulator near me, an indoor golf simulator near me, or indoor golf near me around Boulder are often trying to find a bay they can drive to. Center Cut Golf Co is not a walk-in. The simulator is a mobile rental. It is brought to an indoor space the host already has, then taken down when the event ends. An office, a room at home, and an event venue the host has reserved are the indoor spaces that fit. Guests stay at the gathering instead of leaving for a public course or a separate simulator business.",
           ],
           [
-            "Boulder sits inside the Front Range area we travel, from Castle Rock north to Wellington. Company socials, wedding celebrations, and private gatherings can all use a short station, and the room often mixes people who golf with people who do not. A short target challenge lets both groups take one turn. The ",
+            "A Boulder rental is built around the hours guests will play. We bring the simulator to the venue, set it up, keep turns short enough for a mixed group, and take it down when the rental ends. Company socials, wedding celebrations, and private gatherings can all use that station. A short target challenge, a closest-to-the-pin turn, or a longest-drive contest can be discussed if the space allows it. The ",
             { href: "/events", label: "event guides" },
             " explain those gatherings. A Boulder date starts on the ",
             { href: "/book", label: "quote form" },
@@ -410,9 +460,9 @@ export const locations: Location[] = [
     ],
     faqs: [
       ["Do you travel to Boulder for weddings and company events?", "Yes. Boulder is inside our service area. We bring the simulator to the venue for a company social, a wedding celebration, or a private gathering, then pack it up. Share the venue address, date, and whether you are looking at an indoor room or an outdoor site. The quote form is how booking starts. We review access and the space before confirming, and we price the rental for that event. We do not install or sell home simulators."],
-      ["Can the Boulder setup be outside?", "Sometimes. Outdoor use depends on level ground, overhead clearance, power, and weather. A hillside or open patio may need a different plan than a ballroom. Send photos and a backup location if you have one. A casual target challenge fits a mixed social reception. A longest-drive contest is only worth discussing for a more competitive group, and only if the space allows it. We settle the format in the quote."],
-      ["Can the setup be outdoors at a Boulder venue?", "Outdoor feasibility depends on site conditions, weather, power, and the selected equipment. We'll review your location and discuss a backup plan."],
-      ["Is there a walk-in indoor golf simulator near Boulder?", "No. Center Cut Golf Co does not operate a walk-in bay in Boulder. We bring the simulator to an indoor office, home, or event venue for the event and take it down afterward. Put the address on the quote form. We review the room before confirming, and we do not install or sell home simulators."],
+      ["Can the Boulder setup be outside?", "Sometimes. Outdoor use depends on level ground, overhead clearance, power, and weather. A hillside or open patio may need a different plan than a ballroom. Send photos and a backup location if you have one. We settle the outdoor plan in the quote."],
+      ["What golf games can guests play at a Boulder event?", "Guests can play a target challenge, a closest-to-the-pin turn, or a longest-drive contest when the space allows it. A mixed social reception usually fits a short target challenge. A longest-drive contest is only worth discussing for a more competitive group. Available games are confirmed in the quote."],
+      ["Is there a walk-in indoor golf simulator near Boulder?", "No. Center Cut Golf Co is not a walk-in in Boulder. We bring the simulator to an indoor office, home, or event venue for the event and take it down afterward. Put the address on the quote form. We review the room before confirming, and we do not install or sell home simulators."],
     ],
     nearby: ["broomfield", "longmont", "louisville", "westminster", "erie", "lafayette"],
     events: ["corporate-events", "weddings", "private-parties"],
@@ -435,7 +485,7 @@ export const locations: Location[] = [
     format: "A small birthday group could rotate through casual swings; a larger reception may benefit from a structured challenge to keep the line moving.",
     notes: [
       {
-        heading: "Longmont golf simulator rental for local events",
+        heading: "Longmont golf simulator rental for a party already planned",
         paragraphs: [
           [
             "A Longmont golf simulator rental is a mobile station at a gathering you are already hosting. Guests stay at the house, the reserved room, or the company event instead of driving to a fixed indoor bay. Center Cut Golf Co brings the simulator for the hours you name and takes it down afterward. Searches for golf simulator installation near me, or golf simulator installation in Longmont, often mean a system left in a house. That is not this service. We provide turnkey mobile event rentals, not permanent residential builds.",
@@ -447,14 +497,14 @@ export const locations: Location[] = [
             { href: "/events/weddings", label: "weddings" },
             ". A company gathering belongs with ",
             { href: "/events/corporate-events", label: "corporate events" },
-            ". Say when guests will actually play, because that window is what the quote is built around. The ",
+            ". Share the Longmont hours when guests will actually be at the station. The ",
             { href: "/events", label: "event guides" },
             " help if the format is still open.",
           ],
           [
             "Start on the ",
             { href: "/book", label: "quote form" },
-            " with the Longmont address, the date, the guest count, and whether the setup would be indoors or outside. Sending the form does not hold the date. The rental ends when the event ends, and the equipment leaves with us.",
+            " with the Longmont address, the date, the guest count, and whether the setup would be indoors or outside. We confirm a Longmont date after the site review. The rental ends when the event ends, and the equipment leaves with us.",
           ],
         ],
       },
@@ -509,7 +559,7 @@ export const locations: Location[] = [
     format: "Closest-to-the-pin is one possibility for a fundraiser, while an open-play format may fit a wedding reception.",
     notes: [
       {
-        heading: "Loveland golf simulator rental for local events",
+        heading: "Loveland golf simulator rental during a reception or party",
         paragraphs: [
           [
             "A Loveland golf simulator rental is a temporary mobile station at a reception, company party, or private gathering. Guests stay at the venue instead of driving to a separate indoor bay in another city. Center Cut Golf Co brings the equipment for the hours you name and packs it out afterward. Searches for golf simulator installation in Loveland often mean a system left in a house. That is not this service. We provide temporary mobile golf simulator event rentals, not permanent home installations.",
@@ -523,14 +573,14 @@ export const locations: Location[] = [
             { href: "/events/weddings", label: "weddings" },
             ". A skills station around a charity event belongs with ",
             { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
-            ". Say when guests will actually play, because that window is what the quote is built around.",
+            ". Put the Loveland play window on the request, because the quote follows the hours guests will use the station.",
           ],
           [
             "Start on the ",
             { href: "/book", label: "quote form" },
             " with the Loveland address, the date, the guest count, and whether the setup would be indoors or outside. The ",
             { href: "/events", label: "event guides" },
-            " help if the format is still open. Sending the form does not reserve the date.",
+            " help if the format is still open. A Loveland inquiry is not a booking until we confirm the date.",
           ],
         ],
       },
@@ -587,14 +637,14 @@ export const locations: Location[] = [
     format: "A quick target challenge can suit a corporate reception, while casual turns work for a family event.",
     notes: [
       {
-        heading: "Fort Collins golf simulator rental for local events",
+        heading: "Fort Collins golf simulator rental at the office or house",
         paragraphs: [
           [
             "A Fort Collins golf simulator rental is a mobile station at a gathering you are already hosting. Guests stay at the office, the house, or the reserved room instead of leaving for a separate golf outing. A ",
             { href: "/events/corporate-events", label: "corporate event" },
             " often wants short turns between remarks. A ",
             { href: "/events/private-parties", label: "private party" },
-            " can stay more casual. Say when people will actually play, because that window is what the quote is built around.",
+            " can stay more casual. Tell us the Fort Collins hours when people will take a turn, because that window is what the quote follows.",
           ],
           [
             "Old Town requests usually mean a private room, not the sidewalk. Harmony corridor offices need loading access and a waiting spot out of the swing. Campus-area gatherings near Colorado State University still need a room or yard the host controls. Start on the ",
@@ -693,15 +743,61 @@ export const locations: Location[] = [
     local: [
       "Wellington is a Larimer County town just north of Fort Collins, and it is the northern boundary of our service area. Gatherings here are often community celebrations, backyard parties, and private events rather than large convention programs. The mobile rental brings golf entertainment to the party location instead of asking guests to drive to a simulator business. We do not install a unit at the house, and we do not sell home simulators.",
       "Because Wellington is at the edge of the area we cover, the quote has to account for travel as well as the site. Please send the address, how the equipment would get in, power, the surface, and overhead clearance. A casual birthday game or a short target contest can work for mixed ages when the space is large enough. An outdoor plan needs a weather backup. We confirm availability and any travel terms before booking. There is no published price. Send the event through the quote form and we will review it.",
-      "A backyard at the north end of town and a community-room rental can both be reviewed, but only with the address and the carry-in path. Weekend dates should be sent early. Sending the form does not hold the calendar until we confirm it.",
+      "A backyard at the north end of town and a community-room rental can both be reviewed, but only with the address and the carry-in path. Weekend dates should be sent early. Guests may drive up from Fort Collins, Loveland, or Windsor. The quote still follows the Wellington street.",
     ],
     venue: "For a Wellington gathering, the mobile format can bring golf entertainment to an existing party or event location rather than requiring a trip to a golf facility.",
     planning: "Wellington is our northern service boundary. Please provide your exact address, available power, equipment access, surface conditions, and overhead clearance so travel and setup can be evaluated.",
     format: "A casual birthday game or short target competition can fit a family celebration and allow beginners to join.",
+    notes: [
+      {
+        heading: "Wellington golf simulator rental at the north edge of the service area",
+        paragraphs: [
+          [
+            "A Wellington golf simulator rental is a mobile station at a community celebration, backyard party, or other private event you are already hosting. Guests stay at the house or the reserved room instead of driving south for a separate indoor bay. Center Cut Golf Co brings the simulator for the hours you name and takes it down afterward. This is an event rental. It is not a walk-in facility, and it is not a home installation.",
+          ],
+          [
+            "A birthday, reunion, or backyard gathering belongs with ",
+            { href: "/events/private-parties", label: "private parties" },
+            ". A wedding cocktail hour or reception belongs with ",
+            { href: "/events/weddings", label: "wedding golf simulator rental" },
+            ". Tell us when Wellington guests will take turns. A family party often wants casual swings. A short target contest can work if the group wants something more structured.",
+          ],
+          [
+            "Start on the ",
+            { href: "/book", label: "quote form" },
+            " with the Wellington address, the date, the guest count, and whether the setup would be indoors or outside. Travel to the northern boundary is part of that review. We confirm a Wellington date after the site and the drive are checked.",
+          ],
+        ],
+      },
+      {
+        heading: "Leeper Center Community Room and backyard setups in Wellington",
+        paragraphs: [
+          [
+            "A host may already have booked the Leeper Center Community Room. That room is 1,440 sq ft, with a maximum occupancy of 90, and it includes a kitchen. It is not rentable on observed town holidays. We are not affiliated with the venue. Ask the town for permission to bring a third-party activity, check ceiling height, and send the reservation hours with the quote. We do not claim the simulator fits the Community Room. Setup and the party both have to fit the hours the host actually reserved.",
+          ],
+          [
+            "A Wellington backyard is a different review from a community-room rental. The yard needs a level surface, a path from the street, power, overhead clearance, and a weather backup. Wind on an open lot can change an outdoor plan. Name the indoor room if you have one, and send photos of the carry-in. A town park or a sidewalk is not a setup site unless the property has approved the equipment.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/fort-collins", label: "Fort Collins" },
+            ", ",
+            { href: "/locations/loveland", label: "Loveland" },
+            ", ",
+            { href: "/locations/windsor", label: "Windsor" },
+            ", or ",
+            { href: "/locations/greeley", label: "Greeley" },
+            ", use that city guide. Wellington is the northern stop on that Northern Colorado group. Put the venue street on the form so travel and setup are reviewed for that site.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Is Wellington far enough north that you still travel there?", "Wellington is included as the northern boundary, not beyond it. We will review the specific address, the drive, and the setup before confirming an event. Community celebrations, backyard parties, and other private events are the fit. Request a quote with the date and whether the setup is indoors or outside. Pricing includes whatever travel terms apply to that booking. We do not install or sell home golf simulators."],
       ["What belongs in a Wellington quote request?", "Send the exact address, power access, the surface, overhead clearance, and the path the equipment would take from the street. Add the guest count and the hours you want. A family party often works as casual turns. A short contest can work if you want something more structured. If the plan is outside, include a backup. We use that information to judge feasibility. Nothing is reserved until we confirm the site and the date."],
-      ["Is Wellington within your service area?", "Wellington is included as the northern boundary of our planned service area. Exact venue access, availability, travel terms, and setup feasibility will be confirmed with your quote."],
+      ["What should a Wellington host know about the Leeper Center Community Room?", "The Leeper Center Community Room is 1,440 sq ft, with a maximum occupancy of 90, and it has a kitchen. It is not rentable on observed town holidays. We are not affiliated with the venue. Get venue permission, check ceiling height, and send the reservation hours. We do not claim the simulator fits that room."],
+      ["Is there a walk-in golf simulator in Wellington?", "No. Center Cut Golf Co does not operate a walk-in bay in Wellington. We bring a mobile simulator to a community celebration, backyard party, or other private event and take it down afterward. Put the Wellington address on the quote form."],
+      ["Can a Wellington backyard party work if the weather turns?", "Name an indoor backup when you request the quote. An outdoor plan needs level ground, overhead clearance, power, and a note on wind. We review both the yard and the backup before confirming."],
     ],
     nearby: ["fort-collins", "loveland", "windsor", "greeley"],
     events: ["private-parties", "weddings"],
@@ -723,13 +819,15 @@ export const locations: Location[] = [
     format: "During a wedding cocktail hour, try a two-shot target challenge that guests can join before dinner. For a company reception, use a team score rather than requiring everyone to complete a round.",
     notes: [
       {
-        heading: "Parker golf simulator rental for local events",
+        heading: "Parker golf simulator rental for a reception or backyard party",
         paragraphs: [
           [
             "A Parker golf simulator rental is a mobile station at a gathering you are already hosting. People searching for a golf simulator near me in Parker usually want the activity at the party, not a separate stop across Douglas County. If the search was for indoor golf in Parker, or indoor golf near me, this is still an event rental. Center Cut Golf Co is not a walk-in facility. We bring the simulator for the hours you name and take it down afterward. This is not a permanent home installation, and it is not a system left in a garage after the party.",
           ],
           [
-            "A flexible multi-hour or hourly-style event rental follows the play window, not a published hourly rate. A backyard party can keep the station open while guests come and go. A company outing can use a shorter block around remarks or a meal. Tell us the hours, the guest flow, and the Parker address on the ",
+            "A flexible multi-hour rental follows the play window, not a published hourly rate. A backyard party can keep the station open while guests come and go. A company outing can use a shorter block around remarks or a meal. For that shorter window, see the ",
+            { href: "/", label: "hourly golf simulator rental" },
+            " notes on the home page. Tell us the hours, the guest flow, and the Parker address on the ",
             { href: "/book", label: "quote form" },
             ". The price is prepared for that event. This page does not list a rate.",
           ],
@@ -740,7 +838,7 @@ export const locations: Location[] = [
             { href: "/events/corporate-events", label: "corporate events" },
             ". A wedding cocktail hour belongs with ",
             { href: "/events/weddings", label: "weddings" },
-            ". Say when guests will actually play, because that window is what the quote is built around. A short hourly-style block can cover a cocktail hour. A longer multi-hour rental can stay up through a neighborhood open house. Either way, setup and teardown sit inside the hours the host actually controls.",
+            ". Name the Parker hours guests will use the station. A short block can cover a cocktail hour. A longer multi-hour rental can stay up through a neighborhood open house. Either way, setup and teardown sit inside the hours the host actually controls.",
           ],
         ],
       },
@@ -844,7 +942,7 @@ export const locations: Location[] = [
     format: "Run a team target competition during the social portion of a conference. Guests can take turns between sessions without committing to a full simulated round.",
     notes: [
       {
-        heading: "Lone Tree golf simulator rental for local events",
+        heading: "Lone Tree golf simulator rental for meetings and receptions",
         paragraphs: [
           [
             "A golf simulator rental in Lone Tree is a mobile station at a gathering you are already hosting. People searching for indoor golf in Lone Tree, or for a golf simulator Lone Tree CO, are often looking for a bay they can walk into. Center Cut Golf Co is not a walk-in facility. We bring the simulator to the event and take it down when the rental ends. This is a mobile rental, not a home installation, and it is not equipment for sale.",
@@ -858,14 +956,14 @@ export const locations: Location[] = [
             { href: "/events/weddings", label: "weddings" },
             ". A skills station at a charity outing or company golf day belongs with ",
             { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
-            ". Say when guests will actually play, because that window is what the quote is built around.",
+            ". Share the Lone Tree social window, because the quote follows the hours the station is open.",
           ],
           [
             "Start on the ",
             { href: "/book", label: "quote form" },
             " with the Lone Tree address, the date, the guest count, and whether the setup would be indoors or outside. The ",
             { href: "/events", label: "event guides" },
-            " help if the format is still open. Sending the form does not reserve the date.",
+            " help if the format is still open. A Lone Tree date is confirmed after we review the room.",
           ],
         ],
       },
@@ -922,7 +1020,7 @@ export const locations: Location[] = [
     format: "A short accuracy challenge can work at a company picnic where families take part in several activities. Offer a separate spectator area and keep the queue away from food service.",
     notes: [
       {
-        heading: "Centennial golf simulator rental for local events",
+        heading: "Centennial golf simulator rental for picnics and campus events",
         paragraphs: [
           [
             "A golf simulator rental in Centennial is a mobile station at a gathering you are already hosting. People searching for indoor golf in Centennial, or for a golf simulator Centennial CO, are often looking for a bay they can walk into. Center Cut Golf Co is not a walk-in facility. We bring the simulator to the event and take it down when the rental ends. This is a mobile rental, not a home installation, and it is not equipment for sale.",
@@ -934,14 +1032,14 @@ export const locations: Location[] = [
             { href: "/events/private-parties", label: "private parties" },
             ". A skills station at a community fundraiser or a charity golf day belongs with ",
             { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
-            ". Say when guests will actually play, because that window is what the quote is built around.",
+            ". Tell us when Centennial guests will visit the station, because that window is what the quote uses.",
           ],
           [
             "Start on the ",
             { href: "/book", label: "quote form" },
             " with the Centennial address, the date, the guest count, and whether the setup would be indoors or outside. The ",
             { href: "/events", label: "event guides" },
-            " help if the format is still open. Sending the form does not reserve the date.",
+            " help if the format is still open. We confirm a Centennial booking after the site and the date are reviewed.",
           ],
         ],
       },
@@ -989,14 +1087,65 @@ export const locations: Location[] = [
     local: [
       "Littleton is the Arapahoe County seat in the southwest metro, and the city's boundaries also reach into Jefferson and Douglas counties. Historic downtown, garden venues, and indoor event rooms are part of the mix for weddings, milestone parties, and nonprofit gatherings. The rental comes to the event space and leaves with us. We do not install or sell home simulators.",
       "An outdoor plan needs an activity zone that stays off landscaped beds and main walkways, plus a sheltered backup if the weather turns. Ask the venue about load-in, surface protection, and power. Relaxed target play can come before a reception. A nonprofit may want a separately scheduled closest-to-the-pin contest with rules that are clear to guests. Describe the surface and the backup location on the quote form. We assess the Littleton site, travel, and the date, then send a price for that event only.",
+      "A downtown Littleton room, a garden site, and a neighborhood house are different carry-ins. Downtown often means street parking and a reserved indoor room. A garden plan needs a defined activity zone and a sheltered backup. Guests may drive from Highlands Ranch, Englewood, or Centennial. The quote still follows the Littleton street.",
     ],
     venue: "Hudson Gardens in Littleton offers indoor and outdoor event settings and requires advance permission for organized events. For a garden reception or other Littleton venue, discuss simulator placement directly with the event team; we are not affiliated with the venue.",
     planning: "Plan an activity zone that avoids landscaped beds and primary walkways. Ask about load-in paths, floor or lawn protection and a sheltered alternative if weather makes the outdoor plan unsuitable.",
     format: "For an anniversary or wedding, use relaxed target play before the main reception. For a nonprofit event, consider a separately scheduled closest-to-the-pin contest with clear entry rules.",
+    notes: [
+      {
+        heading: "Littleton golf simulator rental for garden, downtown, and neighborhood events",
+        paragraphs: [
+          [
+            "A Littleton golf simulator rental is a mobile station at a wedding, milestone party, or nonprofit gathering you are already hosting. Guests stay at the garden, the downtown room, or the house instead of leaving for a separate indoor bay. Center Cut Golf Co brings the simulator for the hours you name and takes it down afterward. This is an event rental, not a walk-in facility and not a home installation.",
+          ],
+          [
+            "A cocktail hour or reception belongs with ",
+            { href: "/events/weddings", label: "wedding golf simulator rental" },
+            ". A birthday or family celebration belongs with ",
+            { href: "/events/private-parties", label: "private parties" },
+            ". A closest-to-the-pin contest at a nonprofit gathering belongs with ",
+            { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
+            ". Tell us when Littleton guests will take turns, because that window is what the quote follows.",
+          ],
+          [
+            "Start on the ",
+            { href: "/book", label: "quote form" },
+            " with the Littleton address, the date, the guest count, and whether the setup would be indoors or outside. The ",
+            { href: "/events", label: "event guides" },
+            " help if the format is still open. We confirm a Littleton date after the site is reviewed.",
+          ],
+        ],
+      },
+      {
+        heading: "Hudson Gardens and Buck Recreation Center notes for Littleton hosts",
+        paragraphs: [
+          [
+            "A host may already have booked Hudson Gardens. It is a 30-acre site. The Inn is a historic log cabin built in 1941 and holds 175 guests year-round. The Bloom Room has roll-up walls and holds 150 guests year-round. The Pavilion can be open-air or enclosed, holds 150, and is available February 1 through August 31. Organized events need prior permission. We are not affiliated with Hudson Gardens. Get that permission, check ceiling height in the room you reserved, and send the venue notes with the quote. We do not claim the simulator fits the Inn, the Bloom Room, or the Pavilion.",
+          ],
+          [
+            "Buck Recreation Center, at 2004 Powers Ave, rents multipurpose rooms of about 780 to 960 sq ft. Setup and cleanup must fit inside the reserved time. We are not affiliated with Buck Recreation Center. Ask the district for permission, check ceiling height, and send the room and the reservation hours. Room size is not a promise that a swing fits.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/highlands-ranch", label: "Highlands Ranch" },
+            ", ",
+            { href: "/locations/englewood", label: "Englewood" },
+            ", ",
+            { href: "/locations/centennial", label: "Centennial" },
+            ", or ",
+            { href: "/locations/denver", label: "Denver" },
+            ", use that city guide. Littleton sits among those south and southwest metro communities. Put the venue street on the form so travel and setup are reviewed for that site.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you travel to Littleton weddings and nonprofit events?", "Yes. Littleton is inside our southwest metro service area. We bring a mobile simulator to weddings, milestone parties, and fundraisers. Booking starts with the quote form. Include the date, address, guest count, and whether you are planning indoors or outside. The quote states the price and any travel terms. Home simulator installation and sales are not offered."],
       ["What if the Littleton event is in a garden?", "Send the surface, overhead clearance, power, load-in path, and a sheltered backup. We still have to decide if the site is safe and level enough. Stay off planted beds and the main walking routes. Relaxed target play can fit the hour before a reception. A contest for a nonprofit should be scheduled on its own so the rules are obvious. We confirm those details before booking."],
-      ["What if the Littleton venue is outdoors?", "Provide the surface, overhead clearance, power and backup location. We will assess weather and site suitability before confirming."],
+      ["What should a Littleton host send if the event is at Hudson Gardens?", "Hudson Gardens is a 30-acre site. The Inn holds 175 and the Bloom Room holds 150, both year-round. The Pavilion holds 150 and is available February 1 through August 31. Organized events need prior permission. We are not affiliated with the venue. Get that permission, check ceiling height, and send the reserved space with the quote. We do not claim the simulator fits a specific Hudson Gardens room."],
+      ["Can a Buck Recreation Center room in Littleton host the rental?", "Possibly, after the district approves the activity. Buck Recreation Center, at 2004 Powers Ave, rents multipurpose rooms of about 780 to 960 sq ft, and setup and cleanup must fit inside the reserved time. We are not affiliated with the venue. Check ceiling height and send the room notes. We do not claim the simulator fits those rooms."],
+      ["Is there a walk-in golf simulator in Littleton?", "No. Center Cut Golf Co does not operate a walk-in bay in Littleton. We bring a mobile simulator to a wedding, milestone party, or nonprofit event and take it down afterward. Put the Littleton address on the quote form."],
     ],
     nearby: ["highlands-ranch", "lakewood", "centennial", "lone-tree", "denver", "englewood"],
     events: ["weddings", "tournaments-fundraisers", "private-parties"],
@@ -1018,7 +1167,7 @@ export const locations: Location[] = [
     format: "A skills station with a simple leaderboard can complement a community fundraiser, while a casual target game fits a smaller private celebration.",
     notes: [
       {
-        heading: "Lakewood golf simulator rental for local events",
+        heading: "Lakewood golf simulator rental for receptions and fundraisers",
         paragraphs: [
           [
             "A Lakewood golf simulator rental is a mobile station at a gathering you are already hosting. Guests stay at the reserved room, the office, or the house instead of driving to a fixed indoor bay. Center Cut Golf Co brings the simulator for the hours you name and takes it down afterward. Searches for golf simulator installation in Lakewood often mean a system left in a house. That is not this service. We provide turnkey mobile event rentals, not permanent residential builds.",
@@ -1030,14 +1179,14 @@ export const locations: Location[] = [
             { href: "/events/corporate-events", label: "corporate events" },
             ". A skills station at a community fundraiser belongs with ",
             { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
-            ". Say when guests will actually play, because that window is what the quote is built around. The ",
+            ". Put the Lakewood play hours on the request, because the quote follows that window. The ",
             { href: "/events", label: "event guides" },
             " help if the format is still open.",
           ],
           [
             "Start on the ",
             { href: "/book", label: "quote form" },
-            " with the Lakewood address, the date, the guest count, and whether the setup would be indoors or outside. Sending the form does not hold the date. The rental ends when the event ends, and the equipment leaves with us. A Foothills patio can still be reviewed when the ground is level and a weather backup is named.",
+            " with the Lakewood address, the date, the guest count, and whether the setup would be indoors or outside. A Lakewood request is reviewed before the date is held. The rental ends when the event ends, and the equipment leaves with us. A Foothills patio can still be reviewed when the ground is level and a weather backup is named.",
           ],
         ],
       },
@@ -1067,7 +1216,7 @@ export const locations: Location[] = [
     faqs: [
       ["Do you cover Lakewood receptions and fundraisers?", "Yes. Lakewood is in the west metro, inside our service area. We travel to the venue for the event. Use the quote form with the date, address, indoor or outdoor plan, and guest count. We confirm setup and availability in the quote and price the event then. We do not install or sell home golf simulators."],
       ["What should I check before a Lakewood public event?", "Send the written notes you already have on power, floor or turf protection, and crowd flow. Indoor rooms need the same honesty about furniture: measure the open floor after the banquet layout, and note the door and the load-in path. A leaderboard station can fit a fundraiser. A smaller party may only need casual play. We evaluate those constraints before we offer a quote."],
-      ["What should I check for a Lakewood public event?", "Send the power plan, the floor or turf surface, and how guests will move through the space. Written notes from the organizer help us evaluate the site with the rest of the quote."],
+      ["Can a Lakewood fundraiser use a short skills station?", "Yes, when the schedule has a clear window and the room still leaves a safe swing after tables are set. A simple leaderboard can sit beside the rest of the program. Tell us the guest count, the hours, and whether people will play or only watch. We confirm games and staffing in the quote."],
       ["Do you install a golf simulator in a Lakewood home?", "No. Center Cut Golf Co provides mobile golf simulator event rentals in Lakewood. We set up for the gathering, run the station for the hours you name, and take the equipment away afterward. A permanent home installation is a different service, and we do not offer it. Put the event address, the date, and the indoor or outdoor plan on the quote form."],
       ["Can a Belmar or Green Mountain event host the rental?", "Yes, when the host has a room, garage, or yard with room for a swing and a few people waiting. A Belmar reception needs the reserved room, not the plaza. A Green Mountain, Applewood, or Foothills house can be reviewed with photos of the path from the street. Name the actual site on the quote form so travel and setup match that exact door."],
     ],
@@ -1092,7 +1241,7 @@ export const locations: Location[] = [
     format: "Use a short accuracy contest with age-appropriate participation. An adult gathering can use a separate, still simple, format. Avoid a full-round format when families are moving among activities.",
     notes: [
       {
-        heading: "Arvada golf simulator rental for local events",
+        heading: "Arvada golf simulator rental for family and school events",
         paragraphs: [
           [
             "A golf simulator rental in Arvada is a mobile station at a gathering you are already hosting. People searching for indoor golf in Arvada, or for a golf simulator Arvada CO, are often looking for a bay they can walk into. Center Cut Golf Co is not a walk-in facility. We bring the simulator to the event and take it down when the rental ends. This is a mobile rental, not a home installation, and it is not equipment for sale.",
@@ -1104,14 +1253,14 @@ export const locations: Location[] = [
             { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
             ". A company gathering belongs with ",
             { href: "/events/corporate-events", label: "corporate events" },
-            ". Say when guests will actually play, because that window is what the quote is built around.",
+            ". Share the Arvada hours when families or coworkers will take turns.",
           ],
           [
             "Start on the ",
             { href: "/book", label: "quote form" },
             " with the Arvada address, the date, the guest count, and whether the setup would be indoors or outside. The ",
             { href: "/events", label: "event guides" },
-            " help if the format is still open. Sending the form does not reserve the date.",
+            " help if the format is still open. An Arvada date is confirmed after the space is reviewed.",
           ],
         ],
       },
@@ -1159,14 +1308,65 @@ export const locations: Location[] = [
     local: [
       "Westminster straddles Adams and Jefferson counties along the U.S. 36 corridor between Denver and Boulder. Hotels, offices, and neighborhoods draw people from both directions, so an activity at the event site can be easier than adding another stop. We bring a mobile simulator for the social part of the event and remove it afterward. Staff appreciation gatherings and hotel meeting socials can use a short station. We do not install home simulators and we do not sell them.",
       "Tell us whether you are looking at a ballroom, a meeting room, or a courtyard, and send a floor plan that shows the banquet layout plus the vendor entrance and access hours. A department-versus-department target game, with short turns, lets late arrivals join. Guests who do not want to play should have room to watch or to skip it entirely. Put the schedule and group size on the quote form. We confirm Westminster travel, the space, and availability, and we price that event rather than pointing at a package rate.",
+      "A U.S. 36 hotel, an office meeting room, and a neighborhood house are different Westminster stops. Hotel plans usually need the vendor entrance and the hours the room is free. An office needs the load-in path. Guests may drive from Broomfield, Arvada, or Denver. The quote still follows the Westminster street.",
     ],
     venue: "For a Westminster gathering along the US 36 corridor, meeting attendees may be coming from both Denver and Boulder. A simulator at the event site can provide an optional activity without adding a separate stop to the itinerary.",
     planning: "For hotel or office events, identify whether the proposed space is a ballroom, meeting room or outdoor courtyard. Obtain a floor plan with the banquet layout and confirm the vendor entrance and access hours.",
     format: "Try a department-versus-department target game at a staff appreciation social, with short turns and a shared scoreboard so late arrivals can participate.",
+    notes: [
+      {
+        heading: "Westminster golf simulator rental for staff events and meeting socials",
+        paragraphs: [
+          [
+            "A Westminster golf simulator rental is a mobile station at a staff appreciation event, a hotel meeting social, or another gathering you are already hosting. Guests stay at the ballroom, the meeting room, or the office instead of leaving for a separate indoor bay. Center Cut Golf Co brings the simulator for the hours you name and takes it down afterward. This is an event rental, not a walk-in facility and not a home installation.",
+          ],
+          [
+            "A staff appreciation event or company social belongs with ",
+            { href: "/events/corporate-events", label: "corporate events" },
+            ". A birthday or family gathering belongs with ",
+            { href: "/events/private-parties", label: "private parties" },
+            ". A conference break belongs with ",
+            { href: "/events/conferences-trade-shows", label: "trade show golf simulator rental" },
+            ". Tell us when Westminster guests will take turns. Short turns let late arrivals join without turning the social into a full round.",
+          ],
+          [
+            "Start on the ",
+            { href: "/book", label: "quote form" },
+            " with the Westminster address, the date, the guest count, and whether the setup would be indoors or outside. The ",
+            { href: "/events", label: "event guides" },
+            " help if the format is still open. We confirm a Westminster date after the room and the load-in are reviewed.",
+          ],
+        ],
+      },
+      {
+        heading: "The MAC Grand Ballroom and other Westminster meeting rooms",
+        paragraphs: [
+          [
+            "A host may already have booked The MAC Grand Ballroom. That room is 5,000 sq ft and can host up to 250 guests. Setup and teardown are included by the venue, and outside catering is welcome. We are not affiliated with The MAC. Ask for permission to bring a third-party activity, check ceiling height, and send the floor plan with the quote. We do not claim the simulator fits the Grand Ballroom. Venue setup help is not the same as approval for a golf station.",
+          ],
+          [
+            "Other Westminster hotel or office rooms still need the same notes: the assigned space, the vendor entrance, the hours the room is free, and a floor plan after tables are set. A courtyard can be reviewed when the ground is level, overhead clearance and power are workable, and a weather backup is named. A public plaza or a hotel lobby is not a setup site unless the property has approved the equipment.",
+          ],
+          [
+            "If the address is in ",
+            { href: "/locations/broomfield", label: "Broomfield" },
+            ", ",
+            { href: "/locations/arvada", label: "Arvada" },
+            ", ",
+            { href: "/locations/denver", label: "Denver" },
+            ", or ",
+            { href: "/locations/thornton", label: "Thornton" },
+            ", use that city guide. Westminster sits among those northwest metro communities. Put the venue street on the form so travel and setup are reviewed for that site.",
+          ],
+        ],
+      },
+    ],
     faqs: [
       ["Do you travel to Westminster hotels and offices?", "Yes. Westminster is between Denver and Boulder and is inside our service area. We set up at the event site for staff appreciation events, meeting socials, and similar gatherings, then leave. Start with the quote form: date, venue address, indoor or outdoor space, and guest count. A request is not a hold on the calendar. We review load-in and the room first. The quote includes the price and any travel terms. Home installation and simulator sales are not part of the business."],
       ["How can a Westminster event keep golf optional?", "Choose a short, beginner-friendly format and leave physical room for people who only want to watch. A team target game with brief turns lets late arrivals join without a long commitment. Tell us the agenda and the group size so the activity matches the time you actually have, whether that is a ballroom, a meeting room, or a courtyard. Send the floor plan with the quote request. We will say if the layout leaves a safe swing."],
-      ["How can a Westminster event keep golf optional for non-golfers?", "Choose a short, beginner-oriented format and leave room for people who only want to watch. Share the event schedule and group size so the proposed activity can be matched to the available time."],
+      ["What should a Westminster host check if the gathering is at The MAC Grand Ballroom?", "The MAC Grand Ballroom is 5,000 sq ft and can host up to 250 guests. The venue includes setup and teardown, and outside catering is welcome. We are not affiliated with The MAC. Ask for permission to bring a third-party activity, check ceiling height, and send the floor plan with the quote. We do not claim the simulator fits that ballroom."],
+      ["Is there a walk-in golf simulator in Westminster?", "No. Center Cut Golf Co does not operate a walk-in bay in Westminster. We bring a mobile simulator to a staff event, hotel social, or private gathering and take it down afterward. Put the Westminster address on the quote form."],
+      ["What should a Westminster host send for a hotel or office social?", "Send the date, the street, the guest count, the hours, and a floor plan that shows the banquet layout. Say whether the space is a ballroom, a meeting room, or a courtyard, and include the vendor entrance and access hours. Space, power, access, and price are confirmed in the quote."],
     ],
     nearby: ["broomfield", "arvada", "denver", "boulder", "northglenn", "thornton"],
     events: ["corporate-events", "private-parties", "conferences-trade-shows"],
@@ -1212,7 +1412,7 @@ export const locations: Location[] = [
     format: "For a golf-themed fundraiser, schedule a short target competition before or after the main event. At a neighborhood celebration, offer casual turns so guests can move freely between activities.",
     notes: [
       {
-        heading: "Windsor golf simulator rental for local events",
+        heading: "Windsor golf simulator rental for neighborhood and golf events",
         paragraphs: [
           [
             "Golf simulator rentals in Windsor, CO are a mobile station at a gathering you are already hosting. Guests stay at the house, the clubhouse, or the reserved room instead of driving to Fort Collins or Greeley. Center Cut Golf Co brings the equipment for the hours you name and packs it out afterward. This is an event rental, not a home installation and not a walk-in bay.",
@@ -1226,14 +1426,14 @@ export const locations: Location[] = [
             { href: "/events/tournaments-fundraisers", label: "tournaments and fundraisers" },
             ". A wedding cocktail hour belongs with ",
             { href: "/events/weddings", label: "wedding golf simulator rental" },
-            ". Say when guests will actually play, because that window is what the quote is built around.",
+            ". Name the Windsor hours guests will use the station, because the quote follows that window.",
           ],
           [
             "Start on the ",
             { href: "/book", label: "quote form" },
             " with the Windsor address, the date, the guest count, and whether the setup would be indoors or outside. The ",
             { href: "/events", label: "event guides" },
-            " help if the format is still open. Sending the form does not reserve the date.",
+            " help if the format is still open. A Windsor request is confirmed after travel and the site are reviewed.",
           ],
         ],
       },
@@ -1399,7 +1599,7 @@ export const locations: Location[] = [
     format: "A family party can keep casual turns so children and adults share a short station. A fundraiser can use a timed target contest if the schedule has a clear window for it.",
     notes: [
       {
-        heading: "Brighton golf simulator rental for local events",
+        heading: "Brighton golf simulator rental for family and company gatherings",
         paragraphs: [
           [
             "A Brighton golf simulator rental is a mobile station at a gathering you are already hosting. Guests stay at the house, the rented room, or the company event instead of driving to a fixed indoor bay. Center Cut Golf Co brings the simulator for the hours you name and takes it down afterward. This is not a walk-in venue, and it is not a home installation.",
@@ -1409,14 +1609,14 @@ export const locations: Location[] = [
             { href: "/events/private-parties", label: "private parties" },
             ". A team gathering or company event belongs with ",
             { href: "/events/corporate-events", label: "corporate events" },
-            ". A community fundraiser can use a short skills station when the schedule has a clear window. Say when guests will actually play, because that window is what the quote is built around.",
+            ". A community fundraiser can use a short skills station when the schedule has a clear window. Tell us the Brighton hours guests will be at the station.",
           ],
           [
             "Start on the ",
             { href: "/book", label: "quote form" },
             " with the Brighton address, the date, the guest count, and whether the setup would be indoors or outside. The ",
             { href: "/events", label: "event guides" },
-            " help if the format is still open. Sending the form does not hold the date.",
+            " help if the format is still open. A Brighton date is confirmed after the drive and the site are reviewed.",
           ],
         ],
       },
@@ -1903,7 +2103,7 @@ function pageCopyWords(item: Location, items: readonly Location[]) {
     `${item.city} event FAQ`,
     ...item.faqs.flat(),
     "Nearby service areas",
-    `From ${item.city}, these are the closest communities that already have their own service guide. Center Cut Golf Co travels to the venue, and each quote confirms the trip, the space, and availability.`,
+    "We also travel to these nearby communities. Open the matching city guide when the event is there. Center Cut Golf Co travels to the venue, and each quote confirms the trip, the space, and availability.",
     ...nearbyNames,
     "Event guides",
     ...eventNames,
@@ -1930,14 +2130,14 @@ function assertLocations(items: readonly Location[]) {
       const words = uniqueCopy(item).split(/\s+/).filter(Boolean).length;
       if (words < 1000) throw new Error(`${item.slug} unique copy is ${words} words`);
     }
-    const expectedFaqs = item.slug === "denver" || item.slug === "fort-collins" ? 6 : item.slug === "highlands-ranch" || item.slug === "brighton" || item.slug === "loveland" || item.slug === "aurora" || item.slug === "parker" || item.slug === "lakewood" || item.slug === "longmont" || item.slug === "windsor" || item.slug === "castle-rock" || item.slug === "lone-tree" || item.slug === "centennial" || item.slug === "arvada" || item.slug === "golden" ? 5 : item.slug === "boulder" ? 4 : 3;
+    const expectedFaqs = item.slug === "denver" || item.slug === "fort-collins" ? 6 : item.slug === "highlands-ranch" || item.slug === "brighton" || item.slug === "loveland" || item.slug === "aurora" || item.slug === "parker" || item.slug === "lakewood" || item.slug === "longmont" || item.slug === "windsor" || item.slug === "castle-rock" || item.slug === "lone-tree" || item.slug === "centennial" || item.slug === "arvada" || item.slug === "golden" || item.slug === "littleton" || item.slug === "wellington" || item.slug === "broomfield" || item.slug === "westminster" ? 5 : item.slug === "boulder" ? 4 : 3;
     if (item.faqs.length !== expectedFaqs) throw new Error(`${item.slug} needs ${expectedFaqs} FAQs`);
     for (const note of item.notes ?? []) {
       for (const part of note.paragraphs.flat()) {
         if (typeof part === "string") continue;
         const city = part.href.match(/^\/locations\/([a-z0-9-]+)$/);
         const event = part.href.match(/^\/events\/([a-z0-9-]+)$/);
-        if (part.href === "/book" || part.href === "/events" || part.href === "/faq") continue;
+        if (part.href === "/book" || part.href === "/events" || part.href === "/faq" || part.href === "/") continue;
         if (city && slugs.has(city[1])) continue;
         if (event && liveEventSlugs.has(event[1])) continue;
         throw new Error(`${item.slug} note links a page that is not live: ${part.href}`);
@@ -1955,7 +2155,7 @@ function assertLocations(items: readonly Location[]) {
         if (!copy.includes(phrase)) throw new Error(`denver is missing “${phrase}”`);
       }
       const hrefs = new Set(noteLinks(item).map(part => part.href));
-      for (const href of ["/book", "/events", "/events/corporate-events", "/events/conferences-trade-shows", "/events/private-parties", "/events/weddings", "/events/tournaments-fundraisers", "/locations/lakewood", "/locations/aurora", "/locations/englewood", "/locations/westminster"]) {
+      for (const href of ["/", "/book", "/events", "/events/corporate-events", "/events/conferences-trade-shows", "/events/private-parties", "/events/weddings", "/events/tournaments-fundraisers", "/locations/lakewood", "/locations/aurora", "/locations/englewood", "/locations/westminster"]) {
         if (!hrefs.has(href)) throw new Error(`denver note is missing ${href}`);
       }
     }
@@ -1965,7 +2165,9 @@ function assertLocations(items: readonly Location[]) {
         throw new Error("boulder note is missing");
       }
       const words = noteWords(note);
-      if (words < 150 || words > 250) throw new Error(`boulder note is ${words} words`);
+      if (words < 180 || words > 320) throw new Error(`boulder note is ${words} words`);
+      const copy = [uniqueCopy(item), note.heading, ...note.paragraphs.map(richWords)].join(" ");
+      if ((copy.match(/not a walk-in/g) ?? []).length !== 2) throw new Error("boulder should say not a walk-in once in the body and once in the FAQ");
       const hrefs = new Set(noteLinks(item).map(part => part.href));
       if (!hrefs.has("/book") || !hrefs.has("/events")) throw new Error("boulder note needs /book and /events");
     }
@@ -1973,7 +2175,7 @@ function assertLocations(items: readonly Location[]) {
       const words = pageCopyWords(item, items);
       if (words < 1100 || words > 1250) throw new Error(`fort-collins page is ${words} words`);
       const headings = (item.notes ?? []).map(note => note.heading);
-      if (headings.join("|") !== "Fort Collins golf simulator rental for local events|Indoor and covered outdoor setups in Fort Collins|Nearby Northern Colorado cities and event length") {
+      if (headings.join("|") !== "Fort Collins golf simulator rental at the office or house|Indoor and covered outdoor setups in Fort Collins|Nearby Northern Colorado cities and event length") {
         throw new Error(`fort-collins notes changed: ${headings.join("|")}`);
       }
       const hrefs = new Set(noteLinks(item).map(part => part.href));
@@ -1996,7 +2198,7 @@ function assertLocations(items: readonly Location[]) {
       const words = pageCopyWords(item, items);
       if (words < 1150 || words > 1250) throw new Error(`brighton page is ${words} words`);
       const headings = (item.notes ?? []).map(note => note.heading);
-      if (headings.join("|") !== "Brighton golf simulator rental for local events|Mobile event setups across Brighton") {
+      if (headings.join("|") !== "Brighton golf simulator rental for family and company gatherings|Mobile event setups across Brighton") {
         throw new Error(`brighton notes changed: ${headings.join("|")}`);
       }
       const hrefs = new Set(noteLinks(item).map(part => part.href));
@@ -2008,7 +2210,7 @@ function assertLocations(items: readonly Location[]) {
       const words = pageCopyWords(item, items);
       if (words < 1150 || words > 1250) throw new Error(`loveland page is ${words} words`);
       const headings = (item.notes ?? []).map(note => note.heading);
-      if (headings.join("|") !== "Loveland golf simulator rental for local events|Centerra, downtown, and west Loveland event setups") {
+      if (headings.join("|") !== "Loveland golf simulator rental during a reception or party|Centerra, downtown, and west Loveland event setups") {
         throw new Error(`loveland notes changed: ${headings.join("|")}`);
       }
       const hrefs = new Set(noteLinks(item).map(part => part.href));
@@ -2032,11 +2234,11 @@ function assertLocations(items: readonly Location[]) {
       const words = pageCopyWords(item, items);
       if (words < 1150 || words > 1250) throw new Error(`parker page is ${words} words`);
       const headings = (item.notes ?? []).map(note => note.heading);
-      if (headings.join("|") !== "Parker golf simulator rental for local events|Old Town, neighborhood, and backyard setups in Parker") {
+      if (headings.join("|") !== "Parker golf simulator rental for a reception or backyard party|Old Town, neighborhood, and backyard setups in Parker") {
         throw new Error(`parker notes changed: ${headings.join("|")}`);
       }
       const hrefs = new Set(noteLinks(item).map(part => part.href));
-      for (const href of ["/book", "/events/private-parties", "/events/corporate-events", "/locations/castle-rock", "/locations/castle-pines", "/locations/lone-tree", "/locations/highlands-ranch", "/locations/centennial", "/locations/aurora"]) {
+      for (const href of ["/", "/book", "/events/private-parties", "/events/corporate-events", "/locations/castle-rock", "/locations/castle-pines", "/locations/lone-tree", "/locations/highlands-ranch", "/locations/centennial", "/locations/aurora"]) {
         if (!hrefs.has(href)) throw new Error(`parker note is missing ${href}`);
       }
     }
@@ -2044,7 +2246,7 @@ function assertLocations(items: readonly Location[]) {
       const words = pageCopyWords(item, items);
       if (words < 1150 || words > 1250) throw new Error(`lakewood page is ${words} words`);
       const headings = (item.notes ?? []).map(note => note.heading);
-      if (headings.join("|") !== "Lakewood golf simulator rental for local events|Belmar, Green Mountain, and west metro event setups") {
+      if (headings.join("|") !== "Lakewood golf simulator rental for receptions and fundraisers|Belmar, Green Mountain, and west metro event setups") {
         throw new Error(`lakewood notes changed: ${headings.join("|")}`);
       }
       const hrefs = new Set(noteLinks(item).map(part => part.href));
@@ -2056,7 +2258,7 @@ function assertLocations(items: readonly Location[]) {
       const words = pageCopyWords(item, items);
       if (words < 1150 || words > 1250) throw new Error(`longmont page is ${words} words`);
       const headings = (item.notes ?? []).map(note => note.heading);
-      if (headings.join("|") !== "Longmont golf simulator rental for local events|Downtown, Prospect, and backyard setups in Longmont") {
+      if (headings.join("|") !== "Longmont golf simulator rental for a party already planned|Downtown, Prospect, and backyard setups in Longmont") {
         throw new Error(`longmont notes changed: ${headings.join("|")}`);
       }
       const hrefs = new Set(noteLinks(item).map(part => part.href));
@@ -2068,7 +2270,7 @@ function assertLocations(items: readonly Location[]) {
       const words = pageCopyWords(item, items);
       if (words < 1050 || words > 1250) throw new Error(`windsor page is ${words} words`);
       const headings = (item.notes ?? []).map(note => note.heading);
-      if (headings.join("|") !== "Windsor golf simulator rental for local events|Downtown, Windsor Lake, Water Valley, and nearby towns") {
+      if (headings.join("|") !== "Windsor golf simulator rental for neighborhood and golf events|Downtown, Windsor Lake, Water Valley, and nearby towns") {
         throw new Error(`windsor notes changed: ${headings.join("|")}`);
       }
       const hrefs = new Set(noteLinks(item).map(part => part.href));
@@ -2089,7 +2291,7 @@ function assertLocations(items: readonly Location[]) {
       const words = pageCopyWords(item, items);
       if (words < 1050 || words > 1250) throw new Error(`castle-rock page is ${words} words`);
       const headings = (item.notes ?? []).map(note => note.heading);
-      if (headings.join("|") !== "Castle Rock golf simulator rental for local events|Indoor golf searches, downtown rooms, and neighborhood setups") {
+      if (headings.join("|") !== "Castle Rock golf simulator rental at the gathering|Indoor golf searches, downtown rooms, and neighborhood setups") {
         throw new Error(`castle-rock notes changed: ${headings.join("|")}`);
       }
       const hrefs = new Set(noteLinks(item).map(part => part.href));
@@ -2097,8 +2299,12 @@ function assertLocations(items: readonly Location[]) {
         if (!hrefs.has(href)) throw new Error(`castle-rock note is missing ${href}`);
       }
     }
-    if (item.slug !== "denver" && item.slug !== "boulder" && item.slug !== "fort-collins" && item.slug !== "highlands-ranch" && item.slug !== "brighton" && item.slug !== "loveland" && item.slug !== "aurora" && item.slug !== "parker" && item.slug !== "lakewood" && item.slug !== "longmont" && item.slug !== "windsor" && item.slug !== "castle-rock" && item.slug !== "mead" && item.slug !== "severance" && item.slug !== "timnath" && item.slug !== "lone-tree" && item.slug !== "centennial" && item.slug !== "arvada" && item.slug !== "golden" && item.notes) {
+    if (item.slug !== "denver" && item.slug !== "boulder" && item.slug !== "fort-collins" && item.slug !== "highlands-ranch" && item.slug !== "brighton" && item.slug !== "loveland" && item.slug !== "aurora" && item.slug !== "parker" && item.slug !== "lakewood" && item.slug !== "longmont" && item.slug !== "windsor" && item.slug !== "castle-rock" && item.slug !== "mead" && item.slug !== "severance" && item.slug !== "timnath" && item.slug !== "lone-tree" && item.slug !== "centennial" && item.slug !== "arvada" && item.slug !== "golden" && item.slug !== "littleton" && item.slug !== "wellington" && item.slug !== "broomfield" && item.slug !== "westminster" && item.notes) {
       throw new Error(`${item.slug} should keep the shared city template`);
+    }
+    if (item.slug === "littleton" || item.slug === "wellington" || item.slug === "broomfield" || item.slug === "westminster") {
+      const words = pageCopyWords(item, items);
+      if (words < 1000 || words > 1250) throw new Error(`${item.slug} page is ${words} words`);
     }
     if (item.nearby.length < 3 || item.nearby.length > 6) throw new Error(`${item.slug} needs 3 to 6 nearby cities`);
     const title = item.title ?? cityTitle(item.city);

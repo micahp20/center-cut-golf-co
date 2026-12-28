@@ -47,6 +47,7 @@ export default async function CityPage({ params }: Props) {
   const loc = locationBySlug(city);
   if (!loc) notFound();
   const quote = { pathname: "/book", query: { city: loc.city } };
+  const quoteArticle = /^[aeiou]/i.test(loc.city) ? "an" : "a";
   const size = eventPhotoSize(loc.image);
   const nearby = loc.nearby.map(slug => {
     const match = locationBySlug(slug);
@@ -71,7 +72,7 @@ export default async function CityPage({ params }: Props) {
           <h1>Mobile Golf Simulator Rental in {loc.city}, CO</h1>
           <p className="location-lead">{loc.angle}</p>
           <p>Bring an interactive golf experience to the event you're already planning.</p>
-          <Link className="button" href={quote}>Get a {loc.city} Quote</Link>
+          <Link className="button" href={quote}>Get {quoteArticle} {loc.city} Quote</Link>
         </div>
         <Image src={`/center-cut/events/optimized/${loc.image}.webp`} alt={`Example mobile golf simulator setup for ${loc.city} event planning`} width={size.width} height={size.height} priority fetchPriority="high" sizes="(max-width: 620px) 90vw, (max-width: 1220px) 45vw, 520px" style={{ width: "100%", height: "auto", objectFit: "cover" }} />
       </div>
@@ -100,7 +101,7 @@ export default async function CityPage({ params }: Props) {
       </article>
       <article className="city-nearby">
         <h2>Nearby service areas</h2>
-        <p>From {loc.city}, these are the closest communities that already have their own service guide. Center Cut Golf Co travels to the venue, and each quote confirms the trip, the space, and availability.</p>
+        <p>We also travel to these nearby communities. Open the matching city guide when the event is there. Center Cut Golf Co travels to the venue, and each quote confirms the trip, the space, and availability.</p>
         <ul>
           {nearby.map(item => <li key={item.slug}><Link href={`/locations/${item.slug}`}>{item.city}</Link></li>)}
         </ul>
